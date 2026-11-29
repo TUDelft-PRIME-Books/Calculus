@@ -10,38 +10,15 @@ In {numref}`Chapter:Series:Introduction` we have talked about series and whether
 
 In {prf:ref}`Ex:Series:HarmonicSeries`, {prf:ref}`Ex:Series:AbsoluteConvergence1` and the proof of {prf:ref}`Thm:Series:pSeries` we investigated $p$-series, which are series of the form $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, where $p$ is a positive real number. In the two examples and the proof, we compared the series with the integral of an appropriate function.
 
-This concept can be generalised to the **integral test**. {numref}`Fig:Series:IntegralTest` gives the idea behind the integral test: consider a function $f$ that is continuous, positive and non-increasing on $[1,\infty)$ such that $a_n=f(n)$. At each point $(n,f(n))$, you draw only one rectangle. It is important that you choose to draw it either to the left of the graph of $f$ (for divergence) or to the right of the graph of $f$ (for divergence), the same for all points.
+This concept can be generalised to the **integral test**. {numref}`Fig:Series:IntegralTest` gives the idea behind the integral test: consider a function $f$ that is continuous, positive and non-increasing on $[1,\infty)$ such that $a_n=f(n)$. At each point $(n,f(n))$, you draw only one rectangle. It is important that you choose to draw it either to the left of the graph of $f$ (for convergence) or to the right of the graph of $f$ (for divergence), the same for all points.
 
-:::{figure-start}
-:width: 100%
+:::{applet}
+:url: calculus/tests_for_positive_series/integral_test
 :name: Fig:Series:IntegralTest
+:class: dark-light
 
-The two cases for the integral test are illustrated in the two figures above. In both cases we have $a_n=f(n)$, where $f$ is a continuous, positive and non-increasing function on $[1,\infty)$. The rectangles represent the terms of the series $\displaystyle\sum a_n$ and the area under the graph of $f$ represents the integral $\displaystyle\int_1^nf(x)\,dx$.
+The two cases for the integral test are illustrated in the two figures above. In both cases we have $a_n=f(n)$, where $f$ is a continuous, positive and non-increasing function on $[1,\infty)$. The rectangles represent the terms of the series $\displaystyle\sum a_n$ and the area under the graph of $f$ represents the integral $\displaystyle\int_1^{\infty}f(x)\,dx$.
 :::
-
-::::{grid} 2
-:gutter: 5
-
-:::{grid-item}
-![number1](Images/integral1.png)
-+++
-(_a_) $\displaystyle a_2+a_3+a_4+\cdots+a_n\leq\int_1^nf(x)\,dx$.
-:::
-
-:::{grid-item}
-![number2](Images/integral2.png)
-+++ 
-(_b_) $\displaystyle\int_1^nf(x)\,dx\leq a_1+a_2+a_3+\cdots+a_{n-1}$.
-:::
-
-::::
-
-:::{figure-end}
-:::
-
-::::{todo}
-Replace the two figures in {numref}`Fig:Series:IntegralTest` with applets.
-::::
 
 ::::::{prf:Theorem} Integral test
 :label: Thm:Series:IntegralTest
@@ -159,7 +136,6 @@ Note that $\displaystyle\int_1^{\infty}\frac{1}{x^2+1}\,dx=\frac{1}{4}\pi\approx
 
 Can you explain why $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}\approx1.07667$ is considerably larger?
 
-Select the correct answer(s).
 ---
 [ ] No, there should be a mistake in the remark above.
 > It is not our intention to make mistakes in this book.
@@ -170,7 +146,6 @@ Select the correct answer(s).
 [ ] Since $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ is considerably larger than $\displaystyle\int_1^{\infty}\frac{1}{x^2+1}\,dx$ we should have concluded that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ is divergent.
 > This is incorrect. In the sequel we will see even more ways to show that the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ is convergent.
 ---
-Did you find all correct answers?
 ::::
 
 It is not necessary that the series starts at $1$ or that all terms of the series are positive, as long as the terms are _eventually_ positive. The conditions on the function $f$ can also be relaxed. This is given by the next theorem.
@@ -215,36 +190,7 @@ This implies that the series $\displaystyle\sum_{n=2}^{\infty}\frac{\ln(n)}{n}$ 
 
 If the generalised integral test applies, we can use it to estimate the sum of a convergent series.
 
-:::{figure-start}
-:width: 100%
-:name: Fig:Series:IntegralTestEstimatingSum
 
-The two cases for estimating the sum of a series using the integral test are illustrated in the above two figures. In both cases we have $a_n=f(n)$ for $n\geq M$, where $f$ is a continuous, positive and non-increasing function on $[M,\infty)$.
-:::
-
-::::{grid} 2
-:gutter: 5
-
-:::{grid-item}
-![number3](Images/remainder1.png)
-+++
-(_a_) $R_M\leq\displaystyle\int_M^{\infty}f(x)\,dx$.
-:::
-
-:::{grid-item}
-![number4](Images/remainder2.png)
-+++ 
-(_b_) $\displaystyle\int_{M+1}^{\infty}f(x)\,dx\leq R_M$.
-:::
-
-::::
-
-:::{figure-end}
-:::
-
-::::{todo}
-Replace the two figures in {numref}`Fig:Series:IntegralTestEstimatingSum` with applets.
-::::
 
 ::::::{prf:Theorem}
 :label: Thm:Series:IntegralTestEstimatingSum
@@ -258,6 +204,16 @@ $$
 $$
 
 ::::::
+
+{numref}`Fig:Series:IntegralTestEstimatingSum` visualises {prf:ref}`Thm:Series:IntegralTestEstimatingSum`.
+
+:::{applet}
+:url: calculus/tests_for_positive_series/estimate_sum_with_integrals
+:name: Fig:Series:IntegralTestEstimatingSum
+:class: dark-light
+
+The two cases for estimating the sum of a series using the integral test are illustrated in the above two figures. In both cases we have $a_n=f(n)$ for $n\geq M$, where $f$ is a continuous, positive and non-increasing function on $[M,\infty)$ and $M\leq K$.
+:::
 
 ::::::{admonition} Proof of {prf:ref}`Thm:Series:IntegralTestEstimatingSum`
 :class: tudproof, dropdown
@@ -283,10 +239,6 @@ $$
 
 This proves the theorem.
 ::::::
-
-:::{todo}
-Idee van Christophe: plaatje met $a_1,\ldots,a_K$ en $R_K$. Laat de lezer $K$ kiezen (en $f$?).
-:::
 
 ::::::{prf:Example}
 :label: Ex:Series:IntegralTestEstimatingSum
@@ -352,14 +304,12 @@ $$
 $$
 ::::::
 
-::::{question} Short-answer blocks
+::::{question}
 :type: short-answer
 :variant: blocks
 :admonition:
 :class: question
 :showanswer:
-
-Fill in the correct answer in the input fields.
 
 In {prf:ref}`Ex:Series:IntegralTestEstimatingSum` we obtained 
 
@@ -592,17 +542,13 @@ conclude that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n-1}$ is convergent as
 
 For large values of $n$, the fraction $\dfrac{1}{2^n-1}$ becomes very close to $\dfrac{1}{2^n}$, which you can see in {numref}`Fig:Series:LimitComparisonTest`. This suggests that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n-1}$ and $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n}$ have the same behaviour, i.e. they are either both convergent or both divergent. The limit comparison test formalises this idea.
 
-:::{figure} Images/Fig-Series-LimitComparisonTest.png
-:class: dark-light
-:width: 100%
+:::{applet}
+:url: calculus/tests_for_positive_series/limit_comparison_test
 :name: Fig:Series:LimitComparisonTest
+:class: dark-light
 
 The graph of $a_n=\dfrac{1}{2^n-1}$ and $b_n=\dfrac{1}{2^n}$.
 :::
-
-:::{todo}
-Replace {numref}`Fig:Series:LimitComparisonTest` with an applet.
-::: 
 
 ::::::{prf:Theorem} Limit comparison test
 :label: Thm:Series:LimitComparisonTest
@@ -667,16 +613,14 @@ $$
 
 Since $\displaystyle\sum_{n=1}^{\infty}\frac{1}{\sqrt{n}}$ is divergent ($p$-series with $p=\frac{1}{2}\leq1$), we conclude that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{1+\sqrt{n}}$ is also divergent.
 
-This conclusion is also clear from the graph of the partial sums $\displaystyle\sum_{n=1}^N a_n$ and $\displaystyle\sum_{n=1}^N b_n$. For large values of $N$, the two graphs are very close to each other, which indicates that the two series have the same behaviour.
+This conclusion is also clear from the graph of the partial sums $\displaystyle\sum_{n=1}^N a_n$ and $\displaystyle\sum_{n=1}^N b_n$. For large values of $N$, the two graphs stay at roughly the same distance from each other, which indicates that the two series have the same behaviour.
 
-:::{figure} Images/Fig-Series-LimitComparisonTest2.png
+:::{applet}
+:url: calculus/tests_for_positive_series/partial_sums_and_the_limit_comparison_test
 :name: Fig:Series:LimitComparisonTest2
+:class: dark-light
 
 The graph of the partial sums $\displaystyle\sum_{n=1}^N a_n$ and $\displaystyle\sum_{n=1}^N b_n$ for $a_n=\dfrac{1}{1+\sqrt{n}}$ and $b_n=\dfrac{1}{\sqrt{n}}$.
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:LimitComparisonTest2` with an applet showing both in the same plot.
 :::
 
 ::::::
