@@ -351,7 +351,7 @@ The series $\displaystyle\sum_{n=1}^{\infty}\sin(n)$ is divergent, since $\displ
 :class: question
 :showanswer:
 
-Fill in the gaps:
+Fill in the missing terms:
 
 ---
 M[\frac{1}{2}\pi]
