@@ -10,38 +10,15 @@ In {numref}`Chapter:Series:Introduction` we have talked about series and whether
 
 In {prf:ref}`Ex:Series:HarmonicSeries`, {prf:ref}`Ex:Series:AbsoluteConvergence1` and the proof of {prf:ref}`Thm:Series:pSeries` we investigated $p$-series, which are series of the form $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, where $p$ is a positive real number. In the two examples and the proof, we compared the series with the integral of an appropriate function.
 
-This concept can be generalised to the **integral test**. {numref}`Fig:Series:IntegralTest` gives the idea behind the integral test: consider a function $f$ that is continuous, positive and non-increasing on $[1,\infty)$ such that $a_n=f(n)$. At each point $(n,f(n))$, you draw only one rectangle. It is important that you choose to draw it either to the left of the graph of $f$ (for divergence) or to the right of the graph of $f$ (for divergence), the same for all points.
+This concept can be generalised to the **integral test**. {numref}`Fig:Series:IntegralTest` gives the idea behind the integral test: consider a function $f$ that is continuous, positive and non-increasing on $[1,\infty)$ such that $a_n=f(n)$. At each point $(n,f(n))$, you draw only one rectangle. It is important that you choose to draw it either to the left of the graph of $f$ (for convergence) or to the right of the graph of $f$ (for divergence), the same for all points.
 
-:::{figure-start}
-:width: 100%
+:::{applet}
+:url: calculus/tests_for_positive_series/integral_test
 :name: Fig:Series:IntegralTest
+:class: dark-light
 
-The two cases for the integral test are illustrated in the two figures above. In both cases we have $a_n=f(n)$, where $f$ is a continuous, positive and non-increasing function on $[1,\infty)$. The rectangles represent the terms of the series $\displaystyle\sum a_n$ and the area under the graph of $f$ represents the integral $\displaystyle\int_1^nf(x)\,dx$.
+The two cases for the integral test are illustrated in the two figures above. In both cases we have $a_n=f(n)$, where $f$ is a continuous, positive and non-increasing function on $[1,\infty)$. The rectangles represent the terms of the series $\displaystyle\sum a_n$ and the area under the graph of $f$ represents the integral $\displaystyle\int_1^{\infty}f(x)\,dx$.
 :::
-
-::::{grid} 2
-:gutter: 5
-
-:::{grid-item}
-![number1](Images/integral1.png)
-+++
-(_a_) $\displaystyle a_2+a_3+a_4+\cdots+a_n\leq\int_1^nf(x)\,dx$.
-:::
-
-:::{grid-item}
-![number2](Images/integral2.png)
-+++ 
-(_b_) $\displaystyle\int_1^nf(x)\,dx\leq a_1+a_2+a_3+\cdots+a_{n-1}$.
-:::
-
-::::
-
-:::{figure-end}
-:::
-
-::::{todo}
-Replace the two figures in {numref}`Fig:Series:IntegralTest` with applets.
-::::
 
 ::::::{prf:Theorem} Integral test
 :label: Thm:Series:IntegralTest
@@ -215,36 +192,7 @@ This implies that the series $\displaystyle\sum_{n=2}^{\infty}\frac{\ln(n)}{n}$ 
 
 If the generalised integral test applies, we can use it to estimate the sum of a convergent series.
 
-:::{figure-start}
-:width: 100%
-:name: Fig:Series:IntegralTestEstimatingSum
 
-The two cases for estimating the sum of a series using the integral test are illustrated in the above two figures. In both cases we have $a_n=f(n)$ for $n\geq M$, where $f$ is a continuous, positive and non-increasing function on $[M,\infty)$.
-:::
-
-::::{grid} 2
-:gutter: 5
-
-:::{grid-item}
-![number3](Images/remainder1.png)
-+++
-(_a_) $R_M\leq\displaystyle\int_M^{\infty}f(x)\,dx$.
-:::
-
-:::{grid-item}
-![number4](Images/remainder2.png)
-+++ 
-(_b_) $\displaystyle\int_{M+1}^{\infty}f(x)\,dx\leq R_M$.
-:::
-
-::::
-
-:::{figure-end}
-:::
-
-::::{todo}
-Replace the two figures in {numref}`Fig:Series:IntegralTestEstimatingSum` with applets.
-::::
 
 ::::::{prf:Theorem}
 :label: Thm:Series:IntegralTestEstimatingSum
@@ -258,6 +206,16 @@ $$
 $$
 
 ::::::
+
+{numref}`Fig:Series:IntegralTestEstimatingSum` visualises {prf:ref}`Thm:Series:IntegralTestEstimatingSum`.
+
+:::{applet}
+:url: calculus/tests_for_positive_series/estimate_sum_with_integrals
+:name: Fig:Series:IntegralTestEstimatingSum
+:class: dark-light
+
+The two cases for estimating the sum of a series using the integral test are illustrated in the above two figures. In both cases we have $a_n=f(n)$ for $n\geq M$, where $f$ is a continuous, positive and non-increasing function on $[M,\infty)$ and $M\leq K$.
+:::
 
 ::::::{admonition} Proof of {prf:ref}`Thm:Series:IntegralTestEstimatingSum`
 :class: tudproof, dropdown
