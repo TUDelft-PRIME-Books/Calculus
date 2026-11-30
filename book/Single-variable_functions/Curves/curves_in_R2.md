@@ -41,7 +41,7 @@ The parametrisation $x=\cos(t)$ and $y=\sin(t)$ for $0\leq t<2\pi$ describes the
 
 In this section, we will study all sorts of curves that can be described by means of a parametrisation. We will also provide parametrisations for the special curves that we studied in {numref}`Section:Curves`: ellipses, hyperbolas and parabolas.
 
-## Curves and paramterisations
+## Curves and parametrisations
 
 Intuitively, a curve is a line that is not necessarily straight. This is also how we used the concept of a curve in {numref}`Section:Curves`. However, turning that definition into something mathematical can be a bit tricky. Instead, we will define a curve in $\mathbb{R}^2$ as a set of points that satisfies a pair of parametric equations. 
 
@@ -107,7 +107,7 @@ In some cases, it is important to specify that a parametrisation covers each poi
 
 ::::::{prf:definition} 
 :label: Def:Curves2d:SelfIntersect
-Let $\mathcal{C}$ be a planar curve with paramametrisation $\mathbf{r}(t)$ for $t\in I$. 
+Let $\mathcal{C}$ be a planar curve with parametrisation $\mathbf{r}(t)$ for $t\in I$. 
 
 If $\mathcal{C}$ is not closed, we say that $\mathcal{C}$ is **simple** or **non-self intersecting** when for all $t_1,t_2\in I$ with $t_1\neq t_2$ we have $\mathbf{r}(t_1)\neq\mathbf{r}(t_2)$; otherwise $\mathcal{C}$ **self-intersects**. 
 
@@ -135,7 +135,11 @@ Note that in the figure, the parameter $t$ is not directly visible. Indeed, each
 This graph suggest that we might be dealing with a part of the graph of a quadratic function, i.e. that $y=ax^2+bx+c$ for some constants $a$, $b$ and $c$. Indeed, we note that $x$ depends linearly on $t$, while $y$ depends quadratically on $t$. We can now try to find the values of these constants $a$, $b$ and $c$ by substituting the expressions $x=-1+t$ and $y=t^2-3t$ into the equation $y=ax^2+bx+c$. This gives
 
 $$
- t^2-3t=y=ax^2+bx+c=a\left(-1+t\right)^2+b\left(-1+t\right)+c=at^2+\left(-2a+b\right)t+a-b+c.
+\begin{align*}
+ t^2-3t &= y=ax^2+bx+c \
+ &= a\left(-1+t\right)^2+b\left(-1+t\right)+c \\
+ &= at^2+\left(-2a+b\right)t+a-b+c.
+\end{align*}
 $$
 
 Two quadratic expressions in $t$ can only be equal when the coefficients for $t^2$ are equal in both expressions, and the coefficients for $t$ are equal in both expressions, and the constant terms are equal in both expressions. As such, we find that $a$, $b$ and $c$ need to satisfy the three equations
@@ -184,7 +188,7 @@ are both valid parametric equations of the same curve, but in computations the l
 ::::::{prf:example} 
 :label: Ex:CurvesR2:SelfInt
 
-We consider the planar curve $\mathcal{C}$ with paramterisation
+We consider the planar curve $\mathcal{C}$ with parametrisation
 
 $$
  \mathbf{r}(t)=\begin{pmatrix}\sin(t),\sin(2t)\end{pmatrix},\qquad 0\leq t\leq 2\pi.
@@ -204,8 +208,14 @@ $$
 
 so the curve self-intersects at the origin. 
 
+:::{figure}
+:name: Fig:CurvesR2:SelfInt
+
+A self-intersection curve.
+:::
+
 :::{todo}
-Include an applet of this curve.
+Include an applet of this curve in {numref}`Fig:CurvesR2:SelfInt`.
 :::
 
 ::::::
@@ -271,7 +281,7 @@ DS[{asymptote};loop]
 
 ## Parametrisations for ellipses
 
-We have studied ellipses in {numref}`Subsec:CurvesEllipses`. Here, we will study paramterisations of ellipses.
+We have studied ellipses in {numref}`Subsec:CurvesEllipses`. Here, we will study parametrisations of ellipses.
 
 ::::::{prf:theorem} 
 :label: Thm:CurvesR2:EllipseParam
@@ -456,7 +466,7 @@ The hyperbola with vertices $V_1(0,0)$ and $V_2(4,0)$ and focal points $F_1(-1,0
 
 ::::::
 
-## Paramterisations for parabolas
+## Parametrisations for parabolas
 
 Finding a parametrisation for general parabolas is hard, but not so for those with axis parallel to the $y$-axis on account of {prf:ref}`Ex:CurvesR2:CurveFunction`. 
 
@@ -481,7 +491,7 @@ By {prf:ref}`Cor:Curves:Parabola` the equation for this parabola is $y=\frac{1}{
 ::::::{prf:example} 
 :label: Ex:Curves:Parabola1Param
 
-We consider the parabolya given by
+We consider the parabola given by
 
 $$
  y=-\frac{1}{4}x^2+\frac{1}{2}x+\frac{23}{4}
@@ -494,7 +504,7 @@ $$
 $$
 
 :::{todo}
-Include a version of {numref}`Fig:Curves:Parabola1` that shows the parametrisation.
+Include a version of {numref}`Fig:Curves:Parabola1` in {numref}`Fig:Curves:Parabola1:Param` that shows the parametrisation.
 :::
 
 :::{applet}
@@ -509,3 +519,9 @@ The graph of the function $f(x)=-\frac{1}{4}x^2+\frac{1}{2}x+\frac{23}{4}$ is a 
 
 
 ::::::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Sec:CurvesR2`.
+:::
