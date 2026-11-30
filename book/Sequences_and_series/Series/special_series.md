@@ -57,7 +57,7 @@ $$
 \sum_{n=1}^{\infty}\left(\frac{1}{2}\right)^n=\frac{1}{2}+\frac{1}{4}+\frac{1}{8}+\frac{1}{16}+\frac{1}{32}+\cdots=1.
 $$
 
-Compare with {prf:ref}`Ex:SeriesIntro:GeometricSeriesExample`.
+Compare with {prf:ref}`Ex:Series:GeometricSeriesExample`.
 ::::::
 
 The result of {prf:ref}`Ex:SumsAndProducts:IntroductionFiniteGeometric` can be used to find the sum of any convergent geometric series:

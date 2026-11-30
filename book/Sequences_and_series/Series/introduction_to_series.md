@@ -216,6 +216,7 @@ A direct consequence of the definition of a convergent series is:
 
 ::::::{prf:theorem}
 :label: Thm:Series:GeneralTerm
+
 If the series $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}a_n=0$.
 ::::::
 
@@ -376,6 +377,7 @@ If you have determined that an infinite series $\displaystyle\sum_{n=1}^{\infty}
 
 ::::{prf:theorem}
 :label: Thm:Series:CalculatingSums
+
 If the series $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $A$, the series $\displaystyle\sum_{n=p}^{\infty}b_n$ is convergent with sum $B$, $c$ is a number and $t$ is an integer, then we have
 
 $$
@@ -400,6 +402,7 @@ We can also multiply two series, which leads to another series called the **Cauc
 
 ::::::{prf:theorem} Cauchy product
 :label: Thm:Series:CauchyProduct
+
 Let $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ be two series, then the product of the two series equals a series $\displaystyle\sum_{n=0}^{\infty}c_n$ with
 
 $$
@@ -424,6 +427,7 @@ We start with a new definition:
 
 ::::::{prf:definition} Absolute convergence
 :label: Def:Series:AbsoluteConvergence
+
 A series $\displaystyle\sum_{n=p}^{\infty} a_n$ is called **absolutely convergent** if the series of absolute values $\displaystyle\sum_{n=p}^{\infty}|a_n|$ is convergent.
 ::::::
 
@@ -431,6 +435,7 @@ One of the most important results about absolute convergence is that if a series
 
 ::::::{prf:theorem}
 :label: Thm:Series:AbsoluteConvergence
+
 If a series $\displaystyle\sum a_n$ is absolutely convergent, then it is convergent.
 ::::::
 
@@ -553,6 +558,7 @@ This means that the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$ is co
 
 ::::::{prf:example}
 :label: Ex:Series:AbsoluteConvergence2
+
 Now we consider the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$. The absolute value series of this series is $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$, which we have shown to be divergent in {prf:ref}`Ex:Series:HarmonicSeries`.
 
 So the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$ is not absolutely convergent.
@@ -614,6 +620,7 @@ This tells us that all even partial sums *and* all odd partial sums converge to 
 
 ::::::{prf:definition} Conditional convergence
 :label: Def:Series:RelativeConvergence
+
 A series $\displaystyle\sum a_n$ is called **conditionally convergent** if it is convergent, but not absolutely convergent.
 ::::::
 
@@ -655,7 +662,25 @@ $$
 1+\frac{1}{3}-\frac{1}{2}+\frac{1}{5}+\frac{1}{7}-\frac{1}{4}+\cdots=\frac{3}{2}\ln(2).
 $$
 
-Note that this series contains the same terms as in Equation {eq}`Eq:Series:Rearrange1` but arranged in a different order. First we take the first two positive terms, then only one negative terms, followed by the two next positive terms and agian only one negative term, and so on. This leads to a larger sum than in Equation {eq}`Eq:Series:Rearrange1`.
+Note that this series contains the same terms as in Equation {eq}`Eq:Series:Rearrange1` but arranged in a different order. First we take the first two positive terms, then only one negative terms, followed by the next two positive terms and again only one negative term, and so on. This leads to a larger sum than in Equation {eq}`Eq:Series:Rearrange1`.
+
+In fact, every conditionally convergent series can have any sum by rearranging its terms. To illustrate this, we note that the subseries containing only the positive terms,
+
+$$
+1+\frac{1}{3}+\frac{1}{5}+\frac{1}{7}+\cdots
+$$
+
+diverges to infinity as we will see in the next section. Similarly, the subseries containing only the negative terms,
+
+$$
+-\frac{1}{2}-\frac{1}{4}-\frac{1}{6}-\frac{1}{8}-\cdots
+$$
+
+diverges to negative infinity. Now we can obtain any sum $S$ as follows. 
+
+If $S$ is non-negative, start adding terms of the subseries with positive terms until the partial sum exceeds $S$. This is possible since the subseries with positive terms diverges to infinity. Then start adding terms of the subseries with negative terms until the partial sum is less than $S$ again. Then add more postive terms until the partial sums exceeds $S$ again. Then add more negative terms until the partial sum is again lees than $S$. If we keep repeating this procedure, eventually every term of the original series will be included, and the partial sums of the new series oscillate back and forth around $S$, converging to $S$.
+
+If $S$ is negative, then we start by adding terms of the subseries with negative terms until the partial sum is less than $S$. Then we start adding terms of the subseries with positive terms until the partial sum exceeds $S$. And so on.
 
 ## Grasple exercises
 
