@@ -795,7 +795,7 @@ The number $p$ is so important, that we give it a name:
 The number $p$ in {prf:ref}`Th:ApproximatingSolutions:accuracy` is called the **order of accuracy** of the numerical time-integration method.
 :::
 
-::::{question} Multiple-choice Single-select
+::::{question}
 :type: multiple-choice
 :variant: single-select
 :admonition:
