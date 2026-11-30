@@ -587,7 +587,7 @@ The graph of the function $f(x)=x^2+x$. Note that the graph is not symmetric wit
 
 ::::::
 
-If a function is only defined on an interval of the form $(0,a)$ it is possible to extend it to a function that is even or odd on the symmetric interval $(-a,a)$. This is an important concept when studying Fourier sine and cosine series, see {numref}`Section:Fourier`.
+If a function is only defined on an interval of the form $(0,a)$ it is possible to extend it to a function that is even or odd on the symmetric interval $(-a,a)$. This is an important concept when studying Fourier sine and cosine series, see {numref}`Sec:Series:Fourier`.
 
 ::::::{prf:theorem} Odd and even extensions
 :label: Thm:PropertiesFunctions:EvenOddExtension
@@ -830,7 +830,7 @@ A function $f$ is **periodic** if there exists a $T>0$ such that $f(x+T)=f(x)$ f
 The graph of a periodic function with fundamental period $T$.
 ::::
 
-Periodic functions play an important role in many fields of science and engineering, for instance in signal processing and astronomy. In addition, periodic functions are precisely the functions that can be described by a Fourier series, see {numref}`Section:Fourier`.
+Periodic functions play an important role in many fields of science and engineering, for instance in signal processing and astronomy. In addition, periodic functions are precisely the functions that can be described by a Fourier series, see {numref}`Sec:Series:Fourier`.
 
 
 
@@ -1036,7 +1036,7 @@ It might be tempting to think that {prf:ref}`Thm:PropertiesFunctions:Sumperiodic
 
 
 
-If a function is only defined on an interval of the form $[a,b)$ it is possible to extend it to a function that is periodic. This is an important concept when studying Fourier series, see {numref}`Section:Fourier`, especially when combining it with the even and odd extensions from {prf:ref}`Thm:PropertiesFunctions:EvenOddExtension`.
+If a function is only defined on an interval of the form $[a,b)$ it is possible to extend it to a function that is periodic. This is an important concept when studying Fourier series, see {numref}`Sec:Series:Fourier`, especially when combining it with the even and odd extensions from {prf:ref}`Thm:PropertiesFunctions:EvenOddExtension`.
 
 ::::::{prf:theorem} Periodic extension
 :label: Thm:PropertiesFunctions:PeriodicExtension

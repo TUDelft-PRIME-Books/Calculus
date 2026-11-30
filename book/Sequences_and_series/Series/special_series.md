@@ -245,14 +245,14 @@ However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{n\to\infty}\fra
 
 For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $n$th partial sum:
 
-```{figure} Images/integral.png
+:::{figure}
 :name: Fig:Series:pSeries2
 
 Visualisation of the partial sums of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
-```
+:::
 
 :::{todo}
-Replace {numref}`Fig:Series:pSeries2` with an applet.
+Add to {numref}`Fig:Series:pSeries2` an applet.
 
 Make $p=2$ by default, but allow the user to change $p$ and $n$ to see how the graph changes.
 :::

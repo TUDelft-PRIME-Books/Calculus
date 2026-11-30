@@ -596,7 +596,7 @@ for all $x$ in $D$.
 
 ::::
 
-As this theorem is pretty technical, we will not give a proof of it, but postpone it to {numref}`Sec:Series:TaylorSeries`.
+As this theorem is pretty technical, we will not give a proof of it, but postpone it to {numref}`Sec:Series:Taylor`.
 
 To make talking about these formulae a little easier, we name parts of it:
 
@@ -776,7 +776,7 @@ Since the error is smaller than $0.0001$ this means that the actual value of $\s
 
 ::::
 
-In {numref}`Tab:ApproximatingFunctions:SinBounds` it can be seen that the upper bound for the approximation error decreases very quickly as we increase $n$. This is a general phenomenon: the approximation error of Taylor polynomials often decreases very quickly as we increase the order of the Taylor polynomial. The theory behind this behavior and much more is the subject of {numref}`Sec:Series:TaylorSeries`, where we will also give a proof of Taylor's inequality.
+In {numref}`Tab:ApproximatingFunctions:SinBounds` it can be seen that the upper bound for the approximation error decreases very quickly as we increase $n$. This is a general phenomenon: the approximation error of Taylor polynomials often decreases very quickly as we increase the order of the Taylor polynomial. The theory behind this behavior and much more is the subject of {numref}`Sec:Series:Taylor`, where we will also give a proof of Taylor's inequality.
 
 ::::{prf:example-start}
 :label: Ex:TaylorPolynomials:Code
