@@ -72,6 +72,7 @@ parts:
     - file: Single-variable_functions/Curves/slope_of_curves.md
     - file: Single-variable_functions/Curves/arc_length.md
     - file: Single-variable_functions/Curves/curvature.md
+    - file: Single-variable_functions/Curves/review_curves.md
   numbered: 3
 - caption: Sequences and series
   chapters:
@@ -151,11 +152,11 @@ parts:
     sections:
     - file: Differential_equations/Introduction/differential_equations.md
     - file: Differential_equations/Introduction/existence_and_uniqueness.md
+    - file: Differential_equations/Introduction/stability.md
     - file: Differential_equations/Introduction/review_differential_equations.md
   - file: Differential_equations/First-order_ordinary_differential_equations/introduction_first_order_ODE.md
     sections:
     - file: Differential_equations/First-order_ordinary_differential_equations/direction_fields_and_solutions.md
-    - file: Differential_equations/First-order_ordinary_differential_equations/first_order_autonomous_differential_equations.md
     - file: Differential_equations/First-order_ordinary_differential_equations/separable_differential_equations.md
     - file: Differential_equations/First-order_ordinary_differential_equations/first_order_linear_differential_equations.md
     - file: Differential_equations/First-order_ordinary_differential_equations/exact_differential_equations.md
@@ -197,5 +198,6 @@ parts:
     sections:
     - file: Progress_reports/2026_09_17.md
     - file: Progress_reports/2026_10_05.md
+    - file: Progress_reports/2026_11_30.md
   numbered: 0
 root: index.md
