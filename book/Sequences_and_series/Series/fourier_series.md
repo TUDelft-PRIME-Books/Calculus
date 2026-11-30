@@ -1,4 +1,4 @@
-(Section:Fourier)=
+(Sec:Series:Fourier)=
 
 # Fourier series
 

@@ -3,22 +3,33 @@
 
 ## Introduction
 
-In this section we consider several special types of series. These types of series are important because they often appear in applications, we know under which conditions they converge or diverge, and because they can be used to find the convergence of some series that do not belong to these types in later sections.
+In this section we consider several special types of series. These types of series are important because they often appear in applications. We find out under which conditions they converge or diverge. In later sections these can be used to find out the convergence behaviour of other series.
 
 (Sec:Series:GeometricSeries)=
 ## Geometric series
 
-One of the most important examples of an infinite series is the geometric series, which is the sum of the terms of a geometric sequence:
+Among the most important examples of infinite series is the geometric series, which is the summation of the terms of a geometric sequence (compare with {prf:ref}`Ex:SumsAndProducts:IntroductionFiniteGeometric`):
 
 :::{prf:definition}
 :label: Def:Series:GeometricSeries
-A **geometric series** is a series of the form $\displaystyle\sum_{n=1}^{\infty}ar^{n-1}=a+ar+ar^2+\cdots$, where $a$ is the first term and $r$ is the common ratio.
-::::::
+
+A **geometric series** is a series of the form $\displaystyle\sum_{n=1}^{\infty}ar^{n-1}=a+ar+ar^2+\cdots$, where $a$ is the first term and $r$ is the **common ratio**.
+:::
+
+:::{note}
+Note that we could also write 
+
+$$
+\sum_{n=0}^{\infty}ar^n=a+ar+ar^2+\cdots.
+$$
+
+This notation will often be used in the sections starting with {numref}`Sec:Series:PowerSeries`.
+:::
 
 ::::::{prf:example} 
 :label: Ex:Series:GeometricSeries1
 
-Consider the _geometric series_
+Consider the geometric series
 
 $$
 \sum_{n=1}^{\infty}\left(\frac{1}{2}\right)^n=\frac{1}{2}+\frac{1}{4}+\frac{1}{8}+\frac{1}{16}+\frac{1}{32}+\cdots.
@@ -29,7 +40,7 @@ The $n$th partial sum of this series is, using $a=r=\frac{1}{2}$ in {prf:ref}`Ex
 $$
 \begin{align*}
 s_n &= \sum_{k=1}^n\left(\frac{1}{2}\right)^k \\
-&= \frac{1}{2}\cdot\frac{1-\left(\frac{1}{2}\right)^n}{1-\frac{1}{2}} \\
+&= \frac{\frac{1}{2}\left(1-\left(\frac{1}{2}\right)^n\right)}{1-\frac{1}{2}} \\
 &= 1-\left(\frac{1}{2}\right)^n.
 \end{align*}
 $$
@@ -46,14 +57,15 @@ $$
 \sum_{n=1}^{\infty}\left(\frac{1}{2}\right)^n=\frac{1}{2}+\frac{1}{4}+\frac{1}{8}+\frac{1}{16}+\frac{1}{32}+\cdots=1.
 $$
 
-Compare with {prf:ref}`Ex:SeriesIntro:GeometricSeriesExample1`.
+Compare with {prf:ref}`Ex:SeriesIntro:GeometricSeriesExample`.
 ::::::
 
 The result of {prf:ref}`Ex:SumsAndProducts:IntroductionFiniteGeometric` can be used to find the sum of any convergent geometric series:
 
 ::::::{prf:theorem} Geometric series
 :label: Thm:Series:GeometricSeries
-A **geometric series** $\displaystyle\sum_{n=1}^{\infty}ar^{n-1}=a+ar+ar^2+\cdots$ with $a\neq0$ and **common ratio** $r$ is convergent if $|r|<1$ and divergent if $|r|\geq1$.
+
+A *geometric series* $\displaystyle\sum_{n=1}^{\infty}ar^{n-1}=a+ar+ar^2+\cdots$ with $a\neq0$ and *common ratio* $r$ is convergent if $|r|<1$ and divergent if $|r|\geq1$.
 
 For $|r|<1$ the sum of the series equals $\displaystyle\frac{a}{1-r}$.
 ::::::
@@ -91,11 +103,11 @@ $$
 
 We conclude that the series $\displaystyle\sum_{n=1}^{\infty}ar^{n-1}$ converges for $|r|<1$ and diverges for $|r|\geq1$.
 
-Furthermore, for $|r|<1$ the sum of the series equals $\displaystyle\frac{a}{1-r}$.
+Furthermore, for $|r|<1$ the sum of the series equals $\displaystyle\lim_{n\to\infty}s_n=\frac{a}{1-r}$.
 ::::::
 
 ::::::{important}
-Note that the series should have starting index $1$ and the power of the common ration should be $n-1$ for the formula in {prf:ref}`Thm:Series:GeometricSeries` to work. If the series does not have this form, then you can always use the properties of series to rewrite the series in a form that does have this form, and then apply the formula.
+Note that the series should have starting index $1$ and the power of the common ratio should be $n-1$ for the formula in {prf:ref}`Thm:Series:GeometricSeries` to work. If the series does not have this form, then you can always use the properties of series to rewrite the series in a form that does have this form, and then apply the formula.
 
 Alternatively, a nice way to remember the sum of a convergent geometric series is
 
@@ -126,7 +138,7 @@ $$
 \frac{1}{5},-\frac{2}{25},\frac{4}{125},-\frac{8}{625},\ldots
 $$
 
-In this sequence each next term is the previous term multiplied by $-\frac{2}{5}$, so the common ratio is $r=-\frac{2}{5}$. The first term of the sequence is $a=\frac{1}{5}$, so we can write the series related to this sequence as
+In this sequence each subsequent term is $-\frac{2}{5}$ times its predecessor, so the common ratio is $r=-\frac{2}{5}$. The first term of the sequence is $a=\frac{1}{5}$, so we can write the series related to this sequence as
 
 $$
 \frac{1}{5}-\frac{2}{25}+\frac{4}{125}-\frac{8}{625}+\cdots = \sum_{n=1}^{\infty}\frac{1}{5}\left(-\frac{2}{5}\right)^{n-1}.
@@ -162,69 +174,41 @@ $$
 \end{align*}
 $$
 
-By {prf:ref}`Thm:Series:GeometricSeries` the geometric series $\displaystyle\sum_{n=1}^{\infty}\frac{12}{100}\left(\frac{1}{100}\right)^{n-1}$ converges and its sum equals
+By {prf:ref}`Thm:Series:GeometricSeries` the geometric series $\displaystyle\sum_{n=1}^{\infty}\frac{12}{100}\left(\frac{1}{100}\right)^{n-1}$ converges and we conclude that
+
+$$
+0.\overline{12}= \frac{\dfrac{12}{100}}{1-\dfrac{1}{100}}= \frac{\dfrac{12}{100}}{\dfrac{99}{100}}= \frac{12}{99}= \frac{4}{33}.
+$$
+
+Although this shows the power of geometric series, it is a bit of an overkill to use the formula for the sum of a geometric series to find a fraction for $0.\overline{12}$. The method used in {numref}`Sec:Decimals` is much more straightforward: if $p=0.\overline{12}$, then
 
 $$
 \begin{align*}
-\displaystyle\sum_{n=1}^{\infty}\frac{12}{100}\left(\frac{1}{100}\right)^{n-1} &= \frac{\frac{12}{100}}{1-\frac{1}{100}} \\
-&= \frac{\frac{12}{100}}{\frac{99}{100}} \\
-&= \frac{12}{99} \\
-&= \frac{4}{33}.
-\end{align*}
-$$
-
-Although this shows the power of geometric series, it is a bit of an overkill to use the formula for the sum of a geometric series to find a fraction for $0.\overline{12}$. The method used in {numref}`Sec:Decimals` is much more straightforward:
-
-$$
-\begin{align*}
-&100p=12.\overline{12}=12+0.\overline{12}=12p\\
+&100p=12.\overline{12}=12+0.\overline{12}=12+p\\
 &\quad\Longrightarrow\quad99p=12\quad\Longleftrightarrow\quad p=\frac{12}{99}=\frac{4}{33}.
 \end{align*}
 $$
 
 ::::::
 
-::::::{prf:example} 
-We express the number $0.\overline{135}=0.135135135\ldots$ as a quotient of integers in two different ways.
-
-First, the number can be written as a geometric series:
-
-$$
-0.\overline{135}=\sum_{n=1}^{\infty}\frac{135}{1000^n}.
-$$
- 
-Then, the common ratio is $\dfrac{1}{1000}$ and therefore the geometric series converges and
-
-$$
-0.\overline{135}=\frac{\dfrac{135}{1000}}{1-\dfrac{1}{1000}}=\frac{135}{1000-1}=\frac{135}{999}=\frac{15}{111}=\frac{5}{37}.
-$$
-
-Second, let $q=0.\overline{135}$, then we have
-
-$$
-\begin{align*}
-&1000q=135.\overline{135}=135+0.\overline{135}=135+q\\
-&\quad\Longrightarrow\quad999q=135\quad\Longleftrightarrow\quad q=\frac{135}{999}=\frac{15}{111}=\frac{5}{37}.
-\end{align*}
-$$
-
-::::::
-
 (Sec:Series:pSeries)=
-## $p$-Series
+## $p$-series
 
-Another type of series are _$p$-series_, which are series of the form $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ for some real number $p$. The _harmonic series_ is the special case of a $p$-series with $p=1$, which you have already seen to be divergent in {prf:ref}`Ex:Series:HarmonicSeries`. You also have seen a $p$-series with $p=2$ in {prf:ref}`Ex:Series:AbsoluteConvergence1`, which is convergent and has sum $\frac{3}{4}$:
+Another type of series is a _$p$-series_:
 
 :::{prf:definition}
 :label: Def:Series:pSeries
+
 A **$p$-series** is a series of the form $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ for some real number $p$.
 
 If $p=1$, the $p$-series is called the **harmonic series**.
 :::
 
-The next theorem gives us a complete characterisation of the convergence and divergence of $p$-series:
+ The _harmonic series_, which you have already seen to be divergent in {prf:ref}`Ex:Series:HarmonicSeries`, is the special case $p=1$. You also have seen a $p$-series, which is convergent, with $p=2$ in {prf:ref}`Ex:Series:AbsoluteConvergence1`.
 
-::::{prf:theorem} $p$-Series
+The next theorem gives a complete characterisation of the convergence behaviour of $p$-series:
+
+::::{prf:theorem} $p$-series
 :label: Thm:Series:pSeries
 
 The $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ is convergent if $p>1$ and divergent if $p\leq1$.
@@ -233,20 +217,42 @@ The $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ is convergent if 
 The proof of this theorem relies again on the use of integrals:
 
 ::::::{admonition} Proof of {prf:ref}`Thm:Series:pSeries`
-:class: tudproof
+:class: tudproof, dropdown
+
+For $p\leq0$ the general term of the series $\dfrac{1}{n^p}$ does not approach zero as $n\to\infty$, so by the {prf:ref}`test for divergence <Thm:Series:GeneralTermCorollary>` the series is divergent for $p\leq0$.
 
 For $p=1$ the series is the harmonic series, which we have already shown to be divergent in {prf:ref}`Ex:Series:HarmonicSeries`.
 
-For $p>1$ we will start with a visualisation of the $n$th partial sum of the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, which is given in {numref}`Fig:Series:pSeries`.
+For $0<p<1$ we start with a visualisation of the $n$th partial sum of the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, which is given in {numref}`Fig:Series:pSeries1`.
 
 ```{figure} Images/harmonic.png
-:name: Fig:Series:pSeries
+:name: Fig:Series:pSeries1
 
-Visualisation of the partial sums of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ and of $g(x)=\frac{1}{(x+1)^p}$ are also given.
+Visualisation of the partial sums of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
 ```
 
 :::{todo}
-Replace {numref}`Fig:Series:pSeries` with an applet.
+Replace {numref}`Fig:Series:pSeries1` with an applet.
+
+Make $p=1/2$ by default, but allow the user to change $p$ and $n$ to see how the graph changes.
+:::
+
+$$
+s_n > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
+$$
+
+However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{n\to\infty}\frac{1}{(n+1)^{p-1}}=\infty$. Hence, since $1-p>0$, the partial sums also diverge and the $p$-series is divergent for $0<p<1$.
+
+For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $n$th partial sum:
+
+```{figure} Images/integral.png
+:name: Fig:Series:pSeries2
+
+Visualisation of the partial sums of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
+```
+
+:::{todo}
+Replace {numref}`Fig:Series:pSeries2` with an applet.
 
 Make $p=2$ by default, but allow the user to change $p$ and $n$ to see how the graph changes.
 :::
@@ -256,7 +262,7 @@ The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rect
 $$
 \begin{align*}
 s_n &= \sum_{k=1}^n\frac{1}{k^p} \\
-&> \sum_{k=1}^n\int_k^{k+1}\frac{1}{x^p}dx \\
+&\geq \sum_{k=1}^n\int_k^{k+1}\frac{1}{x^p}dx \\
 &= \int_1^{n+1}\frac{1}{x^p}dx \\
 &= \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^{n+1} \\
 &= \frac{1}{1-p}\frac{1}{(n+1)^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
@@ -273,18 +279,18 @@ $$
 and so
 
 $$
-\lim_{n\to\infty}s_n > \frac{1}{p-1}.
+\lim_{n\to\infty}s_n \geq \frac{1}{p-1}.
 $$
 
-On the other hand, we can also find an upper bound for the $n$th partial sum by comparison with the graph of $g(x)=\frac{1}{(x-1)^p}$ for $x\geq2$, as $g$ is also a decreasing function and each rectangle is below the graph of $g$. Hence, we have
+On the other hand, we can also find an upper bound for the $n$th partial sum: 
 
 $$
 \begin{align*}
 s_n &= \sum_{k=1}^n\frac{1}{k^p} \\
 &= \frac{1}{1^p} + \sum_{k=2}^{n}\frac{1}{k^p} \\
-&< 1 + \sum_{k=2}^n\int_{k}^{k+1}\frac{1}{(x-1)^p}dx \\
-&= 1 + \int_2^{n+1}\frac{1}{(x-1)^p}dx \\
-&= 1 + \bigg[\frac{1}{1-p}\frac{1}{(x-1)^{p-1}}\bigg]_2^{n+1} \\
+&\leq 1 + \sum_{k=2}^n\int_{k-1}^k\frac{1}{x^p}dx \\
+&= 1 + \int_1^n\frac{1}{x^p}dx \\
+&= 1 + \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^n \\
 &= 1 + \frac{1}{1-p}\frac{1}{n^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
 &= 1 + \frac{1}{1-p}\left(\frac{1}{n^{p-1}} - 1\right).
 \end{align*}
@@ -293,75 +299,34 @@ $$
 Again we take the limit as $n$ approaches infinity and we find
 
 $$
-\lim_{n\to\infty}s_n < 1 + \frac{1}{1-p}(0-1) = 1-\frac{1}{1-p} = \frac{p}{p-1}.
+\lim_{n\to\infty}s_n \leq 1 + \frac{1}{1-p}(0-1) = 1-\frac{1}{1-p} = \frac{p}{p-1}.
 $$
 
-Since we  now  have found
+Since we now have found
 
 $$
-\frac{1}{p-1}<\lim\limits_{n\to\infty}s_n<\frac{p}{p-1},
+\frac{1}{p-1}\leq\lim\limits_{n\to\infty}s_n\leq\frac{p}{p-1},
 $$
 
-the partial sums of the $p$-series are bounded and therefore the series is convergent. Moreover, the sum of the series is a number between $\frac{1}{p-1}$ and $\frac{p}{p-1}$, but we cannot find the exact value of the sum using this method. However, the important thing is that we conclude that the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ is convergent for $p>1$.
-
-For $0<p<1$ we start with observing that we still can compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $n$th partial sum:
-
-$$
-s_n > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
-$$
-
-However, because $0<p<1$ we have $-1<p<0$, so $\displaystyle\lim_{n\to\infty}\frac{1}{(n+1)^{p-1}}=\infty$. Hence the partial sums also diverge and the $p$-series is divergent for $0<p<1$.
-
-Finally, for $p\leq0$ the general term of the series $\dfrac{1}{n^p}$ does not even approach zero as $n\to\infty$, so by the _test for divergence_ the series is divergent for $p\leq0$.
+the partial sums of the $p$-series are bounded and therefore the series is convergent. Moreover, the sum of the series is a number between $\frac{1}{p-1}$ and $\frac{p}{p-1}$, but we cannot find the exact value of the sum using this method.
 
 This proves that the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$ is convergent if $p>1$ and divergent if $p\leq1$.
 ::::::
 
-Later we will see that for $p=2$ the $p$-series evaluates to $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{1}{6}\pi^2\approx1.64493$. The problem of finding the sum of the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$ is called the **Basel problem**, named after the hometown of the Swiss mathematician [Leonhard Euler (1707-1783)](https://en.wikipedia.org/wiki/Leonhard_Euler), who solved the problem in 1734. We wil do this in {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Series:FourierExample3`. In {numref}`Sec:MultivariableIntegration:BaselProblem` we will give two other proofs. 
+Later we will see that for $p=2$ the $p$-series evaluates to $\displaystyle\frac{1}{6}\pi^2$.
 
-:::{admonition} Another proof based on an infinite product for the sine
-:class: tudproof, dropdown
-
-Another proof, which might be understandable, is based on the Taylor series of $\displaystyle\frac{\sin(x)}{x}$ and an infinite product. For the infinite product we need to know that the (only but all) zeros of $\displaystyle\frac{\sin(x)}{x}$ are $x=\pm n\pi$ with $n\in\{1,2,3,\ldots\}$ and that $\displaystyle\lim\limits_{x\to0}\frac{\sin(x)}{x}=1$. Compare with {prf:ref}`Ex:Integration:IntroductionExamplesProductSine`. Then we have:
+:::::{prf:theorem} Basel problem
+:label: Thm:Series:BaselProblem
 
 $$
-\frac{\sin(x)}{x}=\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k+1)!}x^{2k}=\prod_{n=1}^{\infty}\left(1-\frac{x}{n\pi}\right)\left(1+\frac{x}{n\pi}\right)
-=\prod_{n=1}^{\infty}\left(1-\frac{x^2}{n^2\pi^2}\right).
+\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{1}{6}\pi^2\approx1.64493.
 $$ 
- 
-Comparing the coefficients of $x^2$ we obtain that
 
-$$
--\frac{1}{3!}=-\frac{1}{\pi^2}\sum_{n=1}^{\infty}\frac{1}{n^2}
-\quad\Longrightarrow\quad\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{1}{6}\pi^2.
-$$
-
-:::
-
-In the previous section we mentioned the {prf:ref}`Cauchy product <Thm:Series:CauchyProduct>` of two series, which might be divergent even though both original series are convergent. Here is an example:
-
-:::::{prf:example}
-:label: Ex:Series:CauchyProductExample
-Let $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ with $a_n=b_n=\dfrac{(-1)^n}{\sqrt{n+1}}$. Then both series are conditionally convergent. Now we have
-
-$$
-\left(\sum_{n=0}^{\infty}a_n\right)\left(\sum_{n=0}^{\infty}b_n\right)=\sum_{n=0}^{\infty}c_n
-$$
-
-with
-
-$$
-c_n=\sum_{k=0}^n\frac{(-1)^k}{\sqrt{k+1}}\frac{(-1)^{n-k}}{\sqrt{n-k+1}}=(-1)^n\sum_{k=0}^n\frac{1}{\sqrt{k+1}}\frac{1}{\sqrt{n-k+1}}.
-$$
-
-Since $\sqrt{k+1}\,\sqrt{n-k+1}\leq\sqrt{n+1}\,\sqrt{n+1}=n+1$ for $0\leq k\leq n$ we conclude that
-
-$$
-|c_n|=\sum_{k=0}^n\frac{1}{\sqrt{k+1}}\frac{1}{\sqrt{n-k+1}}\geq\sum_{k=0}^n\frac{1}{n+1}=\frac{n+1}{n+1}=1.
-$$
-
-This shows that $\lim\limits_{n\to\infty}c_n\neq0$ which implies that the series $\displaystyle\sum_{n=0}^{\infty}c_n$ diverges.
 :::::
+
+The problem of finding the sum of the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$ is called the **Basel problem**, named after the hometown of the Swiss mathematician [Leonhard Euler (1707-1783)](https://en.wikipedia.org/wiki/Leonhard_Euler), who solved the problem in 1734.
+
+We wil do this in {numref}`Sec:Series:Taylor` and in {numref}`Sec:Series:Fourier` (see {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Series:FourierExample3`). In {numref}`Sec:MultivariableIntegration:BaselProblem` we will give two other proofs. 
 
 ## Telescoping series
 
@@ -402,28 +367,8 @@ $$
 
 ::::::{prf:example}
 :label: Ex:Series:TelescopingSeries2
-Another example is: $\displaystyle\sum_{n=2}^{\infty}\frac{1}{n^2-1}$. Then we have
 
-$$
-\begin{align*}
-\sum_{k=2}^n\frac{1}{k^2-1}&=\sum_{k=2}^n\frac{1}{(k-1)(k+1)}=\frac{1}{2}\sum_{k=2}^n\left(\frac{1}{k-1}-\frac{1}{k+1}\right)\\
-&=\frac{1}{2}\left(\frac{1}{1}-\cancel{\frac{1}{3}}+\frac{1}{2}-\cancel{\frac{1}{4}}+\cancel{\frac{1}{3}}-\cancel{\frac{1}{5}}+\cancel{\frac{1}{4}}-\cancel{\frac{1}{6}}+\right.\\
-&{}\quad\quad\quad\quad\quad\left.{}\cdots+\cancel{\frac{1}{n-2}}-\frac{1}{n}+\cancel{\frac{1}{n-1}}-\frac{1}{n+1}\right)\\
-&=\frac{1}{2}\left(1+\frac{1}{2}-\frac{1}{n}-\frac{1}{n+1}\right).
-\end{align*}
-$$
-This implies that the series converges and that 
-
-$$
-\sum_{n=2}^{\infty}\frac{1}{n^2-1}
-=\lim\limits_{n\to\infty}\frac{1}{2}\left(\frac{3}{2}-\frac{1}{n}-\frac{1}{n+1}\right)=\frac{3}{4}.
-$$
-
-::::::
-
-::::::{prf:example}
-:label: Ex:Series:TelescopingSeries3
-A third example is: $\displaystyle\sum_{n=2}^{\infty}\frac{1}{(n-1)(n+2)}$. Then we have
+Another example is: $\displaystyle\sum_{n=2}^{\infty}\frac{1}{(n-1)(n+2)}$. Then we have
 
 $$
 \begin{align*}
@@ -433,6 +378,7 @@ $$
 &=\frac{1}{3}\left(1+\frac{1}{2}+\frac{1}{3}-\frac{1}{n}-\frac{1}{n+1}-\frac{1}{n+2}\right).
 \end{align*}
 $$
+
 This implies that the series converges and that 
 
 $$
@@ -442,14 +388,15 @@ $$
 
 ::::::
 
-If we inspect the last three examples, we see that the sum of a telescoping series is the addition of the first $q$ terms of the sequence $(b_n)$ minus $q$ times the limit of the sequence $(b_n)$, which is a direct consequence of the telescoping property. This leads to the following theorem:
+If we inspect these examples, we see that the sum of a telescoping series is the addition of the first $q$ terms of the sequence $(b_n)$ minus $q$ times the limit of the sequence $(b_n)$. This leads to the following theorem:
 
 ::::{prf:theorem} Telescoping series
 :label: Thm:Series:SumTelescopingSeries
-If $\displaystyle\sum_{n=p}^{\infty}a_n$ is a telescoping series with $a_n=b_{n}-b_{n+q}$ for all $n\in\{p,p+1,p+2,\ldots\}$ and some integer $q\geq1$, then we have
+
+If $\displaystyle\sum_{n=p}^{\infty}a_n$ is a telescoping series with a sequence $\left(b_n\right)_{n=p}^{\infty}$ such that $a_n=b_{n}-b_{n+q}$ for all $n\in\{p,p+1,p+2,\ldots\}$ and some integer $q\geq1$, then we have
 
 $$
-\sum_{n=p}^{\infty}a_n=\sum_{n=p}^{q}b_n-q\cdot\lim_{n\to\infty}b_n,
+\sum_{n=p}^{\infty}a_n=\sum_{n=p}^{p+q-1}b_n-q\cdot\lim_{n\to\infty}b_n,
 $$
 
 provided that the limit $\lim\limits_{n\to\infty}b_n$ exists.
@@ -458,7 +405,7 @@ If the limit $\lim\limits_{n\to\infty}b_n$ does not exist, the series $\displays
 ::::
 
 ::::{admonition} Proof of {prf:ref}`Thm:Series:SumTelescopingSeries`
-:class: tudproof
+:class: tudproof, dropdown
 
 The $N$th partial sum of the series $\displaystyle\sum_{n=p}^{\infty}a_n$ is
 
@@ -468,7 +415,6 @@ s_N &= \sum_{n=p}^Na_n \\
 &= \sum_{n=p}^N(b_n - b_{n+q}) \\
 &= \sum_{n=p}^Nb_n- \sum_{n=p}^Nb_{n+q} \\
 &= \sum_{n=p}^Nb_n - \sum_{n=p+q}^{N+q}b_n \\
-&= \sum_{n=p}^{p+q-1}b_n + \sum_{n=p+q}^Nb_n - \sum_{n=p+q}^{N+q}b_n \\
 &= \sum_{n=p}^{p+q-1}b_n - \sum_{n=N+1}^{N+q}b_n.
 \end{align*}
 $$
@@ -496,10 +442,11 @@ If the limit $\lim\limits_{N\to\infty}b_N$ does not exist, the limit of the sequ
 
 ## Alternating series
 
-In {prf:ref}`Def:Sequences:AlternatingSequence` we defined an *alternating sequence* being a sequence $(a_n)$ with $a_na_{n+1}<0$ for all $n$, meaning every two consecutive terms have opposite signs. Trying to add the terms of such an alternating sequence leads to an *alternating series*.
+In {prf:ref}`Def:Sequences:AlternatingSequence` we defined an *alternating sequence* as a sequence $(a_n)$ with $a_na_{n+1}<0$ for all $n$, meaning that every two consecutive terms have opposite signs. Trying to add the terms of such an alternating sequence leads to an *alternating series*.
 
 ::::::{prf:definition}
 :label: Def:Series:AlternatingSeries
+
 An **alternating series** is a series whose terms are alternately positive and negative, that is, it is a series of the form
 
 $$
@@ -515,13 +462,13 @@ You already have seen examples of alternating series in {prf:ref}`Ex:Series:Abso
 ::::::{prf:example}
 :label: Ex:Series:AlternatingSeries1
 
-We investigate the series $\displaystyle\sum_{n=1}^{\infty}(-1)^n\frac{n}{n+1}$. The first part of this series is
+We investigate the series
 
 $$
--\frac{1}{2}+\frac{2}{3}-\frac{3}{4}+\frac{4}{5}-\frac{5}{6}+\cdots.
+\sum_{n=1}^{\infty}(-1)^n\frac{n}{n+1}=-\frac{1}{2}+\frac{2}{3}-\frac{3}{4}+\frac{4}{5}-\frac{5}{6}+\cdots.
 $$
 
-Since $a_n=(-1)^nb_n$ with $b_n=\dfrac{n}{n+1}>0$ for all $n\in\{1,2,3,\ldots\}$ and $(-1)^n$ is alternating between $-1$ and $1$ it is clear that two consecutive terms have opposite signs: $a_na_{n+1}<0$ for all $n\in\{1,2,3,\ldots\}$.
+Let $a_n=\displaystyle(-1)^n\frac{n}{n+1}$, then we have $a_n=(-1)^nb_n$ with $b_n=\dfrac{n}{n+1}>0$ for all $n\in\{1,2,3,\ldots\}$. Since $(-1)^n$ is alternating between $-1$ and $1$ and $b_n>0$ it is clear that two consecutive terms have opposite signs: $a_na_{n+1}<0$ for all $n\in\{1,2,3,\ldots\}$.
 
 Note that $\displaystyle\lim\limits_{n\to\infty}b_n=1$, which implies that $\displaystyle\lim\limits_{n\to\infty}a_n$ does not exist.  So, by the {prf:ref}`test for divergence <Thm:Series:GeneralTermCorollary>` the series is divergent.
 
@@ -537,7 +484,7 @@ At least, the absolute value of the general term $b_n$ should tend to zero. Furt
 
 :::::{prf:theorem} Alternating series test
 :label: Thm:Series:AlternatingSeriesTest
-If the *alternating series* $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}b_n$ with $b_n>0$ satisfies
+If the *alternating series* $\displaystyle\sum_{n=p}^{\infty}(-1)^{n-p}b_n$ with $b_n>0$ satisfies
 
 1) $b_{n+1}\leq b_n$ for all $n$,
 
@@ -548,14 +495,15 @@ then the series converges.
 
 ::::{prf:remark}
 :label: Rmk:Series:AlternatingSeriesTest
-If the first term of the alternating series is negative, i.e. the series is of the form $\displaystyle\sum_{n=1}^{\infty}(-1)^nb_n$ with $b_n>0$, then the conditions for convergence are the same.
+
+If the first term of the alternating series is negative, i.e. the series is of the form $\displaystyle\sum_{n=p}^{\infty}(-1)^{n-p+1}b_n$ with $b_n>0$, then the conditions for convergence are the same.
 ::::
 
 ::::::{note}
 Sometimes the alternating series test is called the **Leibniz criterion**, named after the German mathematician [Gottfried Wilhelm Leibniz (1646-1716)](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz).
 ::::::
 
-Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, let us first have a visualisation of the alternating series test, which is given in {numref}`Fig:Series:AlternatingSeriesTest`. Consider your series satisfies the conditions of the alternating series test, so $b_n$ is a positive ànd decreasing sequence that tends to zero. Now draw the real number line and put a mark at $0$. Next, mark each of the partial sums $s_1, s_2, s_3, s_4, s_5, \ldots$ on the real number line.
+Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, we remark that we may take $p=1$ without loss of generality. Then let us have a visualisation of the alternating series test, which is given in {numref}`Fig:Series:AlternatingSeriesTest`. Suppose that the series satisfies the conditions of the alternating series test, so $\left(b_n\right)$ is a positive and decreasing sequence that tends to zero. Now draw the real number line and put a mark at $0$. Next, mark each of the partial sums $s_1, s_2, s_3, s_4, s_5, \ldots$ on the real number line.
 
 :::{figure} Images/alternating.png
 :width: 95%
@@ -571,7 +519,7 @@ Replace {numref}`Fig:Series:AlternatingSeriesTest` with an applet.
 Make $b_n$ a function of $n$ that the user can change to see how the graph changes?
 :::
 
-The alternating nature of the series implies $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $b_n$ is a decreasing sequence that tends to zero, the amount you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to a certain number $s$. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of $s$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $s$, but both sequences seem to converge to that same number $s$.
+The alternating nature of the series implies that $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $\left(b_n\right)$ is a decreasing sequence that tends to zero, the distance you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to each other. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of a certain number $S$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $S$, but both sequences seem to converge to that same number $S$.
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`
 :class: tudproof, dropdown
@@ -594,27 +542,28 @@ $$
 s_{2n}=b_1-(b_2-b_3)-(b_4-b_5)-\cdots-(b_{2n-2}-b_{2n-1})-b_{2n}\leq b_1.
 $$
 
-Hence the sequence $(s_{2n})$ of even partial sums is strictly increasing and bounded above and therefore convergent. Say: $\lim\limits_{n\to\infty}s_{2n}=s$. Then we have
+Hence the sequence $(s_{2n})$ of even partial sums is strictly increasing and bounded above and therefore convergent. Say: $\lim\limits_{n\to\infty}s_{2n}=S$. Then we have
 
 $$
-\lim\limits_{n\to\infty}s_{2n+1}=\lim\limits_{n\to\infty}(s_{2n}+b_{2n+1})=\lim\limits_{n\to\infty}s_{2n}+\lim\limits_{n\to\infty}b_{2n+1}=s+0=s.
+\lim\limits_{n\to\infty}s_{2n+1}=\lim\limits_{n\to\infty}(s_{2n}+b_{2n+1})=\lim\limits_{n\to\infty}s_{2n}+\lim\limits_{n\to\infty}b_{2n+1}=S+0=S.
 $$  
   
-Since both the sequence of even and the sequence of odd partial sums converge to $s$, we conclude that $\lim\limits_{n\to\infty}s_n=s$ and this implies that the series converges.
+Since both the sequence of even and the sequence of odd partial sums converge to $s$, we conclude that $\lim\limits_{n\to\infty}s_n=S$ and this implies that the series converges.
 :::
 
-Let us put the alternating series test to the test by applying it to some examples:
+Let us apply the alternating series test to some examples:
 
 ::::::{prf:example}
 :label: Ex:Series:AlternatingSeries2
-We consider the series $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\frac{n^2}{n^3+1}$ and investigate the convergence.
+
+We consider the series $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}\frac{n^2}{n^3+1}$ and investigate its convergence behaviour.
 
 It is an alternating series, with $b_n=\displaystyle\frac{n^2}{n^3+1}>0$ for all $n$.
 
 If we define $f(x)=\displaystyle\frac{x^2}{x^3+1}$, we obtain
 
 $$
-f'(x)=\frac{2x(x^3+1)-3x^4}{(x^3+1)^2}=\frac{x(2-x^3)}{(x^3+1)^2}<0\quad\text{for}\quad x>1.
+f'(x)=\frac{(x^3+1)\cdot2x-x^2\cdot 3x^2}{(x^3+1)^2}=\frac{x(2-x^3)}{(x^3+1)^2}<0\quad\text{for}\quad x>\sqrt[3]{2}.
 $$
 
 This implies that $b_{n+1}\leq b_n$ for $n\geq2$. We also have that $b_1=\frac{1}{2}$ and $b_2=\frac{4}{9}$, so the sequence $(b_n)$ is non-increasing for $n\geq1$.
@@ -638,20 +587,20 @@ Now consider the series $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}b_n$ with
 $$
 b_n=\begin{cases}
 \dfrac{2}{n+3} & \text{if $n$ is odd},\\
-\dfrac{4}{(n+2)^2} & \text{if $n$ is even}.
+\left(\dfrac{2}{n-1+3}\right)^2 & \text{if $n$ is even}.
 \end{cases}
 $$
 
 First we take a look at the "odd sequence" $(b_{2n+1})$:
 
 $$
-\lim\limits_{n\to\infty}b_{2n+1}=\lim\limits_{n\to\infty}\frac{2}{2n+4} = 0
+\lim\limits_{n\to\infty}b_{2n+1}=\lim\limits_{n\to\infty}\frac{2}{2n+4} = 0.
 $$
 
 For the "even sequence" $(b_{2n})$ we have
 
 $$
-\lim\limits_{n\to\infty}b_{2n}=\lim\limits_{n\to\infty}\frac{4}{(2n+2)^2} = 0
+\lim\limits_{n\to\infty}b_{2n}=\lim\limits_{n\to\infty}\frac{4}{(2n+2)^2} = 0.
 $$
 
 So all terms of the sequence $(b_n)$ tend to zero, and the first condition of the alternating series test is satisfied. Next we check whether the sequence $(b_n)$ is non-increasing.
@@ -670,35 +619,60 @@ $$
 
 As $\dfrac{1}{k+1}>\dfrac{1}{(k+1)^2}$ for all $k\geq1$, we have $b_{2n+1}>b_{2n}$ for all $n\geq1$. Hence the sequence $(b_n)$ is not _always_ non-increasing, so the second condition of the alternating series test is not satisfied. Therefore, we cannot conclude that the series $\displaystyle\sum_{n=1}^{\infty}(-1)^{n-1}b_n$ is convergent by the alternating series test.
 
-To further investigate the convergence of this series, we need more tests that we do not have yet.
+To further investigate the convergence behaviour of this series, we need more tests that we do not have yet.
 
 ::::::
 
-If an alternating series satisfies the conditions of the alternating series test, and so converges, we can also estimate this sum with an upper bound for the remainder in that estimation. This is given by the following theorem:
+In the previous section we mentioned the {prf:ref}`Cauchy product <Thm:Series:CauchyProduct>` of two series, which might be divergent even though both original series are convergent. Here is an example:
+
+:::::{prf:example}
+:label: Ex:Series:CauchyProductExample
+
+Let $a_n=b_n=\dfrac{(-1)^n}{\sqrt{n+1}}$, then both $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ are conditionally convergent by {prf:ref}`Thm:Series:AlternatingSeriesTest`. Now, the *Cauchy product* of the two series equals $\displaystyle\sum_{n=0}^{\infty}c_n$ with
+
+$$
+\begin{align*}
+c_n&=\sum_{k=0}^na_kb_{n-k}\\
+&=\sum_{k=0}^n\frac{(-1)^k}{\sqrt{k+1}}\frac{(-1)^{n-k}}{\sqrt{n-k+1}}\\
+&=(-1)^n\sum_{k=0}^n\frac{1}{\sqrt{k+1}}\frac{1}{\sqrt{n-k+1}}.
+\end{align*}
+$$
+
+Since $\sqrt{k+1}\,\sqrt{n-k+1}\leq\sqrt{n+1}\,\sqrt{n+1}=n+1$ for $0\leq k\leq n$ we conclude that
+
+$$
+|c_n|=\sum_{k=0}^n\frac{1}{\sqrt{k+1}}\frac{1}{\sqrt{n-k+1}}\geq\sum_{k=0}^n\frac{1}{n+1}=\frac{n+1}{n+1}=1.
+$$
+
+This shows that $\lim\limits_{n\to\infty}c_n\neq0$, which implies that the series $\displaystyle\sum_{n=0}^{\infty}c_n$ diverges.
+:::::
+
+If an alternating series satisfies the conditions of the alternating series test, we can also estimate its sum. We can also give an upper bound for the error in that estimation. This is given by the following theorem:
 
 ::::::{prf:theorem} Estimating the sum of an alternating series
 :label: Thm:Series:EstimatingSumAlternatingSeries
 
-Let $\displaystyle\sum(-1)^{n-1}b_n$ be an alternating series with $b_n>0$ and $b_{n+1}\leq b_n$ for all $n$, and $\displaystyle\lim\limits_{n\to\infty}b_n=0$. If $s_n$ denotes the $n$th partial sum of the series and $s=\lim\limits_{n\to\infty}s_n$, then we have for the remainder $R_n=s-s_n$:
+Let $\displaystyle\sum(-1)^{n-1}b_n$ be an alternating series with $b_n>0$ and $b_{n+1}\leq b_n$ for all $n$, and $\displaystyle\lim\limits_{n\to\infty}b_n=0$. If $s_n$ denotes the $n$th partial sum of the series and $S=\lim\limits_{n\to\infty}s_n$, then we have for the remainder $R_n=S-s_n$:
 
 $$
-|R_n|=|s-s_n|\leq b_{n+1}.
+|R_n|=|S-s_n|\leq b_{n+1}.
 $$
 
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries`
 :class: tudproof, dropdown
-In the proof of the {prf:ref}`alternating series test <Thm:Series:AlternatingSeriesTest>` we have seen that the sum $s$ lies between any two consecutive partial sums $s_n$ and $s_{n+1}$. This implies that
+
+In the proof of the {prf:ref}`alternating series test <Thm:Series:AlternatingSeriesTest>` we have seen that the sum $S$ lies between any two consecutive partial sums $s_n$ and $s_{n+1}$. This implies that
 
 $$
-|s-s_n|\leq|s_{n+1}-s_n|=b_{n+1}.
+|S-s_n|\leq|s_{n+1}-s_n|=b_{n+1}.
 $$
 
 :::
 
 ::::::{prf:example}
-If we use the first $10$ terms of the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ to approximate its sum, what can we say about the error?
+If we use the first $10$ terms of the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ to approximate its sum $S$, what can we say about the error?
 
 The $10$th partial sum is
 
@@ -711,10 +685,10 @@ s_{10}&=\sum_{n=1}^{10}\frac{(-1)^{n-1}}{n^2}\\
 \end{align*}
 $$
 
-Then {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` implies that the remainder satisfies:
+Since $b_n=\displaystyle\frac{1}{n^2}$, {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` implies that the remainder satisfies:
 
 $$
-|R_{10}|=|s-s_{10}|\leq\dfrac{1}{121}\approx0.00826.
+|R_{10}|=|S-s_{10}|\leq b_{11}=\dfrac{1}{121}\approx0.00826.
 $$
 
 ::::::
@@ -722,11 +696,11 @@ $$
 ::::::{prf:example}
 :label: Ex:Series:ApproximationSum
 
-Consider the series $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}$ with sum $s$ and let $s_N=\displaystyle\sum_{n=2}^N\frac{(-1)^n}{n!}$.
+Consider the series $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}$ with sum $S$ and let $s_N=\displaystyle\sum_{n=2}^N\frac{(-1)^n}{n!}$.
 
-We want to approximate the sum $s$ with the $N$th partial sum $s_N$ such that the approximation is correct to three decimal places using the smallest possible $N$.
+We want to approximate the sum $S$ with the $N$th partial sum $s_N$ such that the approximation is correct to three decimal places using the smallest possible $N$.
 
-An accuracy of three decimal places means that the error can be at most $0.0005$. Hence, we want to find the smallest $N$ such that $|R_N|=|s-s_N|\leq0.0005$.
+An accuracy of three decimal places means that the error can be at most $0.0005$. Hence, we want to find the smallest $N$ such that $|R_N|=|S-s_N|\leq0.0005$.
 
 The $N$th remainder satisfies
 
@@ -734,7 +708,7 @@ $$
 |R_N|\leq\dfrac{1}{(N+1)!}.
 $$
 
-Using the required accuracy of $0.0005$, we find that we need to find the smallest $N$ such that
+If we want an accuracy of $0.0005$, we find that we need to find the smallest $N$ such that
 
 $$
 \frac{1}{(N+1)!}<0.0005=\frac{1}{2000}\quad\Longleftrightarrow\quad(N+1)!>2000. 

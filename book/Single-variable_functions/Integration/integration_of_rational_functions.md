@@ -125,6 +125,7 @@ $$
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsExample2
+
 Now we take a look at $\displaystyle\int\frac{6x^2-4x-1}{2x^3+x^2-x}\,dx$.
 
 Note that the integrand is a proper rational function since the degree of the numerator is less than the degree of the denominator. Furthermore, we have $2x^3+x^2-x=2x(x-\frac12)(x+1)$ and therefore
@@ -156,11 +157,13 @@ $$
 
 ::::{exercise}
 :label: Exc:Integration:RationalFunctionsExercise1
+
 Prove that $\displaystyle\int\frac{dx}{x^2-\alpha^2}=\frac{1}{2\alpha}\ln\left|\frac{x-\alpha}{x+\alpha}\right|+C$ for $\alpha\neq0$.
 ::::
 
 :::{admonition} Solution of {numref}`Exc:Integration:RationalFunctionsExercise1`
 :class: solution, dropdown
+
 Note that $x^2-\alpha^2=(x-\alpha)(x+\alpha)$ and
 
 $$
@@ -184,6 +187,7 @@ If the partial fraction decomposition of a proper rational function contains rep
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsExample3
+
 Consider $\displaystyle\int\frac{x^2}{x^2+2x+1}\,dx$.
 
 We have
@@ -210,6 +214,7 @@ $$
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsExample4
+
 We will evaluate $\displaystyle\int\frac{x(3x+5)}{(x+1)^3}\,dx$.
 
 Note that the integrand is a proper rational function and
@@ -261,6 +266,7 @@ $$
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsExample6
+
 Consider $\displaystyle\int\frac{2x+5}{x^2+4x+8}\,dx$.
 
 Note that $x^2+4x+8=(x+2)^2+4$ and with that the integrand already becomes a partial fraction decomposition. Hence, we have
@@ -293,6 +299,7 @@ If the partial fraction decomposition of a proper rational function contains rep
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsExample7
+
 Consider $\displaystyle\int\frac{2x^7+x^6+12x^5+5x^4+16x^3+8x^2+4x+4}{(x^2+1)^2(x^2+2)^2}\,dx$.
 
 Using some tedious computations, the partial fraction decomposition of the integrand gives
@@ -321,10 +328,11 @@ $$
 \int\frac{dx}{(x^2+1)^2}\quad\text{and}\quad\int\frac{dx}{(x^2+2)^2}.
 $$ 
 
-To show you how to handle these integrals, we give two short examples next. For more details we refer to {numref}`Sec:Integration:TrigonometricFunctions`.
+To show how to handle these integrals, we give two relative simple examples next. For more general forms we refer to {numref}`Sec:Integration:TrigonometricFunctions`.
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsRepeatedExample1
+
 We integrate $\dfrac{1}{(1+x^2)^2}$ over the interval $[0,1]$.
 
 Using the substitution $x=\tan(t)$ from case 6 in {prf:ref}`Thm:RationalFunctions:Cases`, we find that $t=0$ if $x=0$ and $t=\frac{1}{4}\pi$ if $x=1$. Hence, we have
@@ -347,6 +355,7 @@ $$
 
 ::::::{prf:Example}
 :label: Ex:Integration:RationalFunctionsRepeatedExample2
+
 We evaluate $\displaystyle\int_{1}^{\sqrt{3}}\frac{dx}{(1+x^2)^3}$.
 
 Again we use $x=\tan(t)$ and therefore
