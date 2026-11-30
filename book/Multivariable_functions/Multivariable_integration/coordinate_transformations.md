@@ -1,6 +1,6 @@
 (Sec:MultivariableIntegration:TransformationsR2)=
 
-# Coordinate transformations in $\mathbb{R}^2$
+# Coordinate transformations for double integrals
 
 - Double integral using general coordinate transform
   - Double integral in polar coordinates as an example.

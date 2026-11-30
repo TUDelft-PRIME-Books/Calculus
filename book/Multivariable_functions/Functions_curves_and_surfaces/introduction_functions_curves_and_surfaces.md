@@ -1,5 +1,5 @@
 (Chapter:FunctionsCurvesAndSurfaces)=
-# Functions and equations
+# Multivariable functions and equations
 
 In this chapter: Under Construction
 

@@ -17,7 +17,7 @@ In {numref}`Sec:CurvesR2` we have studied curves in $\mathbb{R}^2$. Of course, c
 
 ## Curves and parametrisations
 
-We often think of curves as lines that are not necessarily straight. In order to turn this into a more mathematical definition, we will define curves in termes of the parametrisations that describe them.
+We often think of curves as lines that are not necessarily straight. In order to turn this into a more mathematical definition, we will define curves in terms of the parametrisations that describe them.
 
 ::::::{prf:definition} 
 :label: Def:Curves3d:ParamCurve
@@ -75,7 +75,7 @@ In some cases, it is important to specify that a parametrisation covers each poi
 
 ::::::{prf:definition} 
 :label: Def:Curves3d:SelfIntersect
-Let $\mathcal{C}$ be a space curve with paramametrisation $\mathbf{r}(t)$ for $t\in I$. 
+Let $\mathcal{C}$ be a space curve with parametrisation $\mathbf{r}(t)$ for $t\in I$. 
 
 If $\mathcal{C}$ is not closed, we say that $\mathcal{C}$ is **simple** or **non-self intersecting** when for all $t_1,t_2\in I$ with $t_1\neq t_2$ we have $\mathbf{r}(t_1)\neq\mathbf{r}(t_2)$; otherwise $\mathcal{C}$ **self-intersects**. 
 
@@ -97,9 +97,16 @@ $$
 
 So when we project the curve onto the $xy$-plane[^FootnoteProj] we see a circle with radius $4$. According to {prf:ref}`Thm:CurvesR2:EllipseParam`, this circle is traversed three times in counterclockwise direction, when viewed from above. In particular, the curve $\mathcal{C}$ lies on the cylinder $x^2+y^2=16$, i.e. the cylinder of which the axis is the $z$-axis and which has radius $4$. Of course, we are not only interested in what happens with $x$ and $y$, as $z$ plays an equally important role. We observe that $z$ grows linearly as a function of $t$. At $t=\pi$, $t=2\pi$ and $t=3\pi$ the position vector $\mathbf{r}(t)$ is right above the initial point $\mathbf{r}(0)$. We conclude that the curve is a *circular helix*,  that goes around the cylinder $x^2+y^2=16$ three times. Since each point on the curve is only covered once by the parametrisation, the curve is simple.
 
-:::{todo}
-Include an applet of the curve.
+
+:::{figure}
+:name: Fig:Curves3d:Helix
+A space curve in the shape of a helix.
 :::
+
+:::{todo}
+Include an applet of the curve in {numref}`Fig:Curves3d:Helix`.
+:::
+
 ::::::
 
 ::::::{prf:example} 
@@ -159,10 +166,16 @@ $$
  y=1-2\cos(t)-4\sin(t).
 $$
 
-As such, we find that $\mathbf{r}(t)=\begin{pmatrix}3\cos(t)\\ 1-2\cos(t)-4\sin(t)\\ 3\sin(t)\end{pmatrix}$ for $0\leq t\leq 2\pi$ is a parametristion of the curve of intersection $\mathcal{C}$. Of course, there are many other parametrisations possible for this curve.
+As such, we find that $\mathbf{r}(t)=\begin{pmatrix}3\cos(t)\\ 1-2\cos(t)-4\sin(t)\\ 3\sin(t)\end{pmatrix}$ for $0\leq t\leq 2\pi$ is a parametrisation of the curve of intersection $\mathcal{C}$. Of course, there are many other parametrisations possible for this curve.
+
+:::{figure}
+:name: Fig:Curves3d:IntersectionSurface
+
+The cylinder $S$, the plane $P$ and the curve $\mathcal{C}$.
+:::
 
 :::{todo}
-Include an applet showing $S$, $P$ and $\mathcal{C}$, preferable with a slider (or something) moving $t$ along the curve.
+Include an applet in {numref}`Fig:Curves3d:IntersectionSurface` showing $S$, $P$ and $\mathcal{C}$, preferable with a slider (or something) moving $t$ along the curve.
 :::
 
 ::::::
@@ -182,7 +195,7 @@ $$
  4y-xz=3.
 $$
 
-It is not immediately obvious how we should paramterise this curve. It pays off to first eliminate one of the variables. Since in both equations, we only see constant multiples of $y$, we can subtract two times the equation for $S_1$ from the one for $S_2$ to obtain the equation
+It is not immediately obvious how we should parameterise this curve. It pays off to first eliminate one of the variables. Since in both equations, we only see constant multiples of $y$, we can subtract two times the equation for $S_1$ from the one for $S_2$ to obtain the equation
 
 $$
  -6x^3+2z-xz=-5,
@@ -248,9 +261,24 @@ Since the lines $\begin{cases}z&=2y+20\\ x&=2\end{cases}$ and $\begin{cases}z&=2
 
 So the curve $\mathcal{C}$ consists of two branches: one for parameter values $t<2$ and one for parameter values $t>2$. This can also be seen when plotting the curve.
 
+:::{figure}
+:name: Fig:Curves3d:IntersectionSurface2
+
+The surfaces $S_1$ and $S_2$ and the curve $\mathcal{C}$.
+:::
+
 :::{todo}
-Include an applet with $S_1$, $S_2$ and $\mathcal{C}$.
+Include an applet in {numref}`Fig:Curves3d:IntersectionSurface2` with $S_1$, $S_2$ and $\mathcal{C}$.
 :::
 ::::::
 
 
+:::{todo}
+Add reflection questions to {numref}`Section:Curves3d`.
+:::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Section:Curves3d`.
+:::

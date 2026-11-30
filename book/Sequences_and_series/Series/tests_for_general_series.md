@@ -50,7 +50,7 @@ Consider the series $\displaystyle\sum a_n$. Then
 
 ::::::
 
-:::{remark}
+:::{prf:remark}
 In all other cases, such as $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=1$ the test is inconclusive: the series $\displaystyle\sum a_n$ might be absolutely convergent, conditionally convergent, or divergent. See {prf:ref}`Ex:Series:RatioTest3` and {prf:ref}`Ex:Series:RatioTest4`.
 :::
 
@@ -70,7 +70,7 @@ $$
 \end{align*}
 $$
   
-So we have: $|a_{N+k}| < |a_N|r^k$ for $k=1,2,3,\ldots$. Now the series $\displaystyle\sum_{k=1}^{\infty}|a_N|r^k$ is convergent because it is a geometric series with common ratio $r$ and $0 < r < 1$. This implies that the series $\displaystyle\sum_{n=N+1}^{\infty}|a_n|=\sum_{k=1}^{\infty}|a_{N+k}|$ is convergent by the {prf:ref}`comparison test <Thm:Series:ComparisonTest>`. Hence the series $\displaystyle\sum|a_n|$ is convergent.
+So we have: $|a_{N+k}| < |a_N|r^k$ for $k=1,2,3,\ldots$. Now the series $\displaystyle\sum_{k=1}^{\infty}|a_N|r^k$ is convergent because it is a geometric series with common ratio $r$ and $0 < r < 1$. This implies that the series $\displaystyle\sum_{n=N+1}^{\infty}|a_n|=\sum_{k=1}^{\infty}|a_{N+k}|$ is convergent by the {prf:ref}`comparison test <Thm:Series:DirectComparisonTest>`. Hence the series $\displaystyle\sum|a_n|$ is convergent.
 
 2) If $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=L>1$ or $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\infty$, then the ratio $\displaystyle\left|\frac{a_{n+1}}{a_n}\right|$ will eventually be greater than $1$, that is: there exists an integer $N$ such that $\displaystyle\left|\frac{a_{n+1}}{a_n}\right|>1$ for all $n\geq N$. This implies $|a_{n+1}|>|a_n|$ for all $n\geq N$ and therefore $\lim\limits_{n\to\infty}a_n\neq0$. This implies that the series $\displaystyle\sum|a_n|$ is convergent by the {prf:ref}`test for divergence <Thm:Series:GeneralTermCorollary>`.
 
@@ -245,7 +245,7 @@ Consider the series $\displaystyle\sum a_n$. Then
 
 ::::::
 
-:::{remark}
+:::{prf:remark}
 In all other cases, such as $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}=1$ the test is inconclusive: the series $\displaystyle\sum a_n$ might be absolutely convergent, conditionally convergent, or divergent. See {prf:ref}`Ex:Series:RootTest3` and {prf:ref}`Ex:Series:RootTest4`.
 :::
 

@@ -1,3 +1,4 @@
+(Sec:Curves:Functions)=
 # Vector functions
 
 ## Introduction
@@ -507,3 +508,13 @@ $$
 where $\mathbf{C}$ is a vector of integration constants, i.e. $\mathbf{C}=\begin{pmatrix} C_1\\ C_2\\ C_3\end{pmatrix}$.
 
 ::::::
+
+:::{todo}
+Add reflections questions to {numref}`Sec:Curves:Functions`.
+:::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Sec:Curves:Functions`.
+:::

@@ -1,7 +1,8 @@
-# First-order autonomous differential equations
+# Stability of solutions
 
 In this section we cover:
 
+- Stability in general
 - autonomous first-order differential equations:
     - Autonomous equations
     - Stability by y'vs y plots
