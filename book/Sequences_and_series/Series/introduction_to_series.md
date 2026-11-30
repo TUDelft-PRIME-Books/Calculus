@@ -32,7 +32,7 @@ since the result grows beyond any finite real number.
 :::::
 
 :::::{prf:example}
-:label: Ex:SeriesIntro:GeometricSeriesExample1
+:label: Ex:Series:GeometricSeriesExample
 
 $$
 \sum_{n=1}^{\infty}\frac{1}{2^n}=\frac{1}{2}+\frac{1}{4}+\frac{1}{8}+\frac{1}{16}+\frac{1}{32}+\cdots=1.
@@ -128,18 +128,18 @@ For simplicity we will use the following notation:
 ::::{prf:notation}
 :label: Not:Series:Sum
 
-If a series $\displaystyle\sum_{n=p}^{\infty}a_n$ has the sum $s$, then we just write
+If a series $\displaystyle\sum_{n=p}^{\infty}a_n$ has the sum $S$, then we just write
 
 $$
-\sum_{n=p}^{\infty}a_n=s.
+\sum_{n=p}^{\infty}a_n=S.
 $$
 
 ::::
 
-In {prf:ref}`Ex:SeriesIntro:GeometricSeriesExample1` we showed that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n}=1$. Now we use the definition to obtain this result.
+In {prf:ref}`Ex:Series:GeometricSeriesExample` we showed that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n}=1$. Now we use the definition to obtain this result.
 
 :::::{prf:example}
-:label: Ex:SeriesIntro:GeometricSeriesExample2
+:label: Ex:SeriesIntro:GeometricSeriesExample
 
 Note that we have
 
@@ -198,12 +198,12 @@ $$
 
 Without loss of generality we assume that $p\leq q$. The case $p=q$ is trivial, so let $p<q$. 
 
-If $\displaystyle\sum_{n=q}^{\infty}a_n$ is convergent with sum $s$, then
+If $\displaystyle\sum_{n=q}^{\infty}a_n$ is convergent with sum $S$, then
 
 $$
 \begin{align*}
 \sum_{n=p}^{\infty}a_n&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+\sum_{n=q}^{\infty}a_n\\
-&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+s.
+&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+S.
 \end{align*}
 $$
 
@@ -216,6 +216,7 @@ A direct consequence of the definition of a convergent series is:
 
 ::::::{prf:theorem}
 :label: Thm:Series:GeneralTerm
+
 If the series $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}a_n=0$.
 ::::::
 
@@ -224,10 +225,10 @@ If the series $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\inf
 
 Let $\left(s_n\right)$ be the sequence of partial sums of the series $\displaystyle\sum a_n$.
 
-If $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}s_n=s$ exists. Then we have
+If $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}s_n=S$ exists. Then we have
 
 $$
-\lim_{n\to\infty}a_n=\lim_{n\to\infty}\left(s_n-s_{n-1}\right)=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=s-s=0.
+\lim_{n\to\infty}a_n=\lim_{n\to\infty}\left(s_n-s_{n-1}\right)=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=S-S=0.
 $$
 
 ::::::
@@ -242,6 +243,7 @@ This is shown by the following example:
 
 ::::::{prf:example} The harmonic series
 :label: Ex:Series:HarmonicSeries
+
 Consider the **harmonic series** $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$.
 
 First note that $\lim\limits_{n\to\infty}\dfrac{1}{n}=0$, so the general term of the series tends to zero.
@@ -375,6 +377,7 @@ If you have determined that an infinite series $\displaystyle\sum_{n=1}^{\infty}
 
 ::::{prf:theorem}
 :label: Thm:Series:CalculatingSums
+
 If the series $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $A$, the series $\displaystyle\sum_{n=p}^{\infty}b_n$ is convergent with sum $B$, $c$ is a number and $t$ is an integer, then we have
 
 $$
@@ -399,10 +402,11 @@ We can also multiply two series, which leads to another series called the **Cauc
 
 ::::::{prf:theorem} Cauchy product
 :label: Thm:Series:CauchyProduct
-Let $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ be two series, then
+
+Let $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ be two series, then the product of the two series equals a series $\displaystyle\sum_{n=0}^{\infty}c_n$ with
 
 $$
-\left(\sum_{n=0}^{\infty}a_n\right)\left(\sum_{n=0}^{\infty}b_n\right)=\sum_{n=0}^{\infty}c_n\quad\text{with}\quad c_n=\sum_{k=0}^na_kb_{n-k}.
+c_n=\sum_{k=0}^na_kb_{n-k}=a_0b_n+a_1b_{n-1}+\cdots+a_{n-1}b_1+a_nb_0.
 $$
 
 ::::::
@@ -423,6 +427,7 @@ We start with a new definition:
 
 ::::::{prf:definition} Absolute convergence
 :label: Def:Series:AbsoluteConvergence
+
 A series $\displaystyle\sum_{n=p}^{\infty} a_n$ is called **absolutely convergent** if the series of absolute values $\displaystyle\sum_{n=p}^{\infty}|a_n|$ is convergent.
 ::::::
 
@@ -430,6 +435,7 @@ One of the most important results about absolute convergence is that if a series
 
 ::::::{prf:theorem}
 :label: Thm:Series:AbsoluteConvergence
+
 If a series $\displaystyle\sum a_n$ is absolutely convergent, then it is convergent.
 ::::::
 
@@ -452,13 +458,13 @@ q_N = \sum_{n=1}^N a_n^-.
 \end{align*}
 $$
 
-From the convergence of $\displaystyle\sum|a_n|$ we have that $\lim\limits_{N\to\infty}t_N=t$ exists. We also have that 
+From the convergence of $\displaystyle\sum|a_n|$ we have that $\lim\limits_{N\to\infty}t_N=T$ exists. We also have that 
 
 $$
 t_{N+1}-t_N = \sum_{n=1}^{N+1}|a_n|-\sum_{n=1}^N|a_n| = |a_{N+1}|\geq0,
 $$
 
-so the sequence $\left(t_N\right)$ is non-decreasing with $t$ as an upper bound: $t_N\leq t$ for all $N$.
+so the sequence $\left(t_N\right)$ is non-decreasing with $t$ as an upper bound: $t_N\leq T$ for all $N$.
 
 For the partial sum $p_N$ we have
 
@@ -469,7 +475,7 @@ $$
 so the sequence $\left(p_N\right)$ is non-decreasing. Also,
 
 $$
-p_N = \sum_{n=1}^N a_n^+ \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq t,
+p_N = \sum_{n=1}^N a_n^+ \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq T,
 $$
 
 which makes the sequence $\left(p_N\right)$ bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(p_N\right)$ is convergent, so $\lim\limits_{N\to\infty}p_N=P$ exists.
@@ -498,10 +504,10 @@ s_N&=\sum_{n=1}^Na_n=\sum_{n=1}^N(a_n^+-a_n^-)\\
 \end{align*}
 $$
 
-Because $\lim\limits_{N\to\infty}p_N=p$ and $\lim\limits_{N\to\infty}q_N=q$, we have
+Because $\lim\limits_{N\to\infty}p_N=P$ and $\lim\limits_{N\to\infty}q_N=Q$, we have
 
 $$
-\lim_{N\to\infty}s_N = \lim_{N\to\infty}\left(p_N - q_N\right) = \lim_{N\to\infty}p_N- \lim_{N\to\infty}q_N = p-q.
+\lim_{N\to\infty}s_N = \lim_{N\to\infty}\left(p_N - q_N\right) = \lim_{N\to\infty}p_N- \lim_{N\to\infty}q_N = P-Q.
 $$
 
 This shows that $\displaystyle\sum_{n=1}^{\infty}a_n$ is convergent, which proves the theorem.
@@ -544,7 +550,7 @@ $$
 t_{N+1}-t_N = \frac{1}{(N+1)^2} > 0,
 $$
 
-so the sequence $\left(t_N\right)$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(t_N\right)$ is convergent, so $\lim\limits_{n\to\infty}t_N=t$ exists.
+so the sequence $\left(t_N\right)$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(t_N\right)$ is convergent, so $\lim\limits_{n\to\infty}t_N=T$ exists.
 
 This means that the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$ is convergent, so the original series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ is absolutely convergent by {prf:ref}`Def:Series:AbsoluteConvergence`, which means that $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ is also convergent by {prf:ref}`Thm:Series:AbsoluteConvergence`.
 
@@ -552,6 +558,7 @@ This means that the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$ is co
 
 ::::::{prf:example}
 :label: Ex:Series:AbsoluteConvergence2
+
 Now we consider the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$. The absolute value series of this series is $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$, which we have shown to be divergent in {prf:ref}`Ex:Series:HarmonicSeries`.
 
 So the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$ is not absolutely convergent.
@@ -587,7 +594,7 @@ s_{2N} &= \sum_{n=1}^{2N}\frac{(-1)^{n-1}}{n} \\
 \end{align*}
 $$
 
-Because of the positivity of all terms in the sum $\displaystyle\sum_{n=1}^{N-1}\frac{1}{(2n)(2n+1)}$ and the term $\dfrac{1}{2N}$, we have found that $(s_{2N})$ is bounded from above by $1$. Also, we have already found that $(s_{2N})$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(s_{2N}\right)$ is convergent, so $\lim\limits_{n\to\infty}s_{2N}=s$ exists.
+Because of the positivity of all terms in the sum $\displaystyle\sum_{n=1}^{N-1}\frac{1}{(2n)(2n+1)}$ and the term $\dfrac{1}{2N}$, we have found that $(s_{2N})$ is bounded from above by $1$. Also, we have already found that $(s_{2N})$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(s_{2N}\right)$ is convergent, so $\lim\limits_{n\to\infty}s_{2N}=S$ exists.
 
 Now we turn to the sequence $\left(s_{2N+1}\right)$. We have
 
@@ -602,7 +609,7 @@ $$
 But this means that
 
 $$
-\lim_{N\to\infty}s_{2N+1} = \lim_{N\to\infty}s_{2N} + \lim_{N\to\infty}\frac{1}{2N+1} = s + 0 = s.
+\lim_{N\to\infty}s_{2N+1} = \lim_{N\to\infty}s_{2N} + \lim_{N\to\infty}\frac{1}{2N+1} = S + 0 = S.
 $$
 
 This tells us that all even partial sums *and* all odd partial sums converge to the same limit $S$, so all partial sums converge to $s$. Hence, the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$ is convergent.
@@ -613,6 +620,7 @@ This tells us that all even partial sums *and* all odd partial sums converge to 
 
 ::::::{prf:definition} Conditional convergence
 :label: Def:Series:RelativeConvergence
+
 A series $\displaystyle\sum a_n$ is called **conditionally convergent** if it is convergent, but not absolutely convergent.
 ::::::
 
@@ -621,6 +629,58 @@ Later we will be able to show that $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{
 ::::::
 
 This concludes our treatment of absolute and conditional convergence. As you may have noticed, showing (absolute or conditional) convergence can be a lot of work. In {numref}`Sec:Series:SpecialSeries`, we will see some special types of series for which we can easily determine whether they are convergent or divergent and find their sum if they are convergent. For other series, we will need to use more advanced tests, which we will discuss in the sections after that.
+
+## Rearrangement of the terms
+
+If we rearrange the order of terms in a finite summation, then the value of the sum remains unchanged. The same holds for absolutely convergent series. However, any conditionally convergent series can be rearranged to give a different sum. For instance, we have just noted that
+
+:::{math}
+:label: Eq:Series:Rearrange1
+
+1-\frac{1}{2}+\frac{1}{3}-\frac{1}{4}+\frac{1}{5}-\frac{1}{6}+\frac{1}{7}-\frac{1}{8}+\cdots=\ln(2).
+
+:::
+
+Multiplying by $\dfrac{1}{2}$ we obtain
+
+$$
+\frac{1}{2}-\frac{1}{4}+\frac{1}{6}-\frac{1}{8}+\cdots=\frac{1}{2}\ln(2).
+$$
+
+Inserting zeros between the terms of this series, we obtain
+
+:::{math}
+:label: Eq:Series:Rearrange2
+
+0+\frac{1}{2}+0-\frac{1}{4}+0-\frac{1}{6}+0-\frac{1}{8}+\cdots=\frac{1}{2}\ln(2).
+
+:::
+
+Now we add the series in Equation {eq}`Eq:Series:Rearrange1` and Equation {eq}`Eq:Series:Rearrange2` to find that
+
+$$
+1+\frac{1}{3}-\frac{1}{2}+\frac{1}{5}+\frac{1}{7}-\frac{1}{4}+\cdots=\frac{3}{2}\ln(2).
+$$
+
+Note that this series contains the same terms as in Equation {eq}`Eq:Series:Rearrange1` but arranged in a different order. First we take the first two positive terms, then only one negative terms, followed by the next two positive terms and again only one negative term, and so on. This leads to a larger sum than in Equation {eq}`Eq:Series:Rearrange1`.
+
+In fact, every conditionally convergent series can have any sum by rearranging its terms. To illustrate this, we note that the subseries containing only the positive terms,
+
+$$
+1+\frac{1}{3}+\frac{1}{5}+\frac{1}{7}+\cdots
+$$
+
+diverges to infinity as we will see in the next section. Similarly, the subseries containing only the negative terms,
+
+$$
+-\frac{1}{2}-\frac{1}{4}-\frac{1}{6}-\frac{1}{8}-\cdots
+$$
+
+diverges to negative infinity. Now we can obtain any sum $S$ as follows. 
+
+If $S$ is non-negative, start adding terms of the subseries with positive terms until the partial sum exceeds $S$. This is possible since the subseries with positive terms diverges to infinity. Then start adding terms of the subseries with negative terms until the partial sum is less than $S$ again. Then add more postive terms until the partial sums exceeds $S$ again. Then add more negative terms until the partial sum is again lees than $S$. If we keep repeating this procedure, eventually every term of the original series will be included, and the partial sums of the new series oscillate back and forth around $S$, converging to $S$.
+
+If $S$ is negative, then we start by adding terms of the subseries with negative terms until the partial sum is less than $S$. Then we start adding terms of the subseries with positive terms until the partial sum exceeds $S$. And so on.
 
 ## Grasple exercises
 

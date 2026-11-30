@@ -20,7 +20,7 @@ A vector $\mathbf{r}'(t)$ that appears to be tangent to the curve $\mathcal{C}$.
 :::
 
 :::{todo}
-Turn {numref}`Fig:Tangentvector` into an applet consisting of a version in $\mathbb{R}^2$ on the left and one in $\mathbb{R}^3$ on the right. It should also show r(t+h) and r(t+h)-r(t) and $\frac{1}{h}(r(t+h)-r(t))$ with a slider for $h$.
+Turn {numref}`Fig:Tangentvector` into an applet consisting of a version in $\mathbb{R}^2$ on the left and one in $\mathbb{R}^3$ on the right. It should also show $r(t+h)$ and $r(t+h)-r(t)$ and $\frac{1}{h}(r(t+h)-r(t))$ with a slider for $h$.
 :::
 
 ::::::{prf:definition} 
@@ -148,7 +148,7 @@ Then for any $t\in I$ we have that $\mathbf{r}(t)$ lies on this sphere, so we fi
 
 
 :::{todo}
-Make an applet which shows a curve on a sphere, with a position vector $\mathbf{r}(t)$ and the corresponding tangent vector $\mathbf{r}'(t)$. The applet should have label Fig:Tangentsphere (or change the references).
+Add an applet to {numref}`Fig:Tangentsphere` which shows a curve on a sphere, with a position vector $\mathbf{r}(t)$ and the corresponding tangent vector $\mathbf{r}'(t)$. The applet should have label Fig:Tangentsphere (or change the references).
 :::
 
 :::{figure}
@@ -171,7 +171,7 @@ If we want to able to define a (unit) tangent vector at each point of a curve de
 
 ::::::{prf:definition} 
 :label: Def:SlopesParamCurves:Regular
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ parametrised by a differentiable vector function $\mathbf{r}(t)$ for $t\in I$. The paramteric curve $\mathcal{C}$ is **regular** when $\mathbf{r}'$ is continuous and $\mathbf{r}'(t)\neq\mathbf{0}$ for all $t\in I$.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ parametrised by a differentiable vector function $\mathbf{r}(t)$ for $t\in I$. The parametric curve $\mathcal{C}$ is **regular** when $\mathbf{r}'$ is continuous and $\mathbf{r}'(t)\neq\mathbf{0}$ for all $t\in I$.
 
 ::::::
 
@@ -185,7 +185,7 @@ In some literature, the term smooth curve is used for what we call a regular cur
 
 ::::::{prf:definition} 
 :label: Def:SlopesParamCurves:Smooth
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ parametrised by a differentiable vector function $\mathbf{r}(t)$ for $t\in I$. The paramteric curve $\mathcal{C}$ is **smooth** when the $n$th derivative $\mathbf{r}^{(n)}$ exists for all natural numbers $n$.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ parametrised by a differentiable vector function $\mathbf{r}(t)$ for $t\in I$. The parametric curve $\mathcal{C}$ is **smooth** when the $n$th derivative $\mathbf{r}^{(n)}$ exists for all natural numbers $n$.
 
 ::::::
 
@@ -220,7 +220,7 @@ $$
 
 for $-1\leq t\leq 1$. Since $\mathbf{s}'$ is continuous and $\mathbf{s}'(t)\neq \mathbf{0}$ for $-1\leq t\leq 1$ the curve is regular with this parametrisation.
 
-The reason why this first parametrisation is not regular is that if we imagine a particle follows the trajectory prescribed by the position vector $\mathbf{r}(t)$, the particle will rest at the origin for $0\leq t\leq 1$. Since it does not move, it has no direction in which it will go next, so it has no meaningfully defined direction vector. Using the second parametristion, on the other hand, the particle will only be at the origin at $t=0$, which means that it has a meaningful direction.
+The reason why this first parametrisation is not regular is that if we imagine a particle follows the trajectory prescribed by the position vector $\mathbf{r}(t)$, the particle will rest at the origin for $0\leq t\leq 1$. Since it does not move, it has no direction in which it will go next, so it has no meaningfully defined direction vector. Using the second parametrisation, on the other hand, the particle will only be at the origin at $t=0$, which means that it has a meaningful direction.
 ::::::
 
 ::::::{prf:example} 
@@ -231,7 +231,7 @@ $$
  \mathbf{r}(t)=\begin{pmatrix}t^2\\ t^3\end{pmatrix},\qquad -1\leq t\leq 1.
 $$
 
-Then the parametrisation is smooth, in the sense that the $n$th derivative $\mathbf{r}^{(n)}$ exists for each natural number $n$. It is not smooth, though, since we note that
+Then the parametrisation is smooth, in the sense that the $n$th derivative $\mathbf{r}^{(n)}$ exists for each natural number $n$. It is not regular, though, since we note that
 
 $$
  \mathbf{r}'(0)=\begin{pmatrix}0\\ 0\end{pmatrix}.
@@ -239,9 +239,16 @@ $$
 
 In addition, we also see the lack of regularity when we plot the curve, since it has a cusp at the origin.
 
-:::{todo}
-Inculde an applet with this curve.
+:::{figure}
+:name: Fig:SlopesParamCurves:Smooth
+
+A smooth, but not a regular, curve.
 :::
+
+:::{todo}
+Add an applet to {numref}`Fig:SlopesParamCurves:Smooth`.
+:::
+
 ::::::
 
 
@@ -255,29 +262,35 @@ $$
 
 Intuitively, it makes sense that this curve does not have a regular parametrisation: it has a sharp corner at the origin, so there is no way to regularly follow the curve without suddenly changing direction. Let us see if we can make this argument more rigorous.
 
-Consider any parametrisation $\mathbf{r}(t)=\begin{pmatrix} x(t)\\ y(t)\end{pmatrix}$ for $a\leq t\leq b$ and suppose that this parametrisation is regular. Since this curve is the graph of $y=|x|$ we must have $x(t)=y(t)$ when $x(t)\geq 0$ and $x(t)=-y(t)$ when $x(t)<0$. We choose $t_0$ in such a way that $\mathbf{r}(t_0)=\begin{pmatrix}0\\ 0\end{pmatrix}$. Since we assumed that the paramtrisation is regular, we have $\mathbf{r}'(t_0)\neq \mathbf{0}$, so at least one of the two derivatives $x'(t_0)$ and $y'(t_0)$ must be nonzero. Since $x'$ and $y'$ are continuous, the derivative which is nonzero at $t_0$ must be nonzero for $t$ in an open interval $(t_0-\delta,t_0+\delta)$. On this interval, the corresponding function $x(t)$ or $y(t)$ must be strictly monotonic, i.e. either strictly increasing or strictly decreasing. Since $y(t)\geq 0$ for all $t$ and $y(t_0)=0$, $t_0$ must be a local minimum of $y$, so $y$ cannot be strictly monotonic. Hence, $x(t)$ must be strictly monotonic on $(t_0-\delta,t_0+\delta)$.
+Consider any parametrisation $\mathbf{r}(t)=\begin{pmatrix} x(t)\\ y(t)\end{pmatrix}$ for $a\leq t\leq b$ and suppose that this parametrisation is regular. Since this curve is the graph of $y=|x|$ we must have $x(t)=y(t)$ when $x(t)\geq 0$ and $x(t)=-y(t)$ when $x(t)<0$. We choose $t_0$ in such a way that $\mathbf{r}(t_0)=\begin{pmatrix}0\\ 0\end{pmatrix}$. Since we assumed that the parametrisation is regular, we have $\mathbf{r}'(t_0)\neq \mathbf{0}$, so at least one of the two derivatives $x'(t_0)$ and $y'(t_0)$ must be nonzero. Since $x'$ and $y'$ are continuous, the derivative which is nonzero at $t_0$ must be nonzero for $t$ in an open interval $(t_0-\delta,t_0+\delta)$. On this interval, the corresponding function $x(t)$ or $y(t)$ must be strictly monotonic, i.e. either strictly increasing or strictly decreasing. Since $y(t)\geq 0$ for all $t$ and $y(t_0)=0$, $t_0$ must be a local minimum of $y$, so $y$ cannot be strictly monotonic. Hence, $x(t)$ must be strictly monotonic on $(t_0-\delta,t_0+\delta)$.
 
-We now suppose that $x(t)$ is strictly increasing on $(t_0-\delta,t_0+\delta)$. Then for $t<t_0$ we have $x(t)<0$. Since for these values of $t$ we have $y(t)=-x(t)$, $\mathbf{r}'(t)$ must be a constant multiple of $\begin{pmatrix}1\\ -1\end{pmatrix}$. Since $\mathbf{r'}$ is continuous, $\mathbf{r}'(t_0)$ must be a constant multiple of $\begin{pmatrix}1\\ -1\end{pmatrix}$ as well. For $t>t_0$, we have $x(t)>0$, so then we have $y(t)=x(t)$. This means that $\mathbf{r}'(t)$ must be a constant multiple of $\begin{pmatrix}1\\ 1\end{pmatrix}$. By continuity, $\mathbf{r}'(t_0)$ is a constant multiple of $\begin{pmatrix}1\\ 1\end{pmatrix}$. The only vector that is both a constant multiple of $\begin{pmatrix}1\\ -1\end{pmatrix}$ and of $\begin{pmatrix}1\\ 1\end{pmatrix}$ is the zero vector, so $\mathbf{r}'(t_0)=\mathbf{0}$, which gives a contradiction since we assumed that the parametristion is regular. A similar argument holds when $x(t)$ is strictly decreasing.
+We now suppose that $x(t)$ is strictly increasing on $(t_0-\delta,t_0+\delta)$. Then for $t<t_0$ we have $x(t)<0$. Since for these values of $t$ we have $y(t)=-x(t)$, $\mathbf{r}'(t)$ must be a constant multiple of $\begin{pmatrix}1\\ -1\end{pmatrix}$. Since $\mathbf{r'}$ is continuous, $\mathbf{r}'(t_0)$ must be a constant multiple of $\begin{pmatrix}1\\ -1\end{pmatrix}$ as well. For $t>t_0$, we have $x(t)>0$, so then we have $y(t)=x(t)$. This means that $\mathbf{r}'(t)$ must be a constant multiple of $\begin{pmatrix}1\\ 1\end{pmatrix}$. By continuity, $\mathbf{r}'(t_0)$ is a constant multiple of $\begin{pmatrix}1\\ 1\end{pmatrix}$. The only vector that is both a constant multiple of $\begin{pmatrix}1\\ -1\end{pmatrix}$ and of $\begin{pmatrix}1\\ 1\end{pmatrix}$ is the zero vector, so $\mathbf{r}'(t_0)=\mathbf{0}$, which gives a contradiction since we assumed that the parametrisation is regular. A similar argument holds when $x(t)$ is strictly decreasing.
 
+
+:::{figure}
+:name: Fig:SlopesParamCurves:Sharp
+
+The curve defined by $y=|x|$ for $x\in[-1,1]$.
+:::
 
 :::{todo}
-Make an applet showing this curve.
+Add an applet to {numref}`Fig:SlopesParamCurves:Sharp`.
 :::
 
 ::::::
 
-For many curves that we encounter in practice, there are only finitely many points where the parameristation is not differentiable, or where the derivative is either $\mathbf{0}$ or not continuous. Such a curve can be split up into curves that are regular. Let us properly define these curves.
+For many curves that we encounter in practice, there are only finitely many points where the parametrisation is not differentiable, or where the derivative is either $\mathbf{0}$ or not continuous. Such a curve can be split up into curves that are regular. Let us properly define these curves.
 
 ::::::{prf:definition} 
 :label: Def:SlopesParamCurves:RegularPiecewise
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ parametrised by a continuous vector function $\mathbf{r}(t)$ for $t\in I$. The paramteric curve $\mathcal{C}$ is **piecewise regular** if there exists a finite set $S$ such that $\mathbf{r}$ is differentiable on $I\setminus S$,  $\mathbf{r}'$ is continuous on $I\setminus S$ and $\mathbf{r}'(t)\neq\mathbf{0}$ for all $t\in I\setminus S$.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ parametrised by a continuous vector function $\mathbf{r}(t)$ for $t\in I$. The parametric curve $\mathcal{C}$ is **piecewise regular** if there exists a finite set $S$ such that $\mathbf{r}$ is differentiable on $I\setminus S$,  $\mathbf{r}'$ is continuous on $I\setminus S$ and $\mathbf{r}'(t)\neq\mathbf{0}$ for all $t\in I\setminus S$.
 
 ::::::
 
 
 ::::::{prf:theorem} 
 :label: Thm:SlopesParamCurves:RegularPiecewise
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$. Suppose that $\mathcal{C}$ can be written as $\mathcal{C}=\mathcal{C}_1\cup\mathcal{C}_2\cup\ldots\cup\mathcal{C}_n$, where each $\mathcal{C}_i$ is a curve with a regular parametrisation $\mathbf{r}_i(t)$ for $a_i\leq t\leq b_i$ in such a way that $\mathbf{r}_i(b_i)=\mathbf{r}_{i+1}(a_i)$ for $1\leq i\leq n-1$, i.e. the end point of $\mathcal{C}_i$ is the start point of $\mathcal{C}_{i+1}$. Then $\mathcal{C}$ has a piecewise regular parametristion.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$. Suppose that $\mathcal{C}$ can be written as $\mathcal{C}=\mathcal{C}_1\cup\mathcal{C}_2\cup\ldots\cup\mathcal{C}_n$, where each $\mathcal{C}_i$ is a curve with a regular parametrisation $\mathbf{r}_i(t)$ for $a_i\leq t\leq b_i$ in such a way that $\mathbf{r}_i(b_i)=\mathbf{r}_{i+1}(a_i)$ for $1\leq i\leq n-1$, i.e. the end point of $\mathcal{C}_i$ is the start point of $\mathcal{C}_{i+1}$. Then $\mathcal{C}$ has a piecewise regular parametrisation.
 
 ::::::
 
@@ -326,7 +339,7 @@ We could have also constructed a piecewise regular parametrisation of this curve
 
 ## Orientation
 
-It is important to note that if $\mathcal{C}$ is a curve defined by the position vector $\mathbf{r}(t)$ and if the tangent vector $\mathbf{r}'$ is nonzero at $\mathbf{r}(a)$ there are *two* vectors of unit length that are tangent to $\mathcal{C}$ at $\mathbf{r}(a)$: the unit tangent vector $\mathbf{T}(a)$ *and* the vector $-\mathbf{T}(a)$, which points in exactly the opposite direction. If you look at the curve from a purely geometrical point of view, there is no reason why we would prefer one of these choices over the other choice. If we have two regular parametrisations of the same curve, then we will see that the unit tangents vectors corresponding to these two parametristions either are the same at each point, or are opposite of each other at each point.
+It is important to note that if $\mathcal{C}$ is a curve defined by the position vector $\mathbf{r}(t)$ and if the tangent vector $\mathbf{r}'$ is nonzero at $\mathbf{r}(a)$ there are *two* vectors of unit length that are tangent to $\mathcal{C}$ at $\mathbf{r}(a)$: the unit tangent vector $\mathbf{T}(a)$ *and* the vector $-\mathbf{T}(a)$, which points in exactly the opposite direction. If you look at the curve from a purely geometrical point of view, there is no reason why we would prefer one of these choices over the other choice. If we have two regular parametrisations of the same curve, then we will see that the unit tangents vectors corresponding to these two parametrisations either are the same at each point, or are opposite of each other at each point.
 
 This means that the parametrisation tells us in which **direction** the curve is traversed and that there are two possible choices for this direction. Depending on the curve we are dealing with, we can use terms like "clockwise" or "forward" to describe this direction. 
 
@@ -422,7 +435,7 @@ which means that the unit tangent vectors point in opposite directions at every 
 
 ::::::{prf:theorem} 
 :label: Thm:SlopesParamCurves:OrientationClosed
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ and suppose that $\mathbf{r}(t)$ for $t$ in an interval $[a,b]$ and $\mathbf{s}(t)$ for $t$ in an interval $[c,d]$ are two regular parametrisations for which the start and endpoint of both paramterisations are the same point $P$, and that both $\mathbf{r}(t)$ for $t\in(a,b)$ and $\mathbf{s}(t)$ for $t\in(c,d)$ cover $\mathcal{C}\setminus\{P\}$ exactly once. Let $\mathbf{T}_r$ and $\mathbf{T}_s$ denote the corresponding unit tangent vectors. Then either for all $s\in (a,b)$ and $t\in (c,d)$ with $\mathbf{r}(s)=\mathbf{s}(t)$ we have $\mathbf{T}_r(s)=\mathbf{T}_s$ or for all $s\in (a,b)$ and $t\in (c,d)$ with $\mathbf{r}(s)=\mathbf{s}(t)$ we have $\mathbf{T}_r(s)=-\mathbf{T}_s$.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ and suppose that $\mathbf{r}(t)$ for $t$ in an interval $[a,b]$ and $\mathbf{s}(t)$ for $t$ in an interval $[c,d]$ are two regular parametrisations for which the start and endpoint of both parametrisations are the same point $P$, and that both $\mathbf{r}(t)$ for $t\in(a,b)$ and $\mathbf{s}(t)$ for $t\in(c,d)$ cover $\mathcal{C}\setminus\{P\}$ exactly once. Let $\mathbf{T}_r$ and $\mathbf{T}_s$ denote the corresponding unit tangent vectors. Then either for all $s\in (a,b)$ and $t\in (c,d)$ with $\mathbf{r}(s)=\mathbf{s}(t)$ we have $\mathbf{T}_r(s)=\mathbf{T}_s$ or for all $s\in (a,b)$ and $t\in (c,d)$ with $\mathbf{r}(s)=\mathbf{s}(t)$ we have $\mathbf{T}_r(s)=-\mathbf{T}_s$.
 
 ::::::
 
@@ -520,8 +533,14 @@ We see that for the first parametrisation, the $y$-component of the unit tangent
 
 We can also see this graphically. The first parametrisation starts at $\begin{pmatrix}0\\ 1\end{pmatrix}$ and moves counterclockwise until it hits $\begin{pmatrix} 0\\ -1\end{pmatrix}$. On the other hand, the second parametrisation starts at $\begin{pmatrix}0\\ -1\end{pmatrix}$ and moves counterclockwise until it hits $\begin{pmatrix} 0\\ 1\end{pmatrix}$. As such, we say that the first parametrisation is a **counterclockwise parametrisation**, while the second one is a **clockwise parametrisation**.
 
+:::{figure}
+:name: Fig:SlopesParamCurves:Orientation
+
+The curve $\mathcal{C}$ and the two tangent unit vectors $\mathbf{T}_r$ and $\mathbf{T}_s$.
+:::
+
 :::{todo}
-Include an applet where the curve is visible, as well as the two unit tangent vectors which should be draggable across the curve.
+Add an applet to {numref}`Fig:SlopesParamCurves:Orientation` where the curve is visible, as well as the two unit tangent vectors which should be draggable across the curve.
 :::
 
 ::::::
@@ -562,7 +581,26 @@ Note that $\mathbf{T}(4)$ is neither $\mathbf{T}(0)$ nor $-\mathbf{T}(0)$. By al
 
 The reason for this is because the curve has a sharp corner at the origin. Since the origin is the start and end point of the curve, this does not directly reflect back in the regularity of the parametrisation. It does mean that the curve has several different tangent directions at the origin.
 
-:::{todo}
-Include an applet showing the curve.
+
+:::{figure}
+:name: Fig:SlopesParamCurves:OrientationClosedCounterEx
+
+The curve $\mathcal{C}$ from {prf:ref}`Ex:SlopesParamCurves:OrientationClosedCounterEx`.
 :::
+
+:::{todo}
+Add an applet to {numref}`Fig:SlopesParamCurves:OrientationClosedCounterEx` where the curve is visible.
+:::
+
 ::::::
+
+
+:::{todo}
+Add reflections questions to {numref}`Section:SlopeParamCurve`.
+:::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Section:SlopeParamCurve`.
+:::

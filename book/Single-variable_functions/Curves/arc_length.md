@@ -153,7 +153,7 @@ $$
  \mathbf{s}(t)=\mathbf{r}(\phi_i(t))
 $$
 
-for each $t\in (t_{i-1},t_i)$. Let $(u_{i_1},u_i)$ donote the range of $\phi_i$. In the proof of {prf:ref}`Thm:SlopesParamCurves:Orientation` we have seen that 
+for each $t\in (t_{i-1},t_i)$. Let $(u_{i_1},u_i)$ denote the range of $\phi_i$. In the proof of {prf:ref}`Thm:SlopesParamCurves:Orientation` we have seen that 
 
 $$
  \mathbf{s}'(t)=\mathbf{r}'(\phi_i(t))\phi_i'(t)
@@ -174,7 +174,12 @@ $$
 Similarly, we assume that $\phi_i'<0$ on $(t_{i-1},t_i)$. Since $\phi$ is bijective from $(t_{i-1},t_i)$ to $(u_{i-1},u_i)$ and since $\mathbf{r}$ and $\mathbf{s}$ are continuous, we can continuously extend $\phi$ to $[t_{i-1},t_i]$ by setting $\phi(t_{i-1})=u_{i}$ and $\phi(t_i)=u_{i-1}$. Then we can perform the substitution $u=\phi(t)$ to obtain
 
 $$
- \int_{t_{i-1}}^{t_i}|\phi'(t)|\,\|\mathbf{r}'(\phi_i(t))\|\,dt=-\int_{t_{i-1}}^{t_i}\phi'(t)\,\|\mathbf{r}'(\phi_i(t))\|\,dt=-\int_{\phi(t_{i-1})}^{\phi(t_i)}\|\mathbf{r}'(u)\|\,du=-\int_{u_{i}}^{u_{i-1}}\|\mathbf{r}'(u)\|\,du=\int_{u_{i-1}}^{u_i}\|\mathbf{r}'(u)\|\,du.
+\begin{align*}
+ \int_{t_{i-1}}^{t_i}|\phi'(t)|\,\|\mathbf{r}'(\phi_i(t))\|\,dt &= -\int_{t_{i-1}}^{t_i}\phi'(t)\,\|\mathbf{r}'(\phi_i(t))\|\,dt \\
+ &= -\int_{\phi(t_{i-1})}^{\phi(t_i)}\|\mathbf{r}'(u)\|\,du \\
+ &= -\int_{u_{i}}^{u_{i-1}}\|\mathbf{r}'(u)\|\,du \\
+ &= \int_{u_{i-1}}^{u_i}\|\mathbf{r}'(u)\|\,du.
+ \end{align*}
 $$
 
 By assumption, the vectors $\mathbf{r}(u)$ for $u$ in intervals of the form $(u_{i-1},u_i)$ cover all but finitely many points in $(a,b)$. We, therefore, obtain
@@ -232,7 +237,7 @@ $$
 
 ::::{admonition} Proof of {prf:ref}`Thm:ArcLength:ArclengthFunction1d`
 :class: tudproof, dropdown
-A paramterisation for the graph of $f$ is given by
+A parametrisation for the graph of $f$ is given by
 
 $$
  \mathbf{r}(x)=\begin{pmatrix}x\\ f(x)\end{pmatrix}
@@ -302,7 +307,7 @@ We can directly verify that the arc-length parametrisation does what it intends 
 
 ::::::{prf:theorem} 
 :label: Thm:ArcLength:ArclengthParam
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ with an arc-length paramterisation $\mathbf{r}(s)$ for $s$ in some interval $I$. Then for each subinterval $[a,b]\subset I$ the arc length of the part of $\mathcal{C}$ between $\mathbf{r}(a)$ and $\mathbf{r}(b)$ equals $b-a$.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ with an arc-length parametrisation $\mathbf{r}(s)$ for $s$ in some interval $I$. Then for each subinterval $[a,b]\subset I$ the arc length of the part of $\mathcal{C}$ between $\mathbf{r}(a)$ and $\mathbf{r}(b)$ equals $b-a$.
 ::::::
 
 
@@ -319,7 +324,7 @@ as desired.
 
 ::::::{prf:corollary} 
 :label: Cor:ArcLength:ArclengthParam
-Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ with an arc-length paramterisation $\mathbf{r}(s)$ for $s$ in some interval $[a,b]$. Then the arc length of $\mathcal{C}$ is given by $b-a$.
+Let $\mathcal{C}$ be a curve in $\mathbb{R}^2$ or $\mathbb{R}^3$ with an arc-length parametrisation $\mathbf{r}(s)$ for $s$ in some interval $[a,b]$. Then the arc length of $\mathcal{C}$ is given by $b-a$.
 ::::::
 
 ::::{admonition} Proof of {prf:ref}`Cor:ArcLength:ArclengthParam`
@@ -353,13 +358,13 @@ $$
 
 That is, $s(t)$ is the arc length of the part of the curve between $\mathbf{r}(a)$ and $\mathbf{r}(t)$. 
 
-If $\mathbf{r}(t)$ for $t\in I$ is some parametrisation of a curve $\mathcal{C}$, then in some cases it is possible to explicitly calculate the arc length function $s(t)$ and to, subsequently, invert this function and write $t$ as a function of $s$, i.e. write $t=t(s)$. In that, case the vector funtion 
+If $\mathbf{r}(t)$ for $t\in I$ is some parametrisation of a curve $\mathcal{C}$, then in some cases it is possible to explicitly calculate the arc length function $s(t)$ and to, subsequently, invert this function and write $t$ as a function of $s$, i.e. write $t=t(s)$. In that, case the vector function 
 
 $$
  \mathbf{s}(s)=\mathbf{r}(t(s))
 $$
 
-can be used as an arc-length paramterisation for the curve. Unfortunately, for many paramterisations it is rather hard to find this arc-length paramterisation explicitly. Let us conclude by considering a few examples of this procedure.
+can be used as an arc-length parametrisation for the curve. Unfortunately, for many parametrisations it is rather hard to find this arc-length parametrisation explicitly. Let us conclude by considering a few examples of this procedure.
 
 
 ::::::{prf:example} 
@@ -402,7 +407,17 @@ $$
  s(x)=\int_0^x \sqrt{1+\tau^2}\,d\tau=\frac{1}{2}x\sqrt{1+x^2}+\frac{1}{2}\ln\left(x+\sqrt{1+x^2}\right).
 $$
 
-This expresion can, in theory, be inverted since its derivative is positive, but it turns out that it is not possible to express the inverse in terms of elementary functions. As such, it is not possible to find the arc length parametrisation for this curve.
+This expression can, in theory, be inverted since its derivative is positive, but it turns out that it is not possible to express the inverse in terms of elementary functions. As such, it is not possible to find the arc length parametrisation for this curve.
 
 ::::::
 
+
+:::{todo}
+Add reflection questions to {numref}`Section:ArcLength`.
+:::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Section:Curves3d`.
+:::

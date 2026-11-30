@@ -1,7 +1,6 @@
 (Sec:MultivariableFunctions)=
 # Functions of two or more variables
 
-
 ## Introduction
 
 [^FootnoteMountain]: a.k.a. not in the Netherlands,
@@ -133,7 +132,7 @@ $$
 we see that we can think of the temperature as a function of both pressure and volume. So what is a natural choice for the domain of this function? Mathematically, the formula $\dfrac{PV}{nR}$ is defined for each value of $P$ and $V$, so the maximal domain would be $\mathbb{R}^2$. However, physically, a negative pressure and a negative volume cannot occur, so we should, at the very least, impose that $P\geq 0$ and $V\geq 0$. So just like we observed in {prf:ref}`Ex:Functions1var:NaturalDomain`, it is important to keep the distinction in mind between the mathematical maximal domain and the physically relevant domain whenever physical quantities are involved.
 ::::::
 
-For many standard single-variable functions, such as exponential or trigonometric functions, there is no universally accepted multivarible equivalent. For instance, the functions
+For many standard single-variable functions, such as exponential or trigonometric functions, there is no universally accepted multivariable equivalent. For instance, the functions
 
 $$
  f(x,y)=\sin(x+y),\quad g(x,y)=\sin(x)\sin(y),
@@ -242,19 +241,31 @@ The graph of a function $f$ of two variables.
 :::
 
 :::{todo}
-Turn {numref}`Fig:Graph2d` into an applet. Make sure to call the domain $D_f$ and the graph $G_f$. And maybe use a different shape for the function as this picture is stolen from Stewart.
+Turn {numref}`Fig:Graph2d` into an applet. Make sure to call the domain $D_f$ and the graph $G_f$. And use a different shape for the function to avoid copyright issues.
 :::
 
 However, for functions of three or more variables we run into a major issue: we live in a three-dimensional world, so it is not feasible to visualise a subset of a four- or higher-dimensional space. So while for these functions the graph exists as a mathematical concept, it cannot be used to visualise the behaviour of the function. In {numref}`Section:Levelcurves` we will consider an alternative method to visualise the behaviour of functions of two or three variables.
 
-Let us return to functions of two variables. We already stated that the graph of such a function is a surface in $\mathbb{R}^3$. We will study surfaces in more depth in {numref}`Section:ImplicitEquationsR3`. Just like not every curve in $\mathbb{R}^2$ is the graph of a single-variable function, not every surface in $\mathbb{R}^3$ is the graph of a function of two variables. Recall that the defining property of a function is that for each input $(x,y)$ the function gives a *single* output $f(x,y)$. Just like we did for single-variable functions, we can check whether a surface is the graph of a function by verifying whether each vertical line, which in $\mathbb{R}^3$ takes the form $\begin{cases}x&=a,\\ y&=b,\end{cases}$, intersects the graph at most once. We can formulate this result as follows.
+Let us return to functions of two variables. We already stated that the graph of such a function is a surface in $\mathbb{R}^3$. We will study surfaces in more depth in {numref}`Section:ImplicitEquationsR3`. Just like not every curve in $\mathbb{R}^2$ is the graph of a single-variable function, not every surface in $\mathbb{R}^3$ is the graph of a function of two variables. Recall that the defining property of a function is that for each input $(x,y)$ the function gives a *single* output $f(x,y)$. Just like we did for single-variable functions, we can check whether a surface is the graph of a function by verifying whether each vertical line, which in $\mathbb{R}^3$ takes the form 
+
+$$
+\begin{cases}x&=a,\\ y&=b,\end{cases}
+$$
+
+intersects the graph at most once. We can formulate this result as follows.
 
 ::::::{prf:theorem} Vertical line test 
 :label: Thm:Functionsmultivar:VerticalLineTest
-A surface in $\mathbb{R}^3$ is the graph of a function of two variables precisely when each vertical line of the form $\begin{cases}x&=a,\\ y&=b,\end{cases}$ for some real numbers $a$ and $b$ intersects the surface at most once.
+A surface in $\mathbb{R}^3$ is the graph of a function of two variables precisely when each vertical line of the form
+
+$$
+\begin{cases}x&=a,\\ y&=b,\end{cases}
+$$
+
+for some real numbers $a$ and $b$ intersects the surface at most once.
 ::::::
 
-So what is a good way to start when sketching the graph of a function of two variables? Since we already have a good understandig of how to sketch graphs of single-variable functions, it would be very convenient if we can somehow use this. For this we can fix the value of either the first input variable or of the second input variable. Then there is only one input variable remaining, so we have reduced the problem to sketching the graph of a single-variable function. Geometrically speaking, we consider the intersection of the graph of the function with a plane of the form $x=a$ or $y=b$, which, typically, is a curve in $\mathbb{R}^3$. Let us consider an example to see how this works in practice.
+So what is a good way to start when sketching the graph of a function of two variables? Since we already have a good understanding of how to sketch graphs of single-variable functions, it would be very convenient if we can somehow use this. For this we can fix the value of either the first input variable or of the second input variable. Then there is only one input variable remaining, so we have reduced the problem to sketching the graph of a single-variable function. Geometrically speaking, we consider the intersection of the graph of the function with a plane of the form $x=a$ or $y=b$, which, typically, is a curve in $\mathbb{R}^3$. Let us consider an example to see how this works in practice.
 
 ::::::{prf:example} 
 :label: Ex:Functionsmultivar:Sketching
@@ -266,8 +277,14 @@ $$
 
 For any value of $b$, the equation $z=3+(x-1)^2-(b-2)^2$ is a parabola in the $xz$-plane which opens upwards. The vertex of the parabola is at $(x,z)=\left(1,3-(b-2)^2\right)$. So whenever we intersect the graph of $f$ with the plane $y=b$ we should see such a parabola.
 
+:::{figure}
+:name: Fig:Functionsmultivar:Graphquad:b
+
+The parabola $z=3+(x-1)^2-(b-2)^2$ is shown, with a slider for $b$ (default value $b=2$).
+:::
+
 :::{todo}
-Include an applet where the parabola $z=3+(x-1)^2-(b-2)^2$ is shown, with a slider for $b$ (default value $b=2$).
+Include in {numref}`Fig:Functionsmultivar:Graphquad:b` an applet where the parabola $z=3+(x-1)^2-(b-2)^2$ is shown, with a slider for $b$ (default value $b=2$).
 :::
 
 We can also see what happens if, instead, we fix the value of $x$. Setting $x=a$, we obtain
@@ -278,21 +295,28 @@ $$
 
 For any value of $a$, the equation $z=3+(a-1)^2-(y-2)^2$ is a parabola in the $yz$-plane which opens downwards. The vertex of the parabola is at $(y,z)=\left(2,3+(a-1)^2\right)$. So whenever we intersect the graph of $f$ with the plane $x=a$ we should see such a parabola.
 
+:::{figure}
+:name: Fig:Functionsmultivar:Graphquad:a
+
+The parabola $z=3+(a-1)^2-(y-2)^2$ is shown, with a slider for $b$ (default value $b=2$).
+:::
+
 :::{todo}
-Include an applet where the parabola $z=3+(x-1)^2-(b-2)^2$ is shown, with a slider for $b$ (default value $b=2$).
+Include in {numref}`Fig:Functionsmultivar:Graphquad:a` an applet where the parabola $z=3+(a-1)^2-(y-2)^2$ is shown, with a slider for $a$ (default value $b=2$).
 :::
 
 Since we now know what the graph of $f$ looks like when intersecting it with planes of the form $y=b$ or $x=a$, we have sufficient information to sketch the graph of $f$ itself. The result is shown in {numref}`Fig:Functionsmultivar:Graphquad`.
-
-:::{todo}
-Include an applet with the graph for $f$, with a toggle that shows intersection with planes of the form $y=b$ or $x=a$. The label of the applet should be Fig:Functionsmultivar:Graphquad
-:::
 
 :::{figure}
 :name: Fig:Functionsmultivar:Graphquad
 
 The graph for $f(x,y)=3+(x-1)^2-(y-2)^2$, with a toggle that shows intersection with planes of the form $y=b$ or $x=a$.
 :::
+
+:::{todo}
+Include in {numref}`Fig:Functionsmultivar:Graphquad` an applet with the graph for $f$, with a toggle that shows the intersection with planes of the form $y=b$ or $x=a$.
+:::
+
 ::::::
 
 For some functions, we can sketch the graph because we can recognise it as a geometrical object. For instance, the graph of a linear function describes a plane in $\mathbb{R}^3$. Other geometrical objects are possible as well, as can be seen in the following example.
@@ -323,7 +347,13 @@ $$
  (x+1)^2+y^2+(z-2)^2=9.
 $$
 
-This is the equation for a sphere with radius $\sqrt{9}=3$ and center $(-1,0,2)$. It is a common mistake to now think that the graph of $f$ is exactly this sphere. A reason why this is incorrect, is that a sphere can never be the graph of a function, as it fails {prf:ref}`Thm:Functionsmultivar:VerticalLineTest`. For instance, the line $\begin{cases}x=-1\\ y=0\end{cases}$ intersects this sphere twice: at $(-1,0,-1)$ and at $(-1,0,5)$. 
+This is the equation for a sphere with radius $\sqrt{9}=3$ and center $(-1,0,2)$. It is a common mistake to now think that the graph of $f$ is exactly this sphere. A reason why this is incorrect, is that a sphere can never be the graph of a function, as it fails {prf:ref}`Thm:Functionsmultivar:VerticalLineTest`. For instance, the line
+
+$$
+\begin{cases}x=-1,\\ y=0,\end{cases}
+$$
+
+intersects this sphere twice: at $(-1,0,-1)$ and at $(-1,0,5)$. 
 
 We arrived at the equation for this sphere by squaring the equation
 
@@ -361,9 +391,24 @@ $$
  g(x,y)=2+\sqrt{9-(x+1)^2-y^2}.
 $$
 
+:::{figure}
+:name: Fig:Functionsmultivar:SemiSphere
+
+The graph of $f$. Use the toggle to also show the graph of $g$.
+:::
+
 :::{todo}
-Include an applet with the graph of $f$.
+Add the applet to {numref}`Fig:Functionsmultivar:SemiSphere`.
 :::
 
 ::::::
 
+:::{todo}
+Add reflections questions to {numref}`Sec:MultivariableFunctions`.
+:::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Sec:MultivariableFunctions`.
+:::

@@ -1,4 +1,4 @@
-(Sec:Series:TaylorSeries)=
+(Sec:Series:Taylor)=
 
 # Taylor series
 
@@ -8,7 +8,7 @@ In the previous section we have seen some power series representations of certai
 
 In this section we will find power series representations of more functions, which are infinitely differentiable.
 
-## Derivation
+## The definition
 
 Let $f$ be such an infinitely differentiable function and suppose that $f$ can be represented by a power series for $|x-a|<R$ for some $R>0$, that is, suppose that: 
 
@@ -464,7 +464,7 @@ Solving the last inequality gives us $(n+1)!\geq \dfrac13\cdot10^4 = 3333.\overl
 ```
 :::
 
-## Taylor series of standard functions
+## Applications of Taylor series
 
 So far, we have obtained the Taylor series of six standard functions at $x=0$, or in other words, the Maclaurin series. These are:
 
@@ -490,7 +490,7 @@ So far, we have obtained the Taylor series of six standard functions at $x=0$, o
   - $\mathbb{R}$
   - {prf:ref}`Ex:Series:CosTaylor`
 * - $\displaystyle\frac{1}{1-x}$
-  - $\sum_{n=0}^{\infty}x^n$
+  - $\displaystyle\sum_{n=0}^{\infty}x^n$
   - $(-1,1)$
   - {prf:ref}`Ex:Series:GeometricSeries`
 * - $\displaystyle\ln(1+x)$
@@ -633,14 +633,44 @@ In this example we have an approximation of the value of the integral that is al
 
 ::::::
 
+Now we are able to give a proof of the {prf:ref}`Basel problem <Thm:Series:BaselProblem>`.
+
+This proof is based on an *infinite product* for the sine.
+
+:::{admonition} Proof of the {prf:ref}`Basel problem <Thm:Series:BaselProblem>`
+:class: tudproof, dropdown
+
+A proof, which might be understandable, is based on the Taylor series of $\displaystyle\frac{\sin(x)}{x}$ and an infinite product. 
+
+The Taylor series of $\displaystyle\frac{\sin(x)}{x}$ is $\displaystyle\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k+1)!}x^{2k}$.
+
+For the infinite product we need to know that the zeros of $\displaystyle\frac{\sin(x)}{x}$ are $x=\pm n\pi$ with $n\in\{1,2,3,\ldots\}$ and that $\displaystyle\lim\limits_{x\to0}\frac{\sin(x)}{x}=1$. Compare with {prf:ref}`Ex:Integration:IntroductionExamplesProductSine`. Then we have:
+
+$$
+\frac{\sin(x)}{x}=\prod_{n=1}^{\infty}\left(1-\frac{x}{n\pi}\right)\left(1+\frac{x}{n\pi}\right)
+=\prod_{n=1}^{\infty}\left(1-\frac{x^2}{n^2\pi^2}\right).
+$$ 
+
+Hence, we have
+
+$$
+\sum_{k=0}^{\infty}\frac{(-1)^k}{(2k+1)!}x^{2k}=\prod_{n=1}^{\infty}\left(1-\frac{x^2}{n^2\pi^2}\right).
+$$
+
+Comparing the coefficients of $x^2$ we obtain that
+
+$$
+-\frac{1}{3!}=-\frac{1}{\pi^2}\sum_{n=1}^{\infty}\frac{1}{n^2}
+\quad\Longrightarrow\quad\sum_{n=1}^{\infty}\frac{1}{n^2}=\frac{1}{6}\pi^2.
+$$
+
+:::
+
+For other proofs, see {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Series:FourierExample3`. In {numref}`Sec:MultivariableIntegration:BaselProblem` we will give two different proofs. 
+
 Before we turn our attention to a special set of functions and their Taylor series in the next section, let's practice with some exercises.
 
 ## Grasple exercises
-
-:::{todo}
-Add exercises on Taylor series, including finding Taylor series of functions, finding the radius of convergence, and using Taylor's inequality to find approximations of functions in {numref}`Sec:Series:TaylorSeries`.
-:::
-
 
 ::::{grasple}
 :iframeclass: dark-light
