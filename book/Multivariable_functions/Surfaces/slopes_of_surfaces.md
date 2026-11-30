@@ -1,4 +1,4 @@
-# Slope
+# Slopes
 
 - Tangent lines
 - Normal vectors

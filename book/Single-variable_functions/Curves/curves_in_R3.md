@@ -268,7 +268,7 @@ The surfaces $S_1$ and $S_2$ and the curve $\mathcal{C}$.
 :::
 
 :::{todo}
-Include an applet in {numref}`IntersectionSurface2` with $S_1$, $S_2$ and $\mathcal{C}$.
+Include an applet in {numref}`Fig:Curves3d:IntersectionSurface2` with $S_1$, $S_2$ and $\mathcal{C}$.
 :::
 ::::::
 

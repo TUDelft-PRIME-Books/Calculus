@@ -1,6 +1,6 @@
 (Section:SlopeCurves)=
 
-# Slopes of curves in $\mathbb{R}^2$
+# Slopes of implicit functions
 
 (Subsec:SlopeCurveIntro)=
 ## Introduction
