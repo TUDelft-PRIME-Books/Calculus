@@ -1,6 +1,5 @@
+(Sec:MultivariableFunctions:Props)=
 # Properties of functions
-
-
 
 ## Introduction
 
@@ -40,7 +39,7 @@ $$
  \left(\dfrac{f+h}{g}\right)(x,y)=\frac{f(x,y)+h(x,y)}{g(x,y)}=\frac{\sin(x+y)+e^{xy}}{-2y}.
 $$
 
-The maximal domain of this function is the set of all $(x,y)$ for which the formula $\dfrac{\sin(x+y)+e^{xy}}{-2y}$ prodces a real number. Since the only restriction here is that we are not allowed to divide by $0$, the maximal domain $D_{\frac{f+h}{g}}$ is given by
+The maximal domain of this function is the set of all $(x,y)$ for which the formula $\dfrac{\sin(x+y)+e^{xy}}{-2y}$ produces a real number. Since the only restriction here is that we are not allowed to divide by $0$, the maximal domain $D_{\frac{f+h}{g}}$ is given by
 
 $$
  D_{\frac{f+h}{g}}=\left\{(x,y)\in\mathbb{R}^2\,\middle|\,y\neq 0\right\}.
@@ -65,7 +64,7 @@ The functions $f_1,\ldots,f_n$ are known as the **components** of the pairing $\
 :::{note}
 Since the pairing $\left\langle f_1,\ldots,f_n\right\rangle$ has codomain $\mathbb{R}^n$, it is a different type of function than what we have studied before. 
 
-If $f_1,\ldots,f_n$ are single-variable functions, then we call this pairing a **vector function** or **vector-valued funcion**. Vector functions will be studied in more detail in {numref}`Section:Curves3d`.
+If $f_1,\ldots,f_n$ are single-variable functions, then we call this pairing a **vector function** or **vector-valued function**. Vector functions will be studied in more detail in {numref}`Section:Curves3d`.
 
 If $f_1,\ldots,f_n$ are functions of $n$ variables, then we call this pairing a **vector field** on $\mathbb{R}^n$. Vector fields will be studied in more detail in {numref}`Chapter:VectorCalculusIntro`.
 :::
@@ -89,9 +88,12 @@ $$
 
 In addition, the composition $h=g\circ \left\langle f_1,f_2,f_3\right\rangle$ is given by
 
+$$
 \begin{align*}
  h(s,t)&=g\left(\left\langle f_1,f_2,f_3\right\rangle(s,t)\right)\\ &=g\left(s+t,s-t,s\right)\\ &=\left(s+t\right)^2-\left(s-t\right)^2+s^2\\ &=s^2+4st.
 \end{align*}
+$$
+
 ::::::
 
 ::::::{prf:example} 
@@ -144,13 +146,34 @@ In addition, if $c=-1$,
 ::::::{prf:example} 
 :label: Ex:PropertiesMultiFunctions:ReflectionStretching
 
-Consider the function $f(x,y)=x^5-y^3$. We will, step by step, manipulate the function to obtain new functions and we will look specifically at the impact on the graph. Starting with the graph $z=f(x,y)$, we first perform a stretching by in the $y$-direction by a factor $\frac{1}{2}$ to obtain the graph given by $z=x^5-(2y)^3=x^5-8x^3$. Then we perform a shift of $1$ in the positive $x$-direction to obtain the graph given by $z=(x-1)^5-8y^3$. Subsequently, we perform a reflection across the $xy$-plane to obtain the graph given by $z=-\left((x-1)^5-8y^3\right)=-(x-1)^5+8y^3$. Then we perform a stretching in the positive $z$-direction by a factor $3$ to obtain the graph given by $z=3\left(-(x-1)^5+8y^3\right)=-3(x-1)^5+24y^3$. Finally, we perform a shift in the positive $z$-direction to obtain the graph given by $z=-3(x-1)^5+24y^3+4$.  That is, we obtain the graph of the function $g(x,y)=-3(x-1)^5+24y^3+4$.
+Consider the function $f(x,y)=x^5-y^3$. We will, step by step, manipulate the function to obtain new functions and we will look specifically at the impact on the graph:
 
-:::{todo}
-Include an applet like {numref}`Fig:PropertiesFunctions:ReflectionStretching`.
+- Starting with the graph $z=f(x,y)$, we first perform a stretching by in the $y$-direction by a factor $\frac{1}{2}$ to obtain the graph given by $z=x^5-(2y)^3=x^5-8x^3$.
+
+- Then we perform a shift of $1$ in the positive $x$-direction to obtain the graph given by $z=(x-1)^5-8y^3$.
+
+- Subsequently, we perform a reflection across the $xy$-plane to obtain the graph given by $z=-\left((x-1)^5-8y^3\right)=-(x-1)^5+8y^3$.
+
+- Then we perform a stretching in the positive $z$-direction by a factor $3$ to obtain the graph given by $z=3\left(-(x-1)^5+8y^3\right)=-3(x-1)^5+24y^3$.
+
+- Finally, we perform a shift in the positive $z$-direction to obtain the graph given by $z=-3(x-1)^5+24y^3+4$.
+
+That is, we obtain the graph of the function $g(x,y)=-3(x-1)^5+24y^3+4$.
+
+
+:::{applet}
+:url: calculus/properties_of_functions/stretching_shifting_and_reflecting_1
+:name: Fig:PropertiesMultiFunctions:ReflectionStretching
+:class: dark-light
+
+The steps to obtain the graph of $g(x,y)=-3(x-1)^5+24y^3+4$ from the graph of $f(x,y)=x^5-y^3$ visualised. Use the buttons to go through the steps one by one.
 :::
 
-As we noticed in {prf:ref}`Ex:PropertiesFunctions:ReflectionStretching`, performing these operations in a different order might give us a different function.
+:::{todo}
+Replace {numref}`Fig:PropertiesMultiFunctions:ReflectionStretching` with a new applet with the same principle to match {prf:ref}`Ex:PropertiesMultiFunctions:ReflectionStretching`.
+:::
+
+As we already noticed in {prf:ref}`Ex:PropertiesFunctions:ReflectionStretching`, performing these operations in a different order might give us a different function.
 ::::::
 
 ## Even and odd functions
@@ -276,3 +299,14 @@ $$
 
 We conclude that $h$ is even on $D$ if $n$ is even, while $h$ is odd on $D$ if $n$ is odd.
 ::::::
+
+
+:::{todo}
+Add reflections questions to {numref}`Sec:MultivariableFunctions:Props`.
+:::
+
+## Grasple exercises
+
+:::{todo}
+Add Grasple exercises to {numref}`Sec:MultivariableFunctions:Props`.
+:::
