@@ -1,6 +1,6 @@
 (Sec:MultivariableIntegration:TransformationsR3)=
 
-# Coordinate transformations in $\mathbb{R}^3$
+# Coordinate transformations for triple integrals
 
 - Triple integrals using general coordinate transforms
   - Triple integral in cylindrical coordinates as an example.

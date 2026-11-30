@@ -139,7 +139,7 @@ $$
 In {prf:ref}`Ex:Series:GeometricSeriesExample` we showed that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n}=1$. Now we use the definition to obtain this result.
 
 :::::{prf:example}
-:label: Ex:SeriesIntro:GeometricSeriesExample2
+:label: Ex:SeriesIntro:GeometricSeriesExample
 
 Note that we have
 

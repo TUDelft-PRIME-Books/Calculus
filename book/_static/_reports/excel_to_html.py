@@ -1,7 +1,7 @@
 import pandas as pd
 import json
 
-path = "progress-2026-10-05.xlsx"
+path = "progress-2026-11-30.xlsx"
 output_html = path.replace(".xlsx", ".html")
 xl = pd.ExcelFile(path)
 D = pd.read_excel(path, sheet_name="Details")
@@ -18,10 +18,10 @@ stage_order = [
 weights = {
     "Not started": 0,
     "Early stages": 0.1,
-    "Ready for review 1": 0.3,
-    "Review 1 completed": 0.5,
-    "Ready for review 2": 0.7,
-    "Review 2 completed": 0.9,
+    "Ready for review 1": 0.45,
+    "Review 1 completed": 0.65,
+    "Ready for review 2": 0.85,
+    "Review 2 completed": 0.95,
     "Finished": 1,
 }
 D["Stage"] = D["Stage"].fillna("Not started")
@@ -156,7 +156,7 @@ html = (
   <h1 class="headline">Book progress</h1><p class="subtitle">Section-level writing, review, pilot, and completion status.</p><div class="source">Source: <strong>Details</strong> tab · <span id="sourceN"></span> sections</div>
   <div class="filters"><div class="filter"><label>Chapter</label><select id="chapterFilter"><option value="all">All chapters</option></select></div><div class="filter"><label>Stage</label><select id="stageFilter"><option value="all">All stages</option></select></div><div class="filter"><label>Pilot</label><select id="pilotFilter"><option value="all">All pilot groups</option></select></div><button class="reset" id="reset">Reset filters</button></div>
   <section class="kpis"><div class="card kpi"><div class="label">Sections in view</div><div class="value" id="kpiN"></div><div class="hint">Across the selected scope</div></div><div class="card kpi"><div class="label">Estimated progress</div><div class="value" id="kpiWeighted"></div><div class="hint">Stage-weighted completion proxy</div></div><div class="card kpi"><div class="label">Finished</div><div class="value" id="kpiFinished"></div><div class="hint" id="kpiFinishedHint"></div></div><div class="card kpi"><div class="label">Review-ready</div><div class="value" id="kpiReady"></div><div class="hint">Ready for review 1 or beyond</div></div></section>
-  <section class="grid"><article class="card stage-explainer"><div class="big-percent" id="explainerPct"></div><div><div class="title">What “stage-weighted” means</div><p class="desc">This is a progress estimate—not a count of finished sections. Each section receives a completion weight based on its current workflow stage, then the dashboard averages those weights.</p><table class="formula-table"><thead><tr><th>Stage</th><th>Weight</th></tr></thead><tbody><tr><td>Not started</td><td>0%</td></tr><tr><td>Early stages</td><td>10%</td></tr><tr><td>Ready for review 1</td><td>30%</td></tr><tr><td>Review 1 completed</td><td>50%</td></tr><tr><td>Ready for review 2</td><td>70%</td></tr><tr><td>Review 2 completed</td><td>90%</td></tr><tr><td>Finished</td><td>100%</td></tr></tbody></table></div></article>
+  <section class="grid"><article class="card stage-explainer"><div class="big-percent" id="explainerPct"></div><div><div class="title">What “stage-weighted” means</div><p class="desc">This is a progress estimate—not a count of finished sections. Each section receives a completion weight based on its current workflow stage, then the dashboard averages those weights.</p><table class="formula-table"><thead><tr><th>Stage</th><th>Weight</th></tr></thead><tbody><tr><td>Not started</td><td>0%</td></tr><tr><td>Early stages</td><td>10%</td></tr><tr><td>Ready for review 1</td><td>45%</td></tr><tr><td>Review 1 completed</td><td>65%</td></tr><tr><td>Ready for review 2</td><td>85%</td></tr><tr><td>Review 2 completed</td><td>95%</td></tr><tr><td>Finished</td><td>100%</td></tr></tbody></table></div></article>
   <article class="card"><div class="title">Workflow distribution</div><p class="desc">A vertical funnel of sections remaining at each editorial milestone.</p><div class="funnel" id="funnel"></div></article>
   </section>
   <section class="grid"><article class="card wide"><div class="title">Editorial pipeline by chapter</div><p class="desc">Each horizontal bar is normalized to 100%, showing the stage mix within that chapter—not chapter size.</p><div class="legend" id="legend"></div><div class="axis"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div><div class="stacked-area" id="stacked"></div></article></section>
