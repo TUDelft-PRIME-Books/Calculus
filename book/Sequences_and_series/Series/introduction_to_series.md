@@ -32,7 +32,7 @@ since the result grows beyond any finite real number.
 :::::
 
 :::::{prf:example}
-:label: Ex:SeriesIntro:GeometricSeriesExample
+:label: Ex:Series:GeometricSeriesExample
 
 $$
 \sum_{n=1}^{\infty}\frac{1}{2^n}=\frac{1}{2}+\frac{1}{4}+\frac{1}{8}+\frac{1}{16}+\frac{1}{32}+\cdots=1.
@@ -134,15 +134,15 @@ For simplicity we will use the following notation:
 ::::{prf:notation}
 :label: Not:Series:Sum
 
-If a series $\displaystyle\sum_{n=p}^{\infty}a_n$ has the sum $s$, then we just write
+If a series $\displaystyle\sum_{n=p}^{\infty}a_n$ has the sum $S$, then we just write
 
 $$
-\sum_{n=p}^{\infty}a_n=s.
+\sum_{n=p}^{\infty}a_n=S.
 $$
 
 ::::
 
-In {prf:ref}`Ex:SeriesIntro:GeometricSeriesExample1` we showed that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n}=1$. Now we use the definition to obtain this result.
+In {prf:ref}`Ex:Series:GeometricSeriesExample` we showed that $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2^n}=1$. Now we use the definition to obtain this result.
 
 :::::{prf:example}
 :label: Ex:SeriesIntro:GeometricSeriesExample2
@@ -204,12 +204,12 @@ $$
 
 Without loss of generality we assume that $p\leq q$. The case $p=q$ is trivial, so let $p<q$. 
 
-If $\displaystyle\sum_{n=q}^{\infty}a_n$ is convergent with sum $s$, then
+If $\displaystyle\sum_{n=q}^{\infty}a_n$ is convergent with sum $S$, then
 
 $$
 \begin{align*}
 \sum_{n=p}^{\infty}a_n&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+\sum_{n=q}^{\infty}a_n\\
-&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+s.
+&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+S.
 \end{align*}
 $$
 
@@ -230,10 +230,10 @@ If the series $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\inf
 
 Let $\left(s_n\right)$ be the sequence of partial sums of the series $\displaystyle\sum a_n$.
 
-If $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}s_n=s$ exists. Then we have
+If $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}s_n=S$ exists. Then we have
 
 $$
-\lim_{n\to\infty}a_n=\lim_{n\to\infty}\left(s_n-s_{n-1}\right)=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=s-s=0.
+\lim_{n\to\infty}a_n=\lim_{n\to\infty}\left(s_n-s_{n-1}\right)=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=S-S=0.
 $$
 
 ::::::
@@ -248,6 +248,7 @@ This is shown by the following example:
 
 ::::::{prf:example} The harmonic series
 :label: Ex:Series:HarmonicSeries
+
 Consider the **harmonic series** $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$.
 
 First note that $\lim\limits_{n\to\infty}\dfrac{1}{n}=0$, so the general term of the series tends to zero.
@@ -410,10 +411,10 @@ We can also multiply two series, which leads to another series called the **Cauc
 
 ::::::{prf:theorem} Cauchy product
 :label: Thm:Series:CauchyProduct
-Let $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ be two series, then
+Let $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ be two series, then the product of the two series equals a series $\displaystyle\sum_{n=0}^{\infty}c_n$ with
 
 $$
-\left(\sum_{n=0}^{\infty}a_n\right)\left(\sum_{n=0}^{\infty}b_n\right)=\sum_{n=0}^{\infty}c_n\quad\text{with}\quad c_n=\sum_{k=0}^na_kb_{n-k}.
+c_n=\sum_{k=0}^na_kb_{n-k}=a_0b_n+a_1b_{n-1}+\cdots+a_{n-1}b_1+a_nb_0.
 $$
 
 ::::::
@@ -463,13 +464,13 @@ q_N = \sum_{n=1}^N a_n^-.
 \end{align*}
 $$
 
-From the convergence of $\displaystyle\sum|a_n|$ we have that $\lim\limits_{N\to\infty}t_N=t$ exists. We also have that 
+From the convergence of $\displaystyle\sum|a_n|$ we have that $\lim\limits_{N\to\infty}t_N=T$ exists. We also have that 
 
 $$
 t_{N+1}-t_N = \sum_{n=1}^{N+1}|a_n|-\sum_{n=1}^N|a_n| = |a_{N+1}|\geq0,
 $$
 
-so the sequence $\left(t_N\right)$ is non-decreasing with $t$ as an upper bound: $t_N\leq t$ for all $N$.
+so the sequence $\left(t_N\right)$ is non-decreasing with $t$ as an upper bound: $t_N\leq T$ for all $N$.
 
 For the partial sum $p_N$ we have
 
@@ -480,7 +481,7 @@ $$
 so the sequence $\left(p_N\right)$ is non-decreasing. Also,
 
 $$
-p_N = \sum_{n=1}^N a_n^+ \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq t,
+p_N = \sum_{n=1}^N a_n^+ \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq T,
 $$
 
 which makes the sequence $\left(p_N\right)$ bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(p_N\right)$ is convergent, so $\lim\limits_{N\to\infty}p_N=P$ exists.
@@ -509,10 +510,10 @@ s_N&=\sum_{n=1}^Na_n=\sum_{n=1}^N(a_n^+-a_n^-)\\
 \end{align*}
 $$
 
-Because $\lim\limits_{N\to\infty}p_N=p$ and $\lim\limits_{N\to\infty}q_N=q$, we have
+Because $\lim\limits_{N\to\infty}p_N=P$ and $\lim\limits_{N\to\infty}q_N=Q$, we have
 
 $$
-\lim_{N\to\infty}s_N = \lim_{N\to\infty}\left(p_N - q_N\right) = \lim_{N\to\infty}p_N- \lim_{N\to\infty}q_N = p-q.
+\lim_{N\to\infty}s_N = \lim_{N\to\infty}\left(p_N - q_N\right) = \lim_{N\to\infty}p_N- \lim_{N\to\infty}q_N = P-Q.
 $$
 
 This shows that $\displaystyle\sum_{n=1}^{\infty}a_n$ is convergent, which proves the theorem.
@@ -557,7 +558,7 @@ $$
 t_{N+1}-t_N = \frac{1}{(N+1)^2} > 0,
 $$
 
-so the sequence $\left(t_N\right)$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(t_N\right)$ is convergent, so $\lim\limits_{n\to\infty}t_N=t$ exists.
+so the sequence $\left(t_N\right)$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(t_N\right)$ is convergent, so $\lim\limits_{n\to\infty}t_N=T$ exists.
 
 This means that the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$ is convergent, so the original series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ is absolutely convergent by {prf:ref}`Def:Series:AbsoluteConvergence`, which means that $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ is also convergent by {prf:ref}`Thm:Series:AbsoluteConvergence`.
 
@@ -600,7 +601,7 @@ s_{2N} &= \sum_{n=1}^{2N}\frac{(-1)^{n-1}}{n} \\
 \end{align*}
 $$
 
-Because of the positivity of all terms in the sum $\displaystyle\sum_{n=1}^{N-1}\frac{1}{(2n)(2n+1)}$ and the term $\dfrac{1}{2N}$, we have found that $(s_{2N})$ is bounded from above by $1$. Also, we have already found that $(s_{2N})$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(s_{2N}\right)$ is convergent, so $\lim\limits_{n\to\infty}s_{2N}=s$ exists.
+Because of the positivity of all terms in the sum $\displaystyle\sum_{n=1}^{N-1}\frac{1}{(2n)(2n+1)}$ and the term $\dfrac{1}{2N}$, we have found that $(s_{2N})$ is bounded from above by $1$. Also, we have already found that $(s_{2N})$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(s_{2N}\right)$ is convergent, so $\lim\limits_{n\to\infty}s_{2N}=S$ exists.
 
 Now we turn to the sequence $\left(s_{2N+1}\right)$. We have
 
@@ -615,7 +616,7 @@ $$
 But this means that
 
 $$
-\lim_{N\to\infty}s_{2N+1} = \lim_{N\to\infty}s_{2N} + \lim_{N\to\infty}\frac{1}{2N+1} = s + 0 = s.
+\lim_{N\to\infty}s_{2N+1} = \lim_{N\to\infty}s_{2N} + \lim_{N\to\infty}\frac{1}{2N+1} = S + 0 = S.
 $$
 
 This tells us that all even partial sums *and* all odd partial sums converge to the same limit $S$, so all partial sums converge to $s$. Hence, the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$ is convergent.
@@ -634,6 +635,40 @@ Later we will be able to show that $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{
 ::::::
 
 This concludes our treatment of absolute and conditional convergence. As you may have noticed, showing (absolute or conditional) convergence can be a lot of work. In {numref}`Sec:Series:SpecialSeries`, we will see some special types of series for which we can easily determine whether they are convergent or divergent and find their sum if they are convergent. For other series, we will need to use more advanced tests, which we will discuss in the sections after that.
+
+## Rearrangement of the terms
+
+If we rearrange the order of terms in a finite summation, then the value of the sum remains unchanged. The same holds for absolutely convergent series. However, any conditionally convergent series can be rearranged to give a different sum. For instance, we have just noted that
+
+:::{math}
+:label: Eq:Series:Rearrange1
+
+1-\frac{1}{2}+\frac{1}{3}-\frac{1}{4}+\frac{1}{5}-\frac{1}{6}+\frac{1}{7}-\frac{1}{8}+\cdots=\ln(2).
+
+:::
+
+Multiplying by $\dfrac{1}{2}$ we obtain
+
+$$
+\frac{1}{2}-\frac{1}{4}+\frac{1}{6}-\frac{1}{8}+\cdots=\frac{1}{2}\ln(2).
+$$
+
+Inserting zeros between the terms of this series, we obtain
+
+:::{math}
+:label: Eq:Series:Rearrange2
+
+0+\frac{1}{2}+0-\frac{1}{4}+0-\frac{1}{6}+0-\frac{1}{8}+\cdots=\frac{1}{2}\ln(2).
+
+:::
+
+Now we add the series in Equation {eq}`Eq:Series:Rearrange1` and Equation {eq}`Eq:Series:Rearrange2` to find that
+
+$$
+1+\frac{1}{3}-\frac{1}{2}+\frac{1}{5}+\frac{1}{7}-\frac{1}{4}+\cdots=\frac{3}{2}\ln(2).
+$$
+
+Note that this series contains the same terms as in Equation {eq}`Eq:Series:Rearrange1` but arranged in a different order. First we take the first two positive terms, then only one negative terms, followed by the two next positive terms and agian only one negative term, and so on. This leads to a larger sum than in Equation {eq}`Eq:Series:Rearrange1`.
 
 ## Grasple exercises
 
