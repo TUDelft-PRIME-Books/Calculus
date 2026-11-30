@@ -175,13 +175,13 @@ Because $\ln(n)>0$ for $n>1$, the terms of the series are positive for $n\geq2$.
 Now take $f(x)=\displaystyle\frac{\ln(x)}{x}$, which is continuous for $x>0$ and it is positive for $x>1$. The derivative of $f$ is given by
 
 $$
-f'(x) = \frac{d}{dx}\left(\frac{\ln(x)}{x}\right) = \frac{\dfrac{1}{x}\cdot x - \ln(x)\cdot 1}{x^2} = \frac{1-\ln(x)}{x^2}.
+f'(x) = \frac{d}{dx}\left(\frac{\ln(x)}{x}\right) = \frac{x\cdot\dfrac{1}{x} - 1\cdot\ln(x)}{x^2} = \frac{1-\ln(x)}{x^2}.
 $$
 
 This derivative is non-positive for $x\geq e\approx 2.718$, which means that $f$ is non-increasing for $x\geq e$. Since $N=p=2 < e < 3$, we can apply the integral test with $M=3$ in the theorem. We have
 
 $$
-\int_{3}^\infty\frac{\ln(x)}{x}\,dx=\int_{3}^\infty\ln(x)\,d(\ln(x))=\frac{1}{2}\ln^2(x)\bigg|_3^{\infty}=\infty.
+\int_{3}^\infty\frac{\ln(x)}{x}\,dx=\frac{1}{2}\ln^2(x)\bigg|_3^{\infty}=\infty.
 $$
 
 This implies that the series $\displaystyle\sum_{n=2}^{\infty}\frac{\ln(n)}{n}$ is divergent.
@@ -190,14 +190,12 @@ This implies that the series $\displaystyle\sum_{n=2}^{\infty}\frac{\ln(n)}{n}$ 
 
 If the generalised integral test applies, we can use it to estimate the sum of a convergent series.
 
-
-
 ::::::{prf:Theorem}
 :label: Thm:Series:IntegralTestEstimatingSum
 
 Let $\displaystyle\sum_{n=p}^{\infty} a_n$ be a series with terms $a_n>0$ for $n\geq N$, where $N\geq p$ is some fixed integer. Suppose that $f$ is a continuous, positive and non-increasing function on $[M,\infty)$ such that $a_n=f(n)$ for all integers $n\geq M$ for some integer $M$.
 
-Finally, assume that $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $s$ and let $s_K=\displaystyle\sum_{n=p}^K a_n$ be the $K$th partial sum with $K\geq M$ and define the **remainder** $R_K=s-s_K$. Then
+Finally, assume that $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $S$ and let $s_K=\displaystyle\sum_{n=p}^K a_n$ be the $K$th partial sum with $K\geq M$ and define the **remainder** $R_K=S-s_K$. Then
 
 $$
 \int_{K+1}^{\infty}f(x)\,dx\leq R_K\leq\int_K^{\infty}f(x)\,dx.
@@ -220,10 +218,10 @@ The two cases for estimating the sum of a series using the integral test are ill
 Note that
 
 $$
-R_K=s-s_K=a_{K+1}+a_{K+2}+a_{K+3}+\cdots
+R_K=S-s_K=a_{K+1}+a_{K+2}+a_{K+3}+\cdots
 $$
 
-is the **remainder**, so the error made when the $K$th partial sum $s_K$ is used as an approximation of the sum $s$.
+is the **remainder**, so the error made when the $K$th partial sum $s_K$ is used as an approximation of the sum $S$.
 
 We use the same idea as for the integral test, assuming that $f$ is non-increasing on $[K,\infty)\subseteq[M,\infty)$. Comparing the areas of the rectangles with the area under the graph of $f$ on $[M,\infty)$, we obtain
 
@@ -243,9 +241,9 @@ This proves the theorem.
 ::::::{prf:Example}
 :label: Ex:Series:IntegralTestEstimatingSum
 
-Consider the convergent $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^3}$ with sum $s$.
+Consider the convergent $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^3}$ with sum $S$.
 
-How many terms of the partial sum $s_K=\displaystyle\sum_{n=1}^K\frac{1}{n^3}$ should we take to find an estimation of the sum $s$ with an accuracy less than $0.001$?
+How many terms of the partial sum $s_K=\displaystyle\sum_{n=1}^K\frac{1}{n^3}$ should we take to find an estimation of the sum $S$ with an accuracy less than $0.001$?
 
 Note that $f(x)=\displaystyle\frac{1}{x^3}$ is a continuous, positive and non-increasing function on $[1,\infty)$ and that $\displaystyle\frac{1}{n^3}=f(n)$ for all $n\geq1$.
 
@@ -297,10 +295,10 @@ $$
 s^* = s_K+\frac{T_K+T_{K+1}}{2}.
 $$
 
-Then the error $|s-s^*|$ satisfies
+Then the error $|S-s^*|$ satisfies
 
 $$
-|s-s^*|\leq\frac{T_K-T_{K+1}}{2}.
+|S-s^*|\leq\frac{T_K-T_{K+1}}{2}.
 $$
 ::::::
 
@@ -331,7 +329,7 @@ If we apply {prf:ref}`Cor:Series:IntegralTestImprovedEstimation` we find that
 M[1.2020585] $s^*=$
 > First take the average of $T_{23}$ and $T_{24}$ and add this to $s_{23}$.
 
-M[0.0000385] $|s-s^*|\leq$
+M[0.0000385] $|S-s^*|\leq$
 > Compute $\displaystyle\frac{T_{23}-T_{24}}{2}$.
 ---
 
@@ -340,9 +338,9 @@ M[0.0000385] $|s-s^*|\leq$
 ::::::{prf:Example}
 :label: Ex:Series:IntegralTestImprovedEstimation
 
-Consider $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ and let $s$ denote its sum. Note from {prf:ref}`Ex:Series:IntegralTestExample1` that the function $f(x)=\displaystyle\frac{1}{x^2+1}$ satisfies the conditions of the generalised integral test and we have $p=N=M=1$ in {prf:ref}`Thm:Series:IntegralTestGeneralised` and {prf:ref}`Thm:Series:IntegralTestEstimatingSum`.
+Consider $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ and let $S$ denote its sum. Note from {prf:ref}`Ex:Series:IntegralTestExample1` that the function $f(x)=\displaystyle\frac{1}{x^2+1}$ satisfies the conditions of the generalised integral test and we have $p=N=M=1$ in {prf:ref}`Thm:Series:IntegralTestGeneralised` and {prf:ref}`Thm:Series:IntegralTestEstimatingSum`.
 
-Let's take $K=10$ and use $s_{10}$ as an approximation of $s$ (see {prf:ref}`Rem:Series:IntegralTestExample1`). We find:
+Let's take $K=10$ and use $s_{10}$ as an approximation of $S$ (see {prf:ref}`Rem:Series:IntegralTestExample1`). We find:
 
 $$
 \begin{align*}
@@ -359,7 +357,7 @@ $$
 T_K=\int_K^{\infty}\frac{dx}{x^2+1}=\arctan(x)\bigg|_K^{\infty}=\frac{1}{2}\pi-\arctan(K).
 $$
 
-Then, by {prf:ref}`Thm:Series:IntegralTestEstimatingSum`, for $R_K=s-s_K$ we have
+Then, by {prf:ref}`Thm:Series:IntegralTestEstimatingSum`, for $R_K=S-s_K$ we have
 
 $$
 T_{K+1}\leq R_K\leq T_K.
@@ -371,16 +369,16 @@ $$
 0.09066 \lesssim R_{10}\lesssim  0.09967.
 $$
 
-Since $s=s_{10}+R_{10}$ and $s_{10}\approx 0.98179$, this implies that
+Since $S=s_{10}+R_{10}$ and $s_{10}\approx 0.98179$, this implies that
 
 $$
-0.98179+0.09066\lesssim s\lesssim 0.98179+0.09967
+0.98179+0.09066\lesssim S\lesssim 0.98179+0.09967
 $$
 
 or
 
 $$
-1.07245\lesssim s\lesssim 1.08146.
+1.07245\lesssim S\lesssim 1.08146.
 $$
 
 Finally, we have
@@ -607,7 +605,8 @@ $$
 \lim_{n\to\infty}\frac{a_n}{b_n}&=\lim_{n\to\infty}\frac{\dfrac{1}{1+\sqrt{n}}}{\dfrac{1}{\sqrt{n}}}\\
 &=\lim_{n\to\infty}\frac{\sqrt{n}}{1+\sqrt{n}}\\
 &=\lim_{n\to\infty}\frac{1}{\dfrac{1}{\sqrt{n}}+1}\\
-&=\frac{1}{0+1}=1.
+&=\frac{1}{0+1}\\
+&=1.
 \end{align*}
 $$
 

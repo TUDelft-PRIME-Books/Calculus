@@ -370,9 +370,9 @@ $$
 
 So the limits $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}$ and $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|b_n|}$ do not exist.
 
-:::
+This shows that the root test is inconclusive if $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}$ does not exist.
 
-These examples show that if $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}$ does not exist, then the series $\displaystyle\sum a_n$ might be convergent or divergent.
+:::
 
 ## Grasple exercises
 
