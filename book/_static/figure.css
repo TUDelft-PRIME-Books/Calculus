@@ -20,3 +20,7 @@ figcaption > p > span.caption-number::after{
     overflow: hidden !important;
   }
 }
+
+span.figure-metadata {
+  margin-top: 3px;
+}
