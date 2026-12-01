@@ -223,89 +223,89 @@ For $p\leq0$ the general term of the series $\dfrac{1}{n^p}$ does not approach z
 
 For $p=1$ the series is the harmonic series, which we have already shown to be divergent in {prf:ref}`Ex:Series:HarmonicSeries`.
 
-For $0<p<1$ we start with a visualisation of the $n$th partial sum of the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, which is given in {numref}`Fig:Series:pSeries1`.
+For $0<p<1$ we start with a visualisation of the $N$th partial sum of the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, which is given in the figure below.
 
-```{figure} Images/harmonic.png
+:::{applet}
+:url: calculus/special_types_of_series/p-series
 :name: Fig:Series:pSeries1
+:nonumber:
+:class: dark-light
 
-Visualisation of the partial sums of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
-```
-
-:::{todo}
-Replace {numref}`Fig:Series:pSeries1` with an applet.
-
-Make $p=1/2$ by default, but allow the user to change $p$ and $n$ to see how the graph changes.
+Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals.
 :::
 
+The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $N$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. The area of the $n$th rectangle is also larger than the integral of $f(x)=\dfrac{1}{x^p}$ between $x=n$ and $x=n+1$. From this we find:
+
 $$
-s_n > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
+\begin{align*}
+s_N &= \sum_{n=1}^{N}\dfrac{1}{n^p} \\
+&> \sum_{n=1}^{N}\int_{n}^{n+1} \dfrac{1}{x^p}\,dx \\
+&= \int_{1}^{N+1} \dfrac{1}{x^p}\,dx \\
+&= \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^{N+1} \\
+&= \frac{1}{1-p}\frac{1}{(N+1)^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
+&= \frac{1}{1-p}\left(\frac{1}{(N+1)^{p-1}} - 1\right).
+\end{align*}
 $$
 
-However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{n\to\infty}\frac{1}{(n+1)^{p-1}}=\infty$. Hence, since $1-p>0$, the partial sums also diverge and the $p$-series is divergent for $0<p<1$.
+However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{N\to\infty}\frac{1}{(N+1)^{p-1}}=\infty$. Hence, since $1-p>0$, the partial sums also diverge and the $p$-series is divergent for $0<p<1$.
 
-For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $n$th partial sum:
+For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $N$th partial sum:
 
 :::{figure}
 :name: Fig:Series:pSeries2
 
-Visualisation of the partial sums of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
+Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
 :::
 
 :::{todo}
 Add to {numref}`Fig:Series:pSeries2` an applet.
 
-Make $p=2$ by default, but allow the user to change $p$ and $n$ to see how the graph changes.
+Make $p=2$ by default, but allow the user to change $p$ and $N$ to see how the graph changes.
 :::
 
-The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $n$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. Again we can use the fact that $f$ is a decreasing function to find a lower bound for the $n$th partial sum:
+The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $N$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. Again we can use the fact that $f$ is a decreasing function to find the same lower bound for the $N$th partial sum as above:
 
 $$
-\begin{align*}
-s_n &= \sum_{k=1}^n\frac{1}{k^p} \\
-&\geq \sum_{k=1}^n\int_k^{k+1}\frac{1}{x^p}dx \\
-&= \int_1^{n+1}\frac{1}{x^p}dx \\
-&= \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^{n+1} \\
-&= \frac{1}{1-p}\frac{1}{(n+1)^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
-&= \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
+s_N > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
 \end{align*}
 $$
 
-Because $p>1$, we have $p-1>0$, so $\displaystyle\lim_{n\to\infty}\frac{1}{(n+1)^{p-1}}=0$. Hence, we have
+Because $p>1$, we have $p-1>0$, so $\displaystyle\lim_{N\to\infty}\frac{1}{(N+1)^{p-1}}=0$. Hence, we have
 
 $$
-\lim_{n\to\infty}\frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right) = \frac{1}{1-p}(0-1) = \frac{1}{p-1},
+\lim_{N\to\infty}\frac{1}{1-p}\left(\frac{1}{(N+1)^{p-1}} - 1\right) = \frac{1}{1-p}(0-1) = \frac{1}{p-1},
 $$
 
 and so
 
 $$
-\lim_{n\to\infty}s_n \geq \frac{1}{p-1}.
+\lim_{N\to\infty}s_N > \frac{1}{p-1}.
 $$
 
-On the other hand, we can also find an upper bound for the $n$th partial sum: 
+On the other hand, we can also find an upper bound for the $N$th partial sum: 
 
 $$
 \begin{align*}
-s_n &= \sum_{k=1}^n\frac{1}{k^p} \\
-&= \frac{1}{1^p} + \sum_{k=2}^{n}\frac{1}{k^p} \\
-&\leq 1 + \sum_{k=2}^n\int_{k-1}^k\frac{1}{x^p}dx \\
-&= 1 + \int_1^n\frac{1}{x^p}dx \\
-&= 1 + \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^n \\
-&= 1 + \frac{1}{1-p}\frac{1}{n^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
-&= 1 + \frac{1}{1-p}\left(\frac{1}{n^{p-1}} - 1\right).
+s_N &= \sum_{n=1}^N\frac{1}{n^p} \\
+&= \frac{1}{1^p} + \sum_{n=2}^{N}\frac{1}{n^p} \\
+&< 1 + \sum_{n=2}^N\int_{n-1}^n\frac{1}{x^p}dx \\
+&= 1 + \int_1^N\frac{1}{x^p}dx \\
+&= 1 + \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^N \\
+&= 1 + \frac{1}{1-p}\frac{1}{N^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
+&= 1 + \frac{1}{1-p}\left(\frac{1}{N^{p-1}} - 1\right).
 \end{align*}
 $$
 
-Again we take the limit as $n$ approaches infinity and we find
+Again we take the limit as $N$ approaches infinity and we find
 
 $$
-\lim_{n\to\infty}s_n \leq 1 + \frac{1}{1-p}(0-1) = 1-\frac{1}{1-p} = \frac{p}{p-1}.
+\lim_{N\to\infty}s_N \leq 1 + \frac{1}{1-p}(0-1) = 1-\frac{1}{1-p} = \frac{p}{p-1}.
 $$
 
 Since we now have found
 
 $$
-\frac{1}{p-1}\leq\lim\limits_{n\to\infty}s_n\leq\frac{p}{p-1},
+\frac{1}{p-1}<\lim\limits_{N\to\infty}s_N<\frac{p}{p-1},
 $$
 
 the partial sums of the $p$-series are bounded and therefore the series is convergent. Moreover, the sum of the series is a number between $\frac{1}{p-1}$ and $\frac{p}{p-1}$, but we cannot find the exact value of the sum using this method.
