@@ -662,7 +662,7 @@ $$
 1+\frac{1}{3}-\frac{1}{2}+\frac{1}{5}+\frac{1}{7}-\frac{1}{4}+\cdots=\frac{3}{2}\ln(2).
 $$
 
-Note that this series contains the same terms as in Equation {eq}`Eq:Series:Rearrange1` but arranged in a different order. First we take the first two positive terms, then only one negative terms, followed by the next two positive terms and again only one negative term, and so on. This leads to a larger sum than in Equation {eq}`Eq:Series:Rearrange1`.
+Note that this series contains the same terms as in Equation {eq}`Eq:Series:Rearrange1` but arranged in a different order. First we take the first two positive terms, then only one negative term, followed by the next two positive terms and again only one negative term, and so on. This leads to a larger sum than in Equation {eq}`Eq:Series:Rearrange1`.
 
 In fact, every conditionally convergent series can have any sum by rearranging its terms. To illustrate this, we note that the subseries containing only the positive terms,
 
@@ -678,7 +678,7 @@ $$
 
 diverges to negative infinity. Now we can obtain any sum $S$ as follows. 
 
-If $S$ is non-negative, start adding terms of the subseries with positive terms until the partial sum exceeds $S$. This is possible since the subseries with positive terms diverges to infinity. Then start adding terms of the subseries with negative terms until the partial sum is less than $S$ again. Then add more postive terms until the partial sums exceeds $S$ again. Then add more negative terms until the partial sum is again lees than $S$. If we keep repeating this procedure, eventually every term of the original series will be included, and the partial sums of the new series oscillate back and forth around $S$, converging to $S$.
+If $S$ is non-negative, start adding terms of the subseries with positive terms until the partial sum exceeds $S$. This is possible since the subseries with positive terms diverges to infinity. Then start adding terms of the subseries with negative terms until the partial sum is less than $S$ again. Then add more positive terms until the partial sums exceeds $S$ again. Then add more negative terms until the partial sum is again less than $S$. If we keep repeating this procedure, eventually every term of the original series will be included, and the partial sums of the new series oscillate back and forth around $S$, converging to $S$.
 
 If $S$ is negative, then we start by adding terms of the subseries with negative terms until the partial sum is less than $S$. Then we start adding terms of the subseries with positive terms until the partial sum exceeds $S$. And so on.
 
