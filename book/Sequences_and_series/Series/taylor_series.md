@@ -6,11 +6,11 @@
 
 In the previous section we have seen some power series representations of certain functions. These were all based on the geometric series $\displaystyle\sum_{n=0}^{\infty}x^n=\frac{1}{1-x}$ for $|x|<1$. We could use substitutions, differentiation and integration to find power series representations of other functions by using this power series representation of the function $\dfrac{1}{1-x}$.
 
-In this section we will find power series representations of more functions, which are infinitely differentiable.
+In this section we will investigate a more general method to find power series representations of functions.
 
 ## The definition
 
-Let $f$ be such an infinitely differentiable function and suppose that $f$ can be represented by a power series for $|x-a|<R$ for some $R>0$, that is, suppose that: 
+Let $f$ be an infinitely differentiable function and suppose that $f$ can be represented by a power series for $|x-a|<R$ for some $R>0$, that is, suppose that: 
 
 $$
 \begin{align*}
@@ -32,20 +32,23 @@ f^{(3)}(x)&=2\cdot3c_3+2\cdot3\cdot4c_4(x-a)+3\cdot4\cdot5c_5(x-a)^2+4\cdot5\cdo
 \end{align*}
 $$
 
-and so on. Since all these power series converge at least at $x=a$ we substitute $x=a$ to obtain that
+and so on. Since all these power series converge at least at $x=a$, we substitute $x=a$ in the expressions for $f(x)$, $f'(x)$, $f''(x)$ and $f^{(3)}(x)$ to obtain that
 
 $$
-\begin{align*}
-&~ f(a)=c_0,\quad f'(a)=c_1,\quad f''(a)=2c_2,\quad f^{(3)}(a)=2\cdot3c_3,\quad\ldots\\
-&\Longrightarrow f^{(n)}(a)=1\cdot2\cdot3\cdot4\cdots nc_n=n!c_n,\quad 
-n=1,2,3,\ldots 
-\end{align*}
+f(a)=c_0,\quad f'(a)=c_1,\quad f''(a)=2c_2,\quad f^{(3)}(a)=2\cdot3c_3.
+$$
+
+In general, by substituting $x=a$ in the expression for $f^{(n)}(x)$, we find
+
+$$
+f^{(n)}(a)=1\cdot2\cdot3\cdot4\cdots nc_n=n!c_n,\quad n=1,2,3,\ldots.
 $$
 
 This leads to the following theorem. 
 
 ::::::{prf:theorem} Taylor series 
 :label: Thm:Series:TaylorSeries 
+
 If $f$ has a power series representation (expansion) around $x=a$, 
 that is, if for some $R>0$ 
 
@@ -63,12 +66,13 @@ $$
 
 ::::::{prf:definition} Taylor series 
 :label: Def:Series:TaylorSeries 
-The series 
+
+The power series 
 
 $$
 \begin{align*}
 &\sum_{n=0}^{\infty}\frac{f^{(n)}(a)}{n!}(x-a)^n\\
-&\quad{}=f(a)+\frac{f'(a)}{1!}(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f^{(3)}(a)}{3!}(x-a)^3+\ldots
+&\quad{}=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f^{(3)}(a)}{3!}(x-a)^3+\ldots
 \end{align*}
 $$
 
@@ -77,7 +81,7 @@ is called the **Taylor series** or the **Taylor expansion** of the function $f$ 
 The special case with $a=0$ 
 
 $$ 
-\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=f(0)+\frac{f'(0)}{1!}x+\frac{f''(0)}{2!}x^2+\frac{f^{(3)}(0)}{3!}x^3+\ldots
+\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\frac{f^{(3)}(0)}{3!}x^3+\ldots
 $$ 
 
 is sometimes (also) called the **Maclaurin series** of $f$. 
@@ -99,10 +103,11 @@ Sometimes it is useful for us to refer to functions that have a Taylor series wi
 
 ::::::{prf:definition} Analytic functions 
 :label: Def:Series:Analytic 
+
 A function is called **analytic** if it has a Taylor series with a positive radius of convergence.
 ::::::
 
-One of the most simple Taylor series is the Taylor series of the exponential function $f(x)=e^x$ at $x=0$, which we consider in the next example.
+One of the most simple Taylor series is the one for the exponential function $f(x)=e^x$ at $x=0$, which we consider in the next example.
 
 ::::::{prf:example}
 :label: Ex:Series:ExpTaylor
@@ -140,7 +145,7 @@ This implies that the Taylor series converges for all $x\in\mathbb{R}$, so the r
 :name: Fig:Series:ExpTaylor
 :align: center
 
-The function $f(x)=e^x$ and its Taylor polynomial $T_n$ for variable $n$.
+The function $f(x)=e^x$ and its Taylor polynomial $T_n$ for $n=1,2,3$.
 ::::
 
 :::{todo}
@@ -151,6 +156,7 @@ Replace {numref}`Fig:Series:ExpTaylor` with an applet with $n$ a slider.
 
 :::{prf:remark}
 :label: Rem:Series:ExpMinus1
+
 In {prf:ref}`Ex:Series:ApproximationSum` we obtained an approximation of
 
 $$
@@ -182,7 +188,8 @@ $$
 &=\lim\limits_{n\to\infty}\frac{x^2}{(2n+2)(2n+3)}=0.
 \end{align*}
 $$
-This implies that the Taylor series for $\sin(x)$ converges for all $x\in\mathbb{R}$, so the radius of convergence is $R=\infty$.
+
+This implies that the Taylor series for $\sin(x)$ converges absolutely for all $x\in\mathbb{R}$, so the radius of convergence is $R=\infty$.
 
 In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
 
@@ -191,7 +198,7 @@ In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourse
 :::{figure} Images/Fig-Series-SinCosTaylor.png
 :name: Fig:Series:SinCosTaylor
 
-The functions $f(x)=\sin(x)$ and its Taylor polynomial $T_n$ for variable $n$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$. You can also switch to the function $g(x)=\cos(x)$ and its Taylor polynomials to investigate the convergence of the Taylor series for $\cos(x)$.
+The function $f(x)=\sin(x)$ and its Taylor polynomials $T_n$ for $n=3,5,7,9$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$. You can also switch to the function $g(x)=\cos(x)$ and its Taylor polynomials to investigate the convergence of the Taylor series for $\cos(x)$.
 
 :::
 
@@ -223,7 +230,7 @@ In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourse
 
 ::::::
 
-As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better and better as we take more and more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller and smaller as we take more and more terms in the Taylor series. In the next section we will make this precise.
+As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
 
 ## The remainder
 
@@ -236,7 +243,7 @@ $$
 for $x$ within the interval of convergence of the Taylor series.
 
 
-If we let $R_n(x)=f(x)-T_n(x)$ or $f(x)=T_n(x)+R_n(x)$, then $R_n(x)$ is called the **remainder** of the Taylor series, see {prf:ref}`Def:TaylorPolynomials:TaylorIneq`. So, if $\lim\limits_{n\to\infty}R_n(x)=0$, then
+If we let $R_n(x)=f(x)-T_n(x)$, or equivalently $f(x)=T_n(x)+R_n(x)$, then $R_n(x)$ is called the **remainder** of the Taylor series, see {prf:ref}`Def:TaylorPolynomials:TaylorIneq`. So, if $\lim\limits_{n\to\infty}R_n(x)=0$, then
 
 $$
 \lim_{n\to\infty}T_n(x)=\lim_{n\to\infty}\left(f(x)-R_n(x)\right)=f(x)-\lim_{n\to\infty}R_n(x)=f(x)-0=f(x).
@@ -246,6 +253,7 @@ This proves the following theorem:
 
 ::::::{prf:theorem}
 :label: Thm:Series:TaylorSum
+
 If $f(x)=T_n(x)+R_n(x)$, where $T_n(x)$ is the $n$th-order Taylor polynomial of $f$ at $x=a$ and
 
 $$
@@ -259,6 +267,7 @@ If we want to show that $\lim\limits_{n\to\infty}R_n(x)=0$ for a specific functi
 
 :::{prf:theorem}
 :label: Thm:Series:TaylorRemainder
+
 If $f^{(n+1)}$ is continuous on an interval $I$ and $x\in I$, then 
 
 $$
@@ -276,6 +285,8 @@ This is called **Lagrange's form of the remainder term**.
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:TaylorRemainder`
 :class: tudproof, dropdown
+
+We use the principle of mathematical induction.
 
 First consider $n=0$:
 
@@ -295,11 +306,11 @@ $$
 R_{n+1}(x) &= f(x) - T_{n+1}(x) \\
 &= f(x) - T_n(x) - \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1} \\
 &= R_n(x) - \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1} \\
-&= \frac{1}{n!}\int_a^x(x-t)nf^{(n+1)}(t)\,dt - \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1}.
+&= \frac{1}{n!}\int_a^x(x-t)^nf^{(n+1)}(t)\,dt - \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1}.
 \end{align*}
 $$
 
-In the last step we used the induction hypothesis. Now we apply integration by parts to the integral term, using $u=f^{(n+1)}(t)$ and $dv=(x-t)^n\,dt$, which implies that $du=f^{(n+2)}(t)\,dt$ and $v=-\frac{1}{n+1}(x-t)^{n+1}$, to obtain that
+In the last step we used the induction hypothesis. Now we apply integration by parts to the integral term, using $u=f^{(n+1)}(t)$ and $dv=(x-t)^n\,dt$, which implies that $du=f^{(n+2)}(t)\,dt$ and $v=-\dfrac{1}{n+1}(x-t)^{n+1}$, to obtain that
 
 $$
 \begin{align*}
@@ -544,9 +555,9 @@ $$
 &= \lim\limits_{x\to 0}\frac{\left(1-\frac{1}{2}x^2+\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}\right)-1+\frac{1}{2}x^2}{x^4} \\
 &= \lim\limits_{x\to 0}\frac{\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}}{x^4} \\
 &= \lim\limits_{x\to 0}\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n-4}}{(2n)!} \\
-&= \lim\limits_{x\to 0}\left(-\frac{1}{24}+\frac{1}{720}x^2-\frac{1}{40320}x^4+\cdots\right) \\
-&=-\frac{1}{24}+0-0+\cdots \\
-&=-\frac{1}{24}.
+&= \lim\limits_{x\to 0}\left(\frac{1}{24}-\frac{1}{720}x^2+\frac{1}{40320}x^4-\cdots\right) \\
+&=\frac{1}{24}-0+0-\cdots \\
+&=\frac{1}{24}.
 \end{align*}
 $$
 
