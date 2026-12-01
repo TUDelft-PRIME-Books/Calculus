@@ -519,7 +519,7 @@ Replace {numref}`Fig:Series:AlternatingSeriesTest` with an applet.
 Make $b_n$ a function of $n$ that the user can change to see how the graph changes?
 :::
 
-The alternating nature of the series implies that $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $\left(b_n\right)$ is a decreasing sequence that tends to zero, the distance you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to each other. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of a certain number $S$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $S$, but both sequences seem to converge to that same number $S$.
+The alternating nature of the series implies that $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $\left(b_n\right)$ is a decreasing sequence that tends to zero, the distance you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to each other. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of a certain number $s$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $s$, but both sequences seem to converge to that same number $s$.
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`
 :class: tudproof, dropdown
@@ -542,13 +542,13 @@ $$
 s_{2n}=b_1-(b_2-b_3)-(b_4-b_5)-\cdots-(b_{2n-2}-b_{2n-1})-b_{2n}\leq b_1.
 $$
 
-Hence the sequence $(s_{2n})$ of even partial sums is strictly increasing and bounded above and therefore convergent. Say: $\lim\limits_{n\to\infty}s_{2n}=S$. Then we have
+Hence the sequence $(s_{2n})$ of even partial sums is strictly increasing and bounded above and therefore convergent. Say: $\lim\limits_{n\to\infty}s_{2n}=s$. Then we have
 
 $$
-\lim\limits_{n\to\infty}s_{2n+1}=\lim\limits_{n\to\infty}(s_{2n}+b_{2n+1})=\lim\limits_{n\to\infty}s_{2n}+\lim\limits_{n\to\infty}b_{2n+1}=S+0=S.
+\lim\limits_{n\to\infty}s_{2n+1}=\lim\limits_{n\to\infty}(s_{2n}+b_{2n+1})=\lim\limits_{n\to\infty}s_{2n}+\lim\limits_{n\to\infty}b_{2n+1}=s+0=s.
 $$  
   
-Since both the sequence of even and the sequence of odd partial sums converge to $s$, we conclude that $\lim\limits_{n\to\infty}s_n=S$ and this implies that the series converges.
+Since both the sequence of even and the sequence of odd partial sums converge to $s$, we conclude that $\lim\limits_{n\to\infty}s_n=s$ and this implies that the series converges.
 :::
 
 Let us apply the alternating series test to some examples:
@@ -652,10 +652,10 @@ If an alternating series satisfies the conditions of the alternating series test
 ::::::{prf:theorem} Estimating the sum of an alternating series
 :label: Thm:Series:EstimatingSumAlternatingSeries
 
-Let $\displaystyle\sum(-1)^{n-1}b_n$ be an alternating series with $b_n>0$ and $b_{n+1}\leq b_n$ for all $n$, and $\displaystyle\lim\limits_{n\to\infty}b_n=0$. If $s_n$ denotes the $n$th partial sum of the series and $S=\lim\limits_{n\to\infty}s_n$, then we have for the remainder $R_n=S-s_n$:
+Let $\displaystyle\sum(-1)^{n-1}b_n$ be an alternating series with $b_n>0$ and $b_{n+1}\leq b_n$ for all $n$, and $\displaystyle\lim\limits_{n\to\infty}b_n=0$. If $s_n$ denotes the $n$th partial sum of the series and $s=\lim\limits_{n\to\infty}s_n$, then we have for the remainder $R_n=s-s_n$:
 
 $$
-|R_n|=|S-s_n|\leq b_{n+1}.
+|R_n|=|s-s_n|\leq b_{n+1}.
 $$
 
 ::::::
@@ -663,16 +663,16 @@ $$
 :::{admonition} Proof of {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries`
 :class: tudproof, dropdown
 
-In the proof of the {prf:ref}`alternating series test <Thm:Series:AlternatingSeriesTest>` we have seen that the sum $S$ lies between any two consecutive partial sums $s_n$ and $s_{n+1}$. This implies that
+In the proof of the {prf:ref}`alternating series test <Thm:Series:AlternatingSeriesTest>` we have seen that the sum $s$ lies between any two consecutive partial sums $s_n$ and $s_{n+1}$. This implies that
 
 $$
-|S-s_n|\leq|s_{n+1}-s_n|=b_{n+1}.
+|s-s_n|\leq|s_{n+1}-s_n|=b_{n+1}.
 $$
 
 :::
 
 ::::::{prf:example}
-If we use the first $10$ terms of the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ to approximate its sum $S$, what can we say about the error?
+If we use the first $10$ terms of the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$ to approximate its sum $s$, what can we say about the error?
 
 The $10$th partial sum is
 
@@ -688,7 +688,7 @@ $$
 Since $b_n=\displaystyle\frac{1}{n^2}$, {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` implies that the remainder satisfies:
 
 $$
-|R_{10}|=|S-s_{10}|\leq b_{11}=\dfrac{1}{121}\approx0.00826.
+|R_{10}|=|s-s_{10}|\leq b_{11}=\dfrac{1}{121}\approx0.00826.
 $$
 
 ::::::
@@ -696,11 +696,11 @@ $$
 ::::::{prf:example}
 :label: Ex:Series:ApproximationSum
 
-Consider the series $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}$ with sum $S$ and let $s_N=\displaystyle\sum_{n=2}^N\frac{(-1)^n}{n!}$.
+Consider the series $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}$ with sum $s$ and let $s_N=\displaystyle\sum_{n=2}^N\frac{(-1)^n}{n!}$.
 
-We want to approximate the sum $S$ with the $N$th partial sum $s_N$ such that the approximation is correct to three decimal places using the smallest possible $N$.
+We want to approximate the sum $s$ with the $N$th partial sum $s_N$ such that the approximation is correct to three decimal places using the smallest possible $N$.
 
-An accuracy of three decimal places means that the error can be at most $0.0005$. Hence, we want to find the smallest $N$ such that $|R_N|=|S-s_N|\leq0.0005$.
+An accuracy of three decimal places means that the error can be at most $0.0005$. Hence, we want to find the smallest $N$ such that $|R_N|=|s-s_N|\leq0.0005$.
 
 The $N$th remainder satisfies
 
@@ -936,5 +936,23 @@ If the series $\displaystyle\sum_{n=p}^{\infty}(-1)a_n$ is convergent, say with 
 :label: Grasple:65252
 :dropdown:
 :description: Is the series convergent or divergent?
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/3d8b8e2b-f683-44a1-b095-a3abad6fda7c?id=65230
+:label: Grasple:65230
+:dropdown:
+:description: Find an upper bound for the error in the estimation.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/f0d84645-4981-466e-89b5-374dded87288?id=65229
+:label: Grasple:65229
+:dropdown:
+:description: Find an upper bound for the error in the estimation.
 
 ::::

@@ -195,7 +195,7 @@ If the generalised integral test applies, we can use it to estimate the sum of a
 
 Let $\displaystyle\sum_{n=p}^{\infty} a_n$ be a series with terms $a_n>0$ for $n\geq N$, where $N\geq p$ is some fixed integer. Suppose that $f$ is a continuous, positive and non-increasing function on $[M,\infty)$ such that $a_n=f(n)$ for all integers $n\geq M$ for some integer $M$.
 
-Finally, assume that $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $S$ and let $s_K=\displaystyle\sum_{n=p}^K a_n$ be the $K$th partial sum with $K\geq M$ and define the **remainder** $R_K=S-s_K$. Then
+Finally, assume that $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $s$ and let $s_K=\displaystyle\sum_{n=p}^K a_n$ be the $K$th partial sum with $K\geq M$ and define the **remainder** $R_K=S-s_K$. Then
 
 $$
 \int_{K+1}^{\infty}f(x)\,dx\leq R_K\leq\int_K^{\infty}f(x)\,dx.
@@ -221,7 +221,7 @@ $$
 R_K=S-s_K=a_{K+1}+a_{K+2}+a_{K+3}+\cdots
 $$
 
-is the **remainder**, so the error made when the $K$th partial sum $s_K$ is used as an approximation of the sum $S$.
+is the **remainder**, so the error made when the $K$th partial sum $s_K$ is used as an approximation of the sum $s$.
 
 We use the same idea as for the integral test, assuming that $f$ is non-increasing on $[K,\infty)\subseteq[M,\infty)$. Comparing the areas of the rectangles with the area under the graph of $f$ on $[M,\infty)$, we obtain
 
@@ -241,9 +241,9 @@ This proves the theorem.
 ::::::{prf:Example}
 :label: Ex:Series:IntegralTestEstimatingSum
 
-Consider the convergent $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^3}$ with sum $S$.
+Consider the convergent $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^3}$ with sum $s$.
 
-How many terms of the partial sum $s_K=\displaystyle\sum_{n=1}^K\frac{1}{n^3}$ should we take to find an estimation of the sum $S$ with an accuracy less than $0.001$?
+How many terms of the partial sum $s_K=\displaystyle\sum_{n=1}^K\frac{1}{n^3}$ should we take to find an estimation of the sum $s$ with an accuracy less than $0.001$?
 
 Note that $f(x)=\displaystyle\frac{1}{x^3}$ is a continuous, positive and non-increasing function on $[1,\infty)$ and that $\displaystyle\frac{1}{n^3}=f(n)$ for all $n\geq1$.
 
@@ -338,9 +338,9 @@ M[0.0000385] $|S-s^*|\leq$
 ::::::{prf:Example}
 :label: Ex:Series:IntegralTestImprovedEstimation
 
-Consider $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ and let $S$ denote its sum. Note from {prf:ref}`Ex:Series:IntegralTestExample1` that the function $f(x)=\displaystyle\frac{1}{x^2+1}$ satisfies the conditions of the generalised integral test and we have $p=N=M=1$ in {prf:ref}`Thm:Series:IntegralTestGeneralised` and {prf:ref}`Thm:Series:IntegralTestEstimatingSum`.
+Consider $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ and let $s$ denote its sum. Note from {prf:ref}`Ex:Series:IntegralTestExample1` that the function $f(x)=\displaystyle\frac{1}{x^2+1}$ satisfies the conditions of the generalised integral test and we have $p=N=M=1$ in {prf:ref}`Thm:Series:IntegralTestGeneralised` and {prf:ref}`Thm:Series:IntegralTestEstimatingSum`.
 
-Let's take $K=10$ and use $s_{10}$ as an approximation of $S$ (see {prf:ref}`Rem:Series:IntegralTestExample1`). We find:
+Let's take $K=10$ and use $s_{10}$ as an approximation of $s$ (see {prf:ref}`Rem:Series:IntegralTestExample1`). We find:
 
 $$
 \begin{align*}
