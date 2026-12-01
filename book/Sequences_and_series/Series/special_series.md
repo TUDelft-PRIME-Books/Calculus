@@ -628,7 +628,7 @@ In the previous section we mentioned the {prf:ref}`Cauchy product <Thm:Series:Ca
 :::::{prf:example}
 :label: Ex:Series:CauchyProductExample
 
-Let $a_n=b_n=\dfrac{(-1)^n}{\sqrt{n+1}}$, then both $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ are conditionally convergent by {prf:ref}`Thm:Series:AlternatingSeriesTest`. Now, the *Cauchy product* of the two series equals $\displaystyle\sum_{n=0}^{\infty}c_n$ with
+Let $a_n=b_n=\dfrac{(-1)^n}{\sqrt{n+1}}$, then both $\displaystyle\sum_{n=0}^{\infty}a_n$ and $\displaystyle\sum_{n=0}^{\infty}b_n$ are conditionally convergent, since they are convergent by {prf:ref}`Thm:Series:AlternatingSeriesTest` and $\displaystyle\sum_{n=0}^{\infty}|a_n|$ and $\displaystyle\sum_{n=0}^{\infty}|b_n|$ are divergent (being $p$-series with $p=\frac{1}{2}\leq1$). Now, the *Cauchy product* of the two series equals $\displaystyle\sum_{n=0}^{\infty}c_n$ with
 
 $$
 \begin{align*}
