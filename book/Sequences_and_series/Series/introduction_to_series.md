@@ -118,7 +118,7 @@ Since the existence of the sum of an infinite series is equivalent to the existe
 ::::{prf:definition}
 :label: Def:Series:ConvergenceSum
 
-If the limit $\lim\limits_{N\to\infty}s_N=S$ exists, the series is called **convergent** and $S$ is called the **sum** of the series.
+If the limit $\lim\limits_{N\to\infty}s_N=s$ exists, the series is called **convergent** and $s$ is called the **sum** of the series.
 
 Otherwise, if the limit $\lim\limits_{N\to\infty}s_N$ does not exist, the series is called **divergent**
 ::::
@@ -128,10 +128,10 @@ For simplicity we will use the following notation:
 ::::{prf:notation}
 :label: Not:Series:Sum
 
-If a series $\displaystyle\sum_{n=p}^{\infty}a_n$ has the sum $S$, then we just write
+If a series $\displaystyle\sum_{n=p}^{\infty}a_n$ has the sum $s$, then we just write
 
 $$
-\sum_{n=p}^{\infty}a_n=S.
+\sum_{n=p}^{\infty}a_n=s.
 $$
 
 ::::
@@ -198,12 +198,12 @@ $$
 
 Without loss of generality we assume that $p\leq q$. The case $p=q$ is trivial, so let $p<q$. 
 
-If $\displaystyle\sum_{n=q}^{\infty}a_n$ is convergent with sum $S$, then
+If $\displaystyle\sum_{n=q}^{\infty}a_n$ is convergent with sum $s$, then
 
 $$
 \begin{align*}
 \sum_{n=p}^{\infty}a_n&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+\sum_{n=q}^{\infty}a_n\\
-&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+S.
+&=a_p+a_{p+1}+a_{p+2}+\cdots+a_{q-1}+s.
 \end{align*}
 $$
 
@@ -225,10 +225,10 @@ If the series $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\inf
 
 Let $\left(s_n\right)$ be the sequence of partial sums of the series $\displaystyle\sum a_n$.
 
-If $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}s_n=S$ exists. Then we have
+If $\displaystyle\sum a_n$ is convergent, then $\lim\limits_{n\to\infty}s_n=s$ exists. Then we have
 
 $$
-\lim_{n\to\infty}a_n=\lim_{n\to\infty}\left(s_n-s_{n-1}\right)=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=S-S=0.
+\lim_{n\to\infty}a_n=\lim_{n\to\infty}\left(s_n-s_{n-1}\right)=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}=s-s=0.
 $$
 
 ::::::
@@ -458,13 +458,13 @@ q_N = \sum_{n=1}^N a_n^-.
 \end{align*}
 $$
 
-From the convergence of $\displaystyle\sum|a_n|$ we have that $\lim\limits_{N\to\infty}t_N=T$ exists. We also have that 
+From the convergence of $\displaystyle\sum|a_n|$ we have that $\lim\limits_{N\to\infty}t_N=t$ exists. We also have that 
 
 $$
 t_{N+1}-t_N = \sum_{n=1}^{N+1}|a_n|-\sum_{n=1}^N|a_n| = |a_{N+1}|\geq0,
 $$
 
-so the sequence $\left(t_N\right)$ is non-decreasing with $t$ as an upper bound: $t_N\leq T$ for all $N$.
+so the sequence $\left(t_N\right)$ is non-decreasing with $t$ as an upper bound: $t_N\leq t$ for all $N$.
 
 For the partial sum $p_N$ we have
 
@@ -475,10 +475,10 @@ $$
 so the sequence $\left(p_N\right)$ is non-decreasing. Also,
 
 $$
-p_N = \sum_{n=1}^N a_n^+ \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq T,
+p_N = \sum_{n=1}^N a_n^+ \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq t,
 $$
 
-which makes the sequence $\left(p_N\right)$ bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(p_N\right)$ is convergent, so $\lim\limits_{N\to\infty}p_N=P$ exists.
+which makes the sequence $\left(p_N\right)$ bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(p_N\right)$ is convergent, so $\lim\limits_{N\to\infty}p_N=p$ exists.
 
 For the partial sum $q_N$ we have
 
@@ -492,7 +492,7 @@ $$
 q_N = \sum_{n=1}^N a_n^- \leq \sum_{n=1}^N (a_n^++a_n^-) = \sum_{n=1}^N |a_n| = t_N \leq t,
 $$
 
-so the sequence $\left(q_N\right)$ is also bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(q_N\right)$ is also convergent, so $\lim\limits_{N\to\infty}q_N=Q$ exists.
+so the sequence $\left(q_N\right)$ is also bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(q_N\right)$ is also convergent, so $\lim\limits_{N\to\infty}q_N=q$ exists.
 
 Now we can turn to the original series $\displaystyle\sum a_n$. The $n$th partial sum of this series is
 
@@ -504,10 +504,10 @@ s_N&=\sum_{n=1}^Na_n=\sum_{n=1}^N(a_n^+-a_n^-)\\
 \end{align*}
 $$
 
-Because $\lim\limits_{N\to\infty}p_N=P$ and $\lim\limits_{N\to\infty}q_N=Q$, we have
+Because $\lim\limits_{N\to\infty}p_N=p$ and $\lim\limits_{N\to\infty}q_N=q$, we have
 
 $$
-\lim_{N\to\infty}s_N = \lim_{N\to\infty}\left(p_N - q_N\right) = \lim_{N\to\infty}p_N- \lim_{N\to\infty}q_N = P-Q.
+\lim_{N\to\infty}s_N = \lim_{N\to\infty}\left(p_N - q_N\right) = \lim_{N\to\infty}p_N- \lim_{N\to\infty}q_N = p-q.
 $$
 
 This shows that $\displaystyle\sum_{n=1}^{\infty}a_n$ is convergent, which proves the theorem.
@@ -594,7 +594,7 @@ s_{2N} &= \sum_{n=1}^{2N}\frac{(-1)^{n-1}}{n} \\
 \end{align*}
 $$
 
-Because of the positivity of all terms in the sum $\displaystyle\sum_{n=1}^{N-1}\frac{1}{(2n)(2n+1)}$ and the term $\dfrac{1}{2N}$, we have found that $(s_{2N})$ is bounded from above by $1$. Also, we have already found that $(s_{2N})$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(s_{2N}\right)$ is convergent, so $\lim\limits_{n\to\infty}s_{2N}=S$ exists.
+Because of the positivity of all terms in the sum $\displaystyle\sum_{n=1}^{N-1}\frac{1}{(2n)(2n+1)}$ and the term $\dfrac{1}{2N}$, we have found that $(s_{2N})$ is bounded from above by $1$. Also, we have already found that $(s_{2N})$ is strictly increasing. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(s_{2N}\right)$ is convergent, so $\lim\limits_{n\to\infty}s_{2N}=s$ exists.
 
 Now we turn to the sequence $\left(s_{2N+1}\right)$. We have
 
@@ -612,7 +612,7 @@ $$
 \lim_{N\to\infty}s_{2N+1} = \lim_{N\to\infty}s_{2N} + \lim_{N\to\infty}\frac{1}{2N+1} = S + 0 = S.
 $$
 
-This tells us that all even partial sums *and* all odd partial sums converge to the same limit $S$, so all partial sums converge to $s$. Hence, the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$ is convergent.
+This tells us that all even partial sums *and* all odd partial sums converge to the same limit $s$, so all partial sums converge to $s$. Hence, the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}$ is convergent.
 
 ::::::
 
@@ -678,7 +678,7 @@ $$
 
 diverges to negative infinity. Now we can obtain any sum $S$ as follows. 
 
-If $S$ is non-negative, start adding terms of the subseries with positive terms until the partial sum exceeds $S$. This is possible since the subseries with positive terms diverges to infinity. Then start adding terms of the subseries with negative terms until the partial sum is less than $S$ again. Then add more positive terms until the partial sums exceeds $S$ again. Then add more negative terms until the partial sum is again less than $S$. If we keep repeating this procedure, eventually every term of the original series will be included, and the partial sums of the new series oscillate back and forth around $S$, converging to $S$.
+If $S$ is non-negative, start adding terms of the subseries with positive terms until the partial sum exceeds $S$. This is possible since the subseries with positive terms diverges to infinity. Then start adding terms of the subseries with negative terms until the partial sum is less than $S$ again. Then add more positive terms until the partial sums exceeds $s$ again. Then add more negative terms until the partial sum is again less than $S$. If we keep repeating this procedure, eventually every term of the original series will be included, and the partial sums of the new series oscillate back and forth around $S$, converging to $S$.
 
 If $S$ is negative, then we start by adding terms of the subseries with negative terms until the partial sum is less than $S$. Then we start adding terms of the subseries with positive terms until the partial sum exceeds $S$. And so on.
 
