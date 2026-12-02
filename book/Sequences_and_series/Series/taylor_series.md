@@ -14,7 +14,7 @@ Let $f$ be an infinitely differentiable function and suppose that $f$ can be rep
 
 $$
 \begin{align*}
-f(x)&=c_0+c_1(x-a)+c_2(x-a)^2+c_3(x-a)^3+c_4(x-a)^4+\ldots\\
+f(x)&=c_0+c_1(x-a)+c_2(x-a)^2+c_3(x-a)^3+c_4(x-a)^4+\cdots\\
 &=\sum_{n=0}^{\infty}c_n(x-a)^n,\quad|x-a| < R.
 \end{align*}
 $$
@@ -23,11 +23,11 @@ Again, $R$ is the radius of convergence of this power series. Since $f$ is infin
 
 $$
 \begin{align*}
-f'(x) &=c_1+2c_2(x-a)+3c_3(x-a)^2+4c_4(x-a)^3+5c_5(x-a)^4+\ldots\\
+f'(x) &=c_1+2c_2(x-a)+3c_3(x-a)^2+4c_4(x-a)^3+5c_5(x-a)^4+\cdots\\
  &=\sum_{n=1}^{\infty}n(x-a)^{n-1}, \\
-f''(x)&=2c_2+2\cdot3c_3(x-a)+3\cdot4c_4(x-a)^2+4\cdot5c_5(x-a)^3+\ldots\\
+f''(x)&=2c_2+2\cdot3c_3(x-a)+3\cdot4c_4(x-a)^2+4\cdot5c_5(x-a)^3+\cdots\\
 &=\sum_{n=2}^{\infty}n(n-1)(x-a)^{n-2}, \\
-f^{(3)}(x)&=2\cdot3c_3+2\cdot3\cdot4c_4(x-a)+3\cdot4\cdot5c_5(x-a)^2+4\cdot5\cdot6c_6(x-a)^3+\ldots\\
+f^{(3)}(x)&=2\cdot3c_3+2\cdot3\cdot4c_4(x-a)+3\cdot4\cdot5c_5(x-a)^2+4\cdot5\cdot6c_6(x-a)^3+\cdots\\
 &=\sum_{n=3}^{\infty}n(n-1)(n-2)(x-a)^{n-3},
 \end{align*}
 $$
@@ -38,7 +38,7 @@ $$
 f(a)=c_0,\quad f'(a)=c_1,\quad f''(a)=2c_2,\quad f^{(3)}(a)=2\cdot3c_3.
 $$
 
-In general, by substituting $x=a$ in the expression for $f^{(n)}(x)$, we find
+In general, we find
 
 $$
 f^{(n)}(a)=1\cdot2\cdot3\cdot4\cdots nc_n=n!c_n,\quad n=1,2,3,\ldots.
@@ -72,16 +72,16 @@ The power series
 $$
 \begin{align*}
 &\sum_{n=0}^{\infty}\frac{f^{(n)}(a)}{n!}(x-a)^n\\
-&\quad{}=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f^{(3)}(a)}{3!}(x-a)^3+\ldots
+&\quad{}=f(a)+f'(a)(x-a)+\frac{f''(a)}{2!}(x-a)^2+\frac{f^{(3)}(a)}{3!}(x-a)^3+\cdots
 \end{align*}
 $$
 
-is called the **Taylor series** or the **Taylor expansion** of the function $f$ at $x=a$. 
+is called the **Taylor series** or the **Taylor expansion** of the function $f$ around $x=a$. 
 
 The special case with $a=0$ 
 
 $$ 
-\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\frac{f^{(3)}(0)}{3!}x^3+\ldots
+\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n=f(0)+f'(0)x+\frac{f''(0)}{2!}x^2+\frac{f^{(3)}(0)}{3!}x^3+\cdots
 $$ 
 
 is sometimes (also) called the **Maclaurin series** of $f$. 
@@ -104,7 +104,7 @@ Sometimes it is useful for us to refer to functions that have a Taylor series wi
 ::::::{prf:definition} Analytic functions 
 :label: Def:Series:Analytic 
 
-A function is called **analytic** if it has a Taylor series with a positive radius of convergence.
+A function $f$ is called **analytic** if it has a Taylor series with a positive radius of convergence, that converges to $f$.
 ::::::
 
 One of the most simple Taylor series is the one for the exponential function $f(x)=e^x$ at $x=0$, which we consider in the next example.
@@ -124,10 +124,10 @@ $$
 f^{(n)}(0)=1\quad\text{for }n=0,1,2,\ldots
 $$
 
-This implies that the Taylor series of $f$ at $x=0$ is given by
+This implies that the Taylor series of $f$ around $x=0$ is given by
 
 $$
-e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}=1+x+\frac{1}{2}x^2+\frac{1}{6}x^3+\frac{1}{24}x^4+\frac{1}{120}x^5+\ldots
+\sum_{n=0}^{\infty}\frac{x^n}{n!}=1+x+\frac{1}{2}x^2+\frac{1}{6}x^3+\frac{1}{24}x^4+\frac{1}{120}x^5+\cdots
 $$ 
 
 In order to find the radius of convergence, we apply the ratio test: for $x\neq0$ let $a_n=\displaystyle\frac{x^n}{n!}$, then we have
@@ -139,7 +139,20 @@ $$
  
 This implies that the Taylor series converges for all $x\in\mathbb{R}$, so the radius of convergence is $R=\infty$.
 
+Note that, since $\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}$ converges for all $x\in\mathbb{R}$, {prf:ref}`Thm:Series:GeneralTerm` implies that
+
+:::{math}
+:label: Eq:Series:Limit
+
+\lim_{n\to\infty}\frac{x^n}{n!}=0\;\;\text{for all}\;\;x\in\mathbb{R}.
+
+:::
+
+In order to show that the Taylor series converges to $f(x)=e^x$, we need Taylor's theorem, which we will prove in the next subsection. See {prf:ref}`Ex:Series:ExpTaylorConvergence`.
+
 {numref}`Fig:Series:ExpTaylor` showcases the function $f(x)=e^x$ and some of its Taylor polynomials, which are the partial sums of the Taylor series. We can see that these Taylor polynomials are good approximations of the function $f$ around $x=0$ and that they get better and better as we take more and more terms in the Taylor series.
+
+::::::
 
 ::::{figure} Images/taylor.png
 :name: Fig:Series:ExpTaylor
@@ -152,32 +165,31 @@ The function $f(x)=e^x$ and its Taylor polynomial $T_n$ for $n=1,2,3$.
 Replace {numref}`Fig:Series:ExpTaylor` with an applet with $n$ a slider.
 :::
 
-::::::
-
-:::{prf:remark}
-:label: Rem:Series:ExpMinus1
-
-In {prf:ref}`Ex:Series:ApproximationSum` we obtained an approximation of
+:::{note}
+Differentiating the Maclaurin series
 
 $$
-\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}=e^{-1}\approx0.36788.
+\sum_{n=0}^{\infty}\frac{x^n}{n!}=1+x+\frac{1}{2}x^2+\frac{1}{6}x^3+\frac{1}{24}x^4+\frac{1}{120}x^5+\cdots,
 $$
 
-Now we are able to prove this result:
+we obtain
 
 $$
-\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}=\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}=e^{-1}.
+0+1+x+\frac{1}{2}x^2+\frac{1}{6}x^3+\frac{1}{24}x^4+\cdots=\sum_{n=0}^{\infty}\frac{x^n}{n!}.
 $$
 
+The function $f(x)=e^x$ has the unique property that it equals its derivative.
 :::
+
+Next we will deduce the Taylor series for both $\sin(x)$ and $\cos(x)$ around $x=0$ in the following examples.
 
 ::::::{prf:example}
 :label: Ex:Series:SinTaylor
 
-For $f(x)=\sin(x)$ we have: $f'(x)=\cos(x)$, $f''(x)=-\sin(x)$, $f^{(3)}(x)=-\cos(x)$, $f^{(4)}(x)=\sin(x)=f(x)$ and so on. Hence: $f(0)=0$, $f'(0)=1$, $f''(0)=0$, $f^{(3)}(0)=-1$, $f^{(4)}(0)=1=f(0)$ and so on. This implies that
+For $f(x)=\sin(x)$ we have: $f'(x)=\cos(x)$, $f''(x)=-\sin(x)$, $f^{(3)}(x)=-\cos(x)$, $f^{(4)}(x)=\sin(x)=f(x)$ and so on. Hence: $f(0)=0$, $f'(0)=1$, $f''(0)=0$, $f^{(3)}(0)=-1$, $f^{(4)}(0)=1=f(0)$ and so on. This implies that the Taylor series for $\sin(x)$ around $x=0$ equals
 
 $$
-\sin(x)=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}x^{2n+1}=x-\frac{1}{6}x^3+\frac{1}{120}x^5-\frac{1}{5040}x^7+\ldots
+\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}x^{2n+1}=x-\frac{1}{6}x^3+\frac{1}{120}x^5-\frac{1}{5040}x^7+\cdots
 $$
 
 In order to find the radius of convergence, we apply the ratio test: for $x\neq0$ let $a_n=\displaystyle\frac{(-1)^n}{(2n+1)!}x^{2n+1}$, then we have
@@ -190,6 +202,8 @@ $$
 $$
 
 This implies that the Taylor series for $\sin(x)$ converges absolutely for all $x\in\mathbb{R}$, so the radius of convergence is $R=\infty$.
+
+In {prf:ref}`Ex:Series:SinCosTaylorConvergence` we will show that the Taylor series converges to $f(x)=\sin(x)$ for all $x\in\mathbb{R}$.
 
 In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
 
@@ -210,10 +224,11 @@ Replace {numref}`Fig:Series:SinCosTaylor` with an applet with $n$ a slider. Make
 
 ::::::{prf:example}
 :label: Ex:Series:CosTaylor
-Similarly we obtain that
+
+Similarly we obtain that the Taylor series around $x=0$ for $\cos(x)$ equals
 
 $$
-\cos(x)=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^{2n}=1-\frac{1}{2}x^2+\frac{1}{24}x^4-\frac{1}{720}x^6+\ldots
+\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^{2n}=1-\frac{1}{2}x^2+\frac{1}{24}x^4-\frac{1}{720}x^6+\cdots
 $$
 
 In order to find the radius of convergence, we apply the ratio test: for $x\neq0$ let $a_n=\displaystyle\frac{(-1)^n}{(2n)!}x^{2n}$, then we have
@@ -224,15 +239,37 @@ $$
 &=\lim\limits_{n\to\infty}\frac{x^2}{(2n+1)(2n+2)}=0.
 \end{align*}
 $$
+
 This implies that the Taylor series for $\cos(x)$ converges for all $x\in\mathbb{R}$, so the radius of convergence is $R=\infty$.
+
+In {prf:ref}`Ex:Series:SinCosTaylorConvergence` we will show that the Taylor series converges to $f(x)=\cos(x)$ for all $x\in\mathbb{R}$.
 
 In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
 
 ::::::
 
-As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
+:::{note}
+Alternatively, once we know that
 
-## The remainder
+$$
+\sin(x)=x-\frac{1}{6}x^3+\frac{1}{120}x^5-\frac{1}{5040}x^7+\cdots=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}x^{2n+1},
+$$
+
+we can apply {prf:ref}`Thm:Series:DifferentiationIntegration` to find that
+
+$$
+\cos(x)=1-\frac{1}{2}x^2+\frac{1}{24}x^4-\frac{1}{720}x^6+\cdots=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^{2n}.
+$$
+
+:::
+
+:::{remark}
+It is not a coincidence that the Maclaurin series for the *odd* function $\sin(x)$ only consists of *odd* powers of $x$ and that the Maclaurin series for the *even* function $\cos(x)$ only consits of *even* powers of $x$.
+:::
+
+As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $e^x$, $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
+
+## Taylor's theorem
 
 In general, $f(x)$ is the sum of its Taylor series if
 
@@ -242,7 +279,6 @@ $$
 
 for $x$ within the interval of convergence of the Taylor series.
 
-
 If we let $R_n(x)=f(x)-T_n(x)$, or equivalently $f(x)=T_n(x)+R_n(x)$, then $R_n(x)$ is called the **remainder** of the Taylor series, see {prf:ref}`Def:TaylorPolynomials:TaylorIneq`. So, if $\lim\limits_{n\to\infty}R_n(x)=0$, then
 
 $$
@@ -251,10 +287,10 @@ $$
 
 This proves the following theorem:
 
-::::::{prf:theorem}
+::::::{prf:theorem} Taylor's theorem
 :label: Thm:Series:TaylorSum
 
-If $f(x)=T_n(x)+R_n(x)$, where $T_n(x)$ is the $n$th-order Taylor polynomial of $f$ at $x=a$ and
+If $f(x)=T_n(x)+R_n(x)$, where $T_n(x)$ is the $n$th-order Taylor polynomial of $f$ around $x=a$ and
 
 $$
 \lim_{n\to\infty}R_n(x)=0
@@ -346,13 +382,12 @@ Using this theorem, we can find an upper bound for the remainder term, leading t
 
 ::::::{prf:theorem} Taylor's inequality
 :label: Thm:Series:TaylorInequality
-If $\left|f^{(n+1)}(x)\right|\leq M$ for $|x-a|<R$, then the remainder $R_n(x)$ of the Taylor series satisfies the inequality
+
+If $\left|f^{(n+1)}(x)\right|\leq M$ for $0<|x-a|<R$, then the remainder $R_n(x)$ of the Taylor series satisfies the inequality
 
 $$
-|R_n(x)|\leq\frac{M}{(n+1)!}|x-a|^{n+1}\quad\text{for}\quad|x-a|<R.
+|R_n(x)|\leq\frac{M}{(n+1)!}|x-a|^{n+1}\quad\text{for}\quad0<|x-a|<R.
 $$
-
-Furthermore, $M$ can be taken as any upper bound for $|f^{(n+1)}(x)|$ on an interval $D$ that contains $a$ and $x$.
 
 ::::::
 
@@ -365,7 +400,7 @@ $$
 R_n(x)=\frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}.
 $$
 
-Assume $M$ is an upper bound for $|f^{(n+1)}(x)|$ on an interval $D$ that contains $a$ and $x$, then we have
+Assume $M$ is an upper bound for $|f^{(n+1)}(x)|$ on $|x-a|<R$, then we have
 
 $$
 \begin{align*}
@@ -375,6 +410,74 @@ $$
 \end{align*}
 $$
 
+:::
+
+Now we are able to prove that the Taylor series of $e^x$ converges to $e^x$ for all $x\in\mathbb{R}$.
+
+:::{prf:example}
+:label: Ex:Series:ExpTaylorConvergence
+
+We show that $\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}=e^x$ for all $x\in\mathbb{R}$.
+
+Let $m$ be any positive number and $|x|\leq m$, then 
+
+$$
+|f^{(n+1)}(x)|=e^x\leq e^m.
+$$
+
+So, in Taylor's inequality {prf:ref}`Thm:Series:TaylorInequality` we take $a=0$ and $M=e^m$, to conclude that
+
+$$
+|R_n(x)|\leq\frac{e^m}{(n+1)!}|x|^{n+1}\;\;\text{for}\;\;|x|\leq m.
+$$
+
+Now we use Equation {eq}`Eq:Series:Limit` to conclude that
+
+$$
+\lim_{n\to\infty}\frac{e^m}{(n+1)!}|x|^{n+1}=e^m\lim_{n\to\infty}\frac{|x|^{n+1}}{(n+1)!}=0.
+$$
+
+Finally, the {prf:ref}`squeeze theorem <Theorem:LimitAtInfinity:Squeezetheorem>` implies that $\lim\limits_{n\to\infty}|R_n(x)|=0$ and therefore $\lim\limits_{n\to\infty}R_n(x)=0$ for all $x\in\mathbb{R}$. Hence, we have
+
+$$
+e^x=\sum_{n=0}^{\infty}\frac{x^n}{n!}\;\;\text{for all}\;\;x\in\mathbb{R}.
+$$
+
+:::
+
+:::{prf:remark}
+:label: Rem:Series:ExpMinus1
+
+In {prf:ref}`Ex:Series:ApproximationSum` we obtained the approximation $0.368$ of the sum of $\displaystyle\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}$. Now we use the result of {prf:ref}`Ex:Series:ExpTaylor` (note that the terms with $n=0$ and $n=1$ cancel) to conclude that
+
+$$
+\sum_{n=2}^{\infty}\frac{(-1)^n}{n!}=\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}=e^{-1}\approx0.36788.
+$$
+
+:::
+
+Next we prove that the Taylor series for both $\sin(x)$ and $\cos(x)$ convergence to these functions.
+
+:::{prf:example}
+:label: Ex:Series:SinCosTaylorConvergence
+
+We will show that $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}x^{2n+1}=\sin(x)$ and $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n)!}x^{2n}=\cos(x)$ for all $x\in\mathbb{R}$.
+
+Note that the fact that $|\sin(x)|\leq1$ and $|\cos(x)|\leq1$ for all $x\in\mathbb{R}$ implies that we can take $M=1$ and $a=0$ in {prf:ref}`Thm:Series:TaylorInequality` in both cases.
+
+Hence, we have
+
+$$
+|R_n(x)|\leq\frac{|x|^{n+1}}{(n+1)!}\;\;\text{for all}\;\;x\in\mathbb{R}.
+$$
+
+Now we use Equation {eq}`Eq:Series:Limit` to conclude that
+
+$$
+\lim_{n\to\infty}\frac{|x|^{n+1}}{(n+1)!}=0\;\;\text{for all}\;\;x\in\mathbb{R}.
+$$
+
+Finally, the {prf:ref}`squeeze theorem <Theorem:LimitAtInfinity:Squeezetheorem>` implies that $\lim\limits_{n\to\infty}|R_n(x)|=0$ and therefore $\lim\limits_{n\to\infty}R_n(x)=0$ for all $x\in\mathbb{R}$.
 :::
 
 :::{prf:example}
@@ -391,7 +494,7 @@ f^{(n)}(x) = \begin{cases}
 \end{cases}
 $$
 
-Next to the derivatives of $f$ we also need a centre for our Taylor series. Since we want to find an approximation of $\cosh(1)$, it is natural to choose $a=0$ as the centre of our Taylor series, as the values of $\cosh(x)$ and $\sinh(x)$ at $x=0$ are easy to compute. This implies that
+Next to the derivatives of $f$ we also need a centre for our Taylor series. Since we want to find an approximation of $\cosh(1)$, it is natural to choose $a=0$ as the centre of our Taylor series, as the values of $\cosh(x)$ and $\sinh(x)$ around $x=0$ are easy to compute. This implies that
 
 $$
 f^{(n)}(0) = \begin{cases}
@@ -400,33 +503,30 @@ f^{(n)}(0) = \begin{cases}
 \end{cases}
 $$
 
-This implies that the $n$th term of the Taylor series of $f$ at $x=0$ is given by
+This implies that the $n$th term of the Taylor series of $f$ around $x=0$ is given by
 
 $$
 \frac{f^{(n)}(0)}{n!}(x-0)^n = \begin{cases}
 0 & \text{if } n \text{ is odd}, \\
-\frac{1}{n!}x^n & \text{if } n \text{ is even}.
+\dfrac{1}{n!}x^n & \text{if } n \text{ is even}.
 \end{cases}
 $$
 
-Therefore, the Taylor series of $f$ at $x=0$ is given by
+Therefore, the Taylor series of $f$ around $x=0$ is given by
 
 $$
-f(x) = \cosh(x)=\sum_{n=0}^{\infty}\frac{1}{(2n)!}x^{2n}.
+f(x) = \cosh(x)=\sum_{k=0}^{\infty}\frac{x^{2k}}{(2k)!}.
 $$
 
-Let $a_n=\frac{1}{(2n)!}x^{2n}$, then the ratio test with $x\neq0$ gives us that
+Let $a_k=\dfrac{x^{2k}}{(2k)!}$, then the ratio test with $x\neq0$ gives us that
 
 $$
-\begin{align*}
-\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|&=\lim\limits_{n\to\infty}\left|\frac{1}{(2n+2)!}x^{2n+2}\cdot\frac{(2n)!}{1}x^{-2n}\right|\\
-&=\lim\limits_{n\to\infty}\frac{x^2}{(2n+1)(2n+2)}=0,
-\end{align*}
+\lim\limits_{k\to\infty}\left|\frac{a_{k+1}}{a_k}\right|=\lim\limits_{k\to\infty}\left|\frac{x^{2k+2}}{(2k+2)!}\cdot\frac{(2k)!}{x^{2k}}\right|=\lim\limits_{k\to\infty}\frac{x^2}{(2k+1)(2k+2)}=0,
 $$
 
 so the radius of convergence is $R=\infty$.
 
-Because the radius of convergence is infinite, we can use Taylor's inequality to find an approximation of $\cosh(1)$ exact to three decimal places. We do have to pick an interval that contains $0$ and $1$ to find an upper bound for $|f^{(n+1)}(x)|$. We choose the interval $[0,\ln(3)]$, as $\cosh(x)$ and $\sinh(x)$ are both positive on this interval and therefore also increasing on this interval. This implies that for $x\in[0,\ln(3)]$ we have
+Because the radius of convergence is infinite, we can use Taylor's inequality to find an approximation of $\cosh(1)$ exact to three decimal places. We do have to pick an interval that contains $0$ and $1$ to find an upper bound for $|f^{(n+1)}(x)|$. Since $1=\ln(e)$ and $e\approx2.71828$, we choose the interval $[0,\ln(3)]$, as $\cosh(x)$ and $\sinh(x)$ are both positive on this interval and therefore also increasing on this interval. This implies that for $x\in[0,\ln(3)]$ we have
 
 $$
 \begin{align*}
@@ -449,10 +549,10 @@ $$
 This implies that we can take $M=\frac{5}{3}$ in Taylor's inequality. We want to find an approximation of $\cosh(1)$ exact to three decimal places, so we want to find $n$ such that
 
 $$
-|R_n(x)|\leq\frac{M}{(n+1)!}|1-0|^{n+1}=\frac{5}{3(n+1)!}\leq 0.5\cdot10^{-3}.
+|R_n(x)|\leq\frac{M}{(n+1)!}|1-0|^{n+1}=\frac{5}{3(n+1)!}<\frac{1}{2}\cdot10^{-3}.
 $$
 
-Solving the last inequality gives us $(n+1)!\geq \dfrac13\cdot10^4 = 3333.\overline{33}$. This implies that we must take $n\geq6$ to find an approximation of $\cosh(1)$ exact to three decimal places. The following table shows the values of $T_n(1)$ for $n=0,2,4,6,8,10$ exact to six decimal places. We skip all odd values of $n$ as the Taylor series of $f$ at $x=0$ only has even terms.
+Solving the last inequality gives us $(n+1)!>\dfrac13\cdot10^4 = 3333.\overline{33}$. This implies that we must take $n\geq6$ to find an approximation of $\cosh(1)$ exact to three decimal places. The following table shows the values of $T_n(1)$ for $n=0,2,4,6,8,10$ exact to six decimal places. We skip all odd values of $n$ as the Taylor series of $f$ around $x=0$ only has terms with even powers of $x$.
 
 ```{list-table} Approximation of $\cosh(1)$ using Taylor polynomials.
 :header-rows: 1
@@ -477,7 +577,7 @@ Solving the last inequality gives us $(n+1)!\geq \dfrac13\cdot10^4 = 3333.\overl
 
 ## Applications of Taylor series
 
-So far, we have obtained the Taylor series of six standard functions at $x=0$, or in other words, the Maclaurin series. These are:
+So far, we have obtained the Taylor series of six standard functions around $x=0$, or in other words, the Maclaurin series. These are:
 
 ```{list-table} Maclaurin series of six standard functions.
 :header-rows: 1
@@ -486,7 +586,7 @@ So far, we have obtained the Taylor series of six standard functions at $x=0$, o
 
 * - Function
   - Maclaurin series
-  - Interval of convergence
+  - Interval<br />of<br />convergence
   - Details
 * - $e^x$
   - $\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}$
@@ -514,12 +614,12 @@ So far, we have obtained the Taylor series of six standard functions at $x=0$, o
   - {prf:ref}`Ex:Series:Arctan`
 ```
 
-The Taylor series of these functions at $x=0$ can be used in many applications, such as finding limits, approximating functions, and evaluating integrals. We will see some of these applications in the next examples.
+The Taylor series of these functions around $x=0$ can be used in many applications, such as finding limits, approximating functions, and evaluating integrals. We will see some of these applications in the next examples.
 
 ::::::{prf:example}
 :label: Ex:Series:TaylorLimitExp
 
-Using the Taylor series of $e^x$ at $x=0$ we can find for $x\neq 0$ that:
+Using the Taylor series of $e^x$ around $x=0$ we can find for $x\neq 0$ that:
 
 $$
 \begin{align*}
@@ -550,14 +650,14 @@ In a similar fashion as in the previous example, we find that
 
 $$
 \begin{align*}
-\lim\limits_{x\to 0}\frac{\cos(x)-1+\frac{1}{2}x^2}{x^4}
-&= \lim\limits_{x\to 0}\frac{\displaystyle\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}-1+\frac{1}{2}x^2}{x^4} \\
-&= \lim\limits_{x\to 0}\frac{\left(1-\frac{1}{2}x^2+\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}\right)-1+\frac{1}{2}x^2}{x^4} \\
-&= \lim\limits_{x\to 0}\frac{\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}}{x^4} \\
-&= \lim\limits_{x\to 0}\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n-4}}{(2n)!} \\
-&= \lim\limits_{x\to 0}\left(\frac{1}{24}-\frac{1}{720}x^2+\frac{1}{40320}x^4-\cdots\right) \\
-&=\frac{1}{24}-0+0-\cdots \\
-&=\frac{1}{24}.
+&\lim\limits_{x\to 0}\frac{\cos(x)-1+\frac{1}{2}x^2}{x^4}\\
+&{}\quad{}= \lim\limits_{x\to 0}\frac{\displaystyle\sum_{n=0}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}-1+\frac{1}{2}x^2}{x^4} \\
+&{}\quad{}= \lim\limits_{x\to 0}\frac{\left(1-\frac{1}{2}x^2+\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}\right)-1+\frac{1}{2}x^2}{x^4} \\
+&{}\quad{}= \lim\limits_{x\to 0}\frac{\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n}}{(2n)!}}{x^4} \\
+&{}\quad{}= \lim\limits_{x\to 0}\displaystyle\sum_{n=2}^{\infty}(-1)^n\frac{x^{2n-4}}{(2n)!} \\
+&{}\quad{}= \lim\limits_{x\to 0}\left(\frac{1}{24}-\frac{1}{720}x^2+\frac{1}{40320}x^4-\cdots\right) \\
+&{}\quad{}=\frac{1}{24}-0+0-\cdots \\
+&{}\quad{}=\frac{1}{24}.
 \end{align*}
 $$
 
@@ -583,7 +683,7 @@ $$
 
 We can use this series representation of the definite integral to find an approximation of the value of the integral by truncating the series after a finite number of terms. {numref}`Tab:Series:TaylorIntegralSin` shows the approximations of the value of the integral using one, two, three and four term(s).
 
-```{list-table} Approximations of $\displaystyle\int_0^1x\sin(x^3)\,dx$ using the Taylor series of $\sin(x)$ at $x=0$.
+```{list-table} Approximations of $\displaystyle\int_0^1x\sin(x^3)\,dx$ using the Taylor series of $\sin(x)$ around $x=0$.
 :header-rows: 1
 :class: mid-align center-align
 :name: Tab:Series:TaylorIntegralSin
@@ -601,6 +701,12 @@ We can use this series representation of the definite integral to find an approx
 ```
 
 Note that with $n=1$ we already have an approximation of the value of the integral that is exact to two decimal places, and with $n=2$ we have an approximation of the value of the integral that is exact to three decimal places.
+
+Note that the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}\frac{1}{6n+5}$ is alternating. So, using {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` we have
+
+$$
+\left|\int_0^1x\sin(x^3)\,dx-\sum_{k=0}^n\frac{(-1)^k}{(2k+1)!}\frac{1}{6k+5}\right|\leq\frac{1}{(2n+3)!}\frac{1}{6n+11}.
+$$
 
 ::::::
 
@@ -623,7 +729,7 @@ $$
 
 We can use this series representation of the definite integral to find an approximation of the value of the integral by truncating the series after a finite number of terms. {numref}`Tab:Series:TaylorIntegralExp` shows the approximations of the value of the integral using one, two, three and four term(s).
 
-```{list-table} Approximations of $\displaystyle\int_0^{\frac{1}{2}}xe^{-x^4}\,dx$ using the Taylor series of $e^x$ at $x=0$.
+```{list-table} Approximations of $\displaystyle\int_0^{\frac{1}{2}}xe^{-x^4}\,dx$ using the Taylor series of $e^x$ around $x=0$.
 :header-rows: 1
 :class: mid-align center-align
 :name: Tab:Series:TaylorIntegralExp
@@ -642,7 +748,22 @@ We can use this series representation of the definite integral to find an approx
 
 In this example we have an approximation of the value of the integral that is already exact to three decimal places with $n=1$.
 
+Note that the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}\frac{1}{4n+2}\left(\frac12\right)^{4n+2}$ is alternating. So, using {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` we have
+
+$$
+\begin{align*}
+&\left|\int_0^{\frac{1}{2}}xe^{-x^4}\,dx-\sum_{k=0}^n\frac{(-1)^k}{k!}\frac{1}{4k+2}\left(\frac12\right)^{4k+2}\right|\\
+&{}\quad\quad{}\leq\frac{1}{(n+1)!}\frac{1}{4n+6}\left(\frac12\right)^{4n+6}.
+\end{align*}
+$$
+
 ::::::
+
+:::{remark}
+In {prf:ref}`Ex:Series:TaylorIntegralSin` and {prf:ref}`Ex:Series:TaylorIntegralExp` we used a substitution in the standard Maclaurin series for $\sin(x)$ and $e^x$, respectively.
+
+This is much easier than using the {prf:ref}`Def:Series:TaylorSeries` and taking derivaties of $x\sin(x^3)$ and $xe^{-x^4}$, respectively.
+:::
 
 Now we are able to give a proof of the {prf:ref}`Basel problem <Thm:Series:BaselProblem>`.
 
@@ -677,7 +798,7 @@ $$
 
 :::
 
-For other proofs, see {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Series:FourierExample3`. In {numref}`Sec:MultivariableIntegration:BaselProblem` we will give two different proofs. 
+For other proofs, see {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Series:FourierExample3`. Moreover, in {numref}`Sec:MultivariableIntegration:BaselProblem` we will give two more proofs. 
 
 Before we turn our attention to a special set of functions and their Taylor series in the next section, let's practice with some exercises.
 
@@ -728,11 +849,121 @@ Before we turn our attention to a special set of functions and their Taylor seri
 
 ::::
 
+### Applications of Taylor series
+
 ::::{grasple}
 :iframeclass: dark-light
-:url: https://embed.grasple.com/exercises/0d05a9a9-8d42-4ee3-ac40-706b7ac4844f?id=64953
-:label: Grasple:64953
+:url: https://embed.grasple.com/exercises/f87b9754-22ab-48b3-b811-9b7badfd1129?id=64959
+:label: Grasple:64959
 :dropdown:
-:description: Find the second-order Taylor polynomial of the function.
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/ef42c8e3-c4c6-46fb-956e-604d2dcb6428?id=64982
+:label: Grasple:64982
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/a9521dbf-3944-4c26-abb2-44ed927f2d30?id=64944
+:label: Grasple:64944
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/1cf1ca07-b88c-4d8b-a14a-e379fad7ae67?id=79646
+:label: Grasple:79646
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/bc8806f3-de1a-4532-b265-502fc7ffd31d?id=79647
+:label: Grasple:79647
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/14ff2ef0-41aa-464c-a309-c31a3623af2c?id=64960
+:label: Grasple:64960
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/3fb95caa-77b9-4b2a-b966-118e6a8f7d57?id=64943
+:label: Grasple:64943
+:dropdown:
+:description: Find $a$ and $b$ such that the limit is correct.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/f87b9754-22ab-48b3-b811-9b7badfd1129?id=64959
+:label: Grasple:64959
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/52078a5e-69e7-4dfe-b989-e935bbdf81be?id=64974
+:label: Grasple:64974
+:dropdown:
+:description: Find an approximation of an integral of the form $\displaystyle\int_0^1e^{ax^2}\,dx$.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/07cd720b-b88a-440b-8ade-46c6829e2cd9?id=75261
+:label: Grasple:75261
+:dropdown:
+:description: Find an approximation of the integral $\displaystyle\int_0^1\sin(x^3)\,dx$.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/2337ddbf-dcd9-4964-b6b6-2af98494d975?id=75257
+:label: Grasple:75257
+:dropdown:
+:description: Find an approximation of the integral $\displaystyle\int_{-1}^1e^{-x^2}\,dx$.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/928b48d5-3d97-49e3-b10a-744ca9a8dcba?id=64957
+:label: Grasple:64957
+:dropdown:
+:description: Find an approximation of the integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/faa9f838-2d06-42e0-818b-53a856a7c5b4?id=64976
+:label: Grasple:64976
+:dropdown:
+:description: Find an approximation of the integral.
 
 ::::

@@ -503,7 +503,7 @@ If the first term of the alternating series is negative, i.e. the series is of t
 Sometimes the alternating series test is called the **Leibniz criterion**, named after the German mathematician [Gottfried Wilhelm Leibniz (1646-1716)](https://en.wikipedia.org/wiki/Gottfried_Wilhelm_Leibniz).
 ::::::
 
-Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, we remark that we may take $p=1$ without loss of generality. Then let us have a visualisation of the alternating series test, which is given in {numref}`Fig:Series:AlternatingSeriesTest`. Suppose that the series satisfies the conditions of the alternating series test, so $\left(b_n\right)$ is a positive and decreasing sequence that tends to zero. Now draw the real number line and put a mark at $0$. Next, mark each of the partial sums $s_1, s_2, s_3, s_4, s_5, \ldots$ on the real number line.
+Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, we remark that we may take $p=1$ without loss of generality. Then, let us have a visualisation of the alternating series test, which is given in {numref}`Fig:Series:AlternatingSeriesTest`. Suppose that the series satisfies the conditions of the alternating series test, so $\left(b_n\right)$ is a positive and decreasing sequence that tends to zero. Now draw the real number line and put a mark at $0$. Next, mark each of the partial sums $s_1, s_2, s_3, s_4, s_5, \ldots$ on the real number line.
 
 :::{figure} Images/alternating.png
 :width: 95%
