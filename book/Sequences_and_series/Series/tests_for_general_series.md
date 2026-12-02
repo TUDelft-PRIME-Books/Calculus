@@ -63,14 +63,14 @@ Sometimes the ratio test is called **d'Alembert's criterion**, named after the F
 
 1) If $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=L<1$ we can choose a number $r$ such that $L<r<1$. Then $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=L$ implies that there exists an integer $N$ such that $\displaystyle\left|\frac{a_{n+1}}{a_n}\right| < r$ for all $n\geq N$ or equivalently $|a_{n+1}| < |a_n|r$ for all $n\geq N$. Hence we have:
 
-$$
-\begin{align*}
-&|a_{N+1}| < |a_N|r,\quad |a_{N+2}| < |a_{N+1}|r < |a_N|r^2,\\
-&{}\quad|a_{N+3}| < |a_{N+2}|r < |a_N|r^3,\quad\ldots
-\end{align*}
-$$
+   $$
+   \begin{align*}
+   &|a_{N+1}| < |a_N|r,\quad |a_{N+2}| < |a_{N+1}|r < |a_N|r^2,\\
+   &{}\quad|a_{N+3}| < |a_{N+2}|r < |a_N|r^3,\quad\ldots
+   \end{align*}
+   $$
   
-So we have: $|a_{N+k}| < |a_N|r^k$ for $k=1,2,3,\ldots$. Now the series $\displaystyle\sum_{k=1}^{\infty}|a_N|r^k$ is convergent because it is a geometric series with common ratio $r$ and $0 < r < 1$. This implies that the series $\displaystyle\sum_{n=N+1}^{\infty}|a_n|=\sum_{k=1}^{\infty}|a_{N+k}|$ is convergent by the {prf:ref}`comparison test <Thm:Series:DirectComparisonTest>`. Hence the series $\displaystyle\sum|a_n|$ is convergent.
+   So we have: $|a_{N+k}| < |a_N|r^k$ for $k=1,2,3,\ldots$. Now the series $\displaystyle\sum_{k=1}^{\infty}|a_N|r^k$ is convergent because it is a geometric series with common ratio $r$ and $0 < r < 1$. This implies that the series $\displaystyle\sum_{n=N+1}^{\infty}|a_n|=\sum_{k=1}^{\infty}|a_{N+k}|$ is convergent by the {prf:ref}`comparison test <Thm:Series:DirectComparisonTest>`. Hence the series $\displaystyle\sum|a_n|$ is convergent.
 
 2) If $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=L>1$ or $\displaystyle\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\infty$, then the ratio $\displaystyle\left|\frac{a_{n+1}}{a_n}\right|$ will eventually be greater than $1$, that is: there exists an integer $N$ such that $\displaystyle\left|\frac{a_{n+1}}{a_n}\right|>1$ for all $n\geq N$. This implies $|a_{n+1}|>|a_n|$ for all $n\geq N$ and therefore $\lim\limits_{n\to\infty}a_n\neq0$. This implies that the series $\displaystyle\sum|a_n|$ is convergent by the {prf:ref}`test for divergence <Thm:Series:GeneralTermCorollary>`.
 
@@ -205,6 +205,36 @@ This shows that the ratio test is inconclusive if $\displaystyle\lim\limits_{n\t
 
 :::
 
+::::{question}
+:columns: 1 1 1 1
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: question
+:showanswer:
+
+Consider the graph in {numref}`Fig:Series:RatioTestPoll`.
+
+What is the most likely conclusion you can draw about the series $\displaystyle\sum_{n=1}^{\infty}a_n$?
+---
+[x] The series $\displaystyle\sum_{n=1}^{\infty}a_n$ is absolutely convergent.
+> Since the graph suggest $\displaystyle\lim_{n\rightarrow\infty}r_n=0.75<1$, the ratio test most likely guarantees that the series is _absolute convergent_.
+[ ] The series $\displaystyle\sum_{n=1}^{\infty}a_n$ is conditionally convergent.
+> A conditionally convergent series is possible only when absolute convergence has not been established. Here the ratio test does establish most likely absolute convergence.
+[ ] The series $\displaystyle\sum_{n=1}^{\infty}a_n$ is divergent.
+> A ratio limit below $1$ indicates most likely (absolute) convergence, not divergence.
+[ ] There is not enough information to conclude about $\displaystyle\sum_{n=1}^{\infty}a_n$.
+> The exact formula is not needed. The ratio test depends only on the limiting value of the ratios.
+---
+:::{applet}
+:url: calculus/tests_for_general_series/ratio_test
+:name: Fig:Series:RatioTestPoll
+:class: dark-light
+
+A graph of $r_n=\left|\frac{a_{n+1}}{a_n}\right|$ for some series $\displaystyle\sum_{n=1}^{\infty}a_n$.
+:::
+::::
+
 ## The root test
 
 In {prf:ref}`Ex:Series:RatioTest4` we used the series $\displaystyle\sum_{n=1}^{\infty}a_n$ with
@@ -258,11 +288,11 @@ Sometimes the root test is called **Cauchy's criterion**, named after the French
 
 1) If $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}=L<1$ we can choose a number $r$ such that $L<r<1$. Then $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}=L$ implies that there exists an integer $N$ such that $\displaystyle\sqrt[n]{|a_n|} < r$ for all $n\geq N$. This implies that
 
-$$
-\sqrt[N+k]{|a_{N+k}|} < r\quad\Longrightarrow\quad |a_{N+k}| < r^{N+k},\quad k=0,1,2,\ldots
-$$
+   $$
+   \sqrt[N+k]{|a_{N+k}|} < r\quad\Longrightarrow\quad |a_{N+k}| < r^{N+k},\quad k=0,1,2,\ldots
+   $$
 
-This implies that $\displaystyle\sum_{k=0}^{\infty}|a_{N+k}|$ is convergent, since $\displaystyle\sum_{k=0}^{\infty}r^{N+k}$ is a geometric series with common ratio $r$ with $0 < r < 1$ which is convergent.
+   This implies that $\displaystyle\sum_{k=0}^{\infty}|a_{N+k}|$ is convergent, since $\displaystyle\sum_{k=0}^{\infty}r^{N+k}$ is a geometric series with common ratio $r$ with $0 < r < 1$ which is convergent.
 
 2) If $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}=L>1$ or $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}=\infty$, we can choose a number $r$ such that $1<r<L$. Then $\displaystyle\lim\limits_{n\to\infty}\sqrt[n]{|a_n|}=L$ implies that $\displaystyle\sqrt[n]{|a_n|}$ will eventually be greater than $r$, that is: there exists an integer $N$ such that $\displaystyle\sqrt[n]{|a_n|}>r$ for all $n\geq N$. This implies that $\displaystyle|a_n|>r^n$ for all $n\geq N$ and therefore, since $r>1$, $\lim\limits_{n\to\infty}a_n\neq0$. This implies that the series $\displaystyle\sum|a_n|$ is convergent by the {prf:ref}`test for divergence <Thm:Series:GeneralTermCorollary>`.
 
