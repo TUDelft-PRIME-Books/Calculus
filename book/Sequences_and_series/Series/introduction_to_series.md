@@ -494,7 +494,7 @@ $$
 
 so the sequence $\left(q_N\right)$ is also bounded from above. By {prf:ref}`Thm:Sequences:MonotonicBounded` the sequence $\left(q_N\right)$ is also convergent, so $\lim\limits_{N\to\infty}q_N=q$ exists.
 
-Now we can turn to the original series $\displaystyle\sum a_n$. The $n$th partial sum of this series is
+Now we can turn to the original series $\displaystyle\sum a_n$. The $N$th partial sum of this series is
 
 $$
 \begin{align*}
@@ -519,7 +519,7 @@ This shows that $\displaystyle\sum_{n=1}^{\infty}a_n$ is convergent, which prove
 
 Consider the series $\displaystyle\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}$. The absolute value series of this series is $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$.
 
-In {numref}`Fig:Series:AbsoluteConvergence1` we have a visualisation of the $n$th partial sum $t_n$ of the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$.
+In {numref}`Fig:Series:AbsoluteConvergence1` we have a visualisation of the $N$th partial sum $t_N$ of the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$.
 
 :::{applet}
 :url: calculus/introduction_to_series/Basel_series
