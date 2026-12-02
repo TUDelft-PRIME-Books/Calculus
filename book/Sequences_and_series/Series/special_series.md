@@ -226,12 +226,12 @@ For $p=1$ the series is the harmonic series, which we have already shown to be d
 For $0<p<1$ we start with a visualisation of the $N$th partial sum of the $p$-series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}$, which is given in the figure below.
 
 :::{applet}
-:url: calculus/special_types_of_series/p-series
+:url: calculus/special_types_of_series/lower_bound_for_p-series
 :name: Fig:Series:pSeries1
 :nonumber:
 :class: dark-light
 
-Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals.
+Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
 :::
 
 The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $N$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. The area of the $n$th rectangle is also larger than the integral of $f(x)=\dfrac{1}{x^p}$ between $x=n$ and $x=n+1$. From this we find:
@@ -251,23 +251,8 @@ However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{N\to\infty}\fra
 
 For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $N$th partial sum:
 
-:::{figure}
-:name: Fig:Series:pSeries2
-
-Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given.
-:::
-
-:::{todo}
-Add to {numref}`Fig:Series:pSeries2` an applet.
-
-Make $p=2$ by default, but allow the user to change $p$ and $N$ to see how the graph changes.
-:::
-
-The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $N$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. Again we can use the fact that $f$ is a decreasing function to find the same lower bound for the $N$th partial sum as above:
-
 $$
 s_N > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
-\end{align*}
 $$
 
 Because $p>1$, we have $p-1>0$, so $\displaystyle\lim_{N\to\infty}\frac{1}{(N+1)^{p-1}}=0$. Hence, we have
@@ -282,7 +267,16 @@ $$
 \lim_{N\to\infty}s_N > \frac{1}{p-1}.
 $$
 
-On the other hand, we can also find an upper bound for the $N$th partial sum: 
+:::{applet}
+:url: calculus/special_types_of_series/upper_bound_for_p-series
+:name: Fig:Series:pSeries2
+:nonumber:
+:class: dark-light
+
+Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
+:::
+
+On the other hand, see the figure above, we can also find an upper bound for the $N$th partial sum: 
 
 $$
 \begin{align*}
@@ -505,18 +499,12 @@ Sometimes the alternating series test is called the **Leibniz criterion**, named
 
 Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, we remark that we may take $p=1$ without loss of generality. Then let us have a visualisation of the alternating series test, which is given in {numref}`Fig:Series:AlternatingSeriesTest`. Suppose that the series satisfies the conditions of the alternating series test, so $\left(b_n\right)$ is a positive and decreasing sequence that tends to zero. Now draw the real number line and put a mark at $0$. Next, mark each of the partial sums $s_1, s_2, s_3, s_4, s_5, \ldots$ on the real number line.
 
-:::{figure} Images/alternating.png
-:width: 95%
+:::{applet}
+:url: calculus/special_types_of_series/alternating_series_test
 :name: Fig:Series:AlternatingSeriesTest
-:align: center
+:class: dark-light
 
 Visualisation of the alternating series test.
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:AlternatingSeriesTest` with an applet.
-
-Make $b_n$ a function of $n$ that the user can change to see how the graph changes?
 :::
 
 The alternating nature of the series implies that $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $\left(b_n\right)$ is a decreasing sequence that tends to zero, the distance you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to each other. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of a certain number $s$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $s$, but both sequences seem to converge to that same number $s$.
@@ -776,6 +764,35 @@ If $\displaystyle\sum_{n=p}^{\infty}a_n$ is a negative series, then $a_n<0$ for 
 If the series $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent, say with sum $s$, then we have from {prf:ref}`Thm:Series:CalculatingSums` that also $\displaystyle\sum_{n=p}^{\infty}(-1)a_n$ is convergent with sum $(-1)s$.
 
 If the series $\displaystyle\sum_{n=p}^{\infty}(-1)a_n$ is convergent, say with sum $t$, then we have from {prf:ref}`Thm:Series:CalculatingSums` that also $\displaystyle\sum_{n=p}^{\infty}(-1)\cdot(-a_n)$ is convergent with sum $(-1)t$.
+::::
+
+::::{question}
+:type: short-answer
+:variant: gaps
+:showanswer:
+:admonition:
+:class: question
+
+Complete the next _very short_ summary by selecting the correct option in each dropdown.
+---
+DS[{less than};equal to;greater than]
+DS[zero;{one};the first term]
+DS[less than;equal to;{greater than}]
+DS[zero;{one};the first term]
+DS[{cancel out};become equal;alternate in sign]
+DS[increasing;constant;{decreasing}]
+DS[any number;any positive number;{zero};any negative number]
+^^^
+?  :::{card}
+1. A geometric series converges when the absolute value of the common ratio is {gap} {gap}.
+
+2. A $p$-series converges when $p$ is {gap} {gap}.
+
+3. In a telescoping series, many terms {gap}.
+
+4. An alternating series converges if the positive terms are {gap} and approach {gap}.
+:::
+---
 ::::
 
 ## Grasple exercises
