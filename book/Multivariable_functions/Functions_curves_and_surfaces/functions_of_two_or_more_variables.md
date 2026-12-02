@@ -5,9 +5,9 @@
 
 [^FootnoteMountain]: a.k.a. not in the Netherlands,
 
-Suppose you live near a mountainous region[^FootnoteMountain] and you want to make a map that depicts the elevation at each point in the region. In that case, you are trying to describe the elevation as a function of position. However, since position consists of **two** coordinates, this function has **two** input values: the $x$- and the $y$-coordinate of the location. Almost all functions that we have encountered so far only had a single output. Still, since for each input $(x,y)$ we obtain a single elevation we are dealing with a function as we defined in {prf:ref}`Def:Functions1var:Function`. Since the function has two input variables, we call such a function a **function of two variables**.
+Suppose you live near a mountainous region[^FootnoteMountain] and you want to make a map that depicts the elevation at each point in the region. In that case, you are trying to describe the elevation as a function of position. However, since position consists of **two** coordinates, this function has **two** input values: the $x$- and the $y$-coordinate of the location. Almost all functions that we have encountered so far only had a single input. Still, since for each input $(x,y)$ we obtain a single elevation we are dealing with a function as we defined in {prf:ref}`Def:Functions1var:Function`. Since the function has two input variables, we call such a function a **function of two variables**.
 
-Since we live in a three-dimensional world, it is very natural to consider functions of two, or even three or four, variables. Many physical quantities are functions of location $(x,y)$, three-dimensional position $(x,y,z)$ and sometimes time can also be used as an additional input variable. In this chapter, we will study functions which have two or more input variables, which we will refer to as **multivariable functions**. We will still only consider functions with a single output variable. We will consider functions which also have several output variables in {numref}`Chapter:VectorCalculusIntro`.
+Since we live in a three-dimensional world, it is very natural to consider functions of two, or even three or four, variables. Many physical quantities are functions of location $(x,y)$, three-dimensional position $(x,y,z)$ and sometimes time can also be used as an additional input variable. In this chapter, we will study functions which have two or more input variables, which we will refer to as **multivariable functions**. We will still only consider functions with a single output variable. We have seen functions which also have several output variables in {numref}`Ch:Curves`, and we will encounter them again in {numref}`Ch:Surfaces` and {numref}`Chapter:VectorCalculusIntro`.
 
 ## Basic concepts
 
@@ -30,6 +30,8 @@ $$
 $$
 
 ::::::
+
+We recap a convention that we made earlier.
 
 :::{fetch} {prf:ref}`Notation:Functions1var:Codomain`
 :::
@@ -131,6 +133,8 @@ $$
 
 we see that we can think of the temperature as a function of both pressure and volume. So what is a natural choice for the domain of this function? Mathematically, the formula $\dfrac{PV}{nR}$ is defined for each value of $P$ and $V$, so the maximal domain would be $\mathbb{R}^2$. However, physically, a negative pressure and a negative volume cannot occur, so we should, at the very least, impose that $P\geq 0$ and $V\geq 0$. So just like we observed in {prf:ref}`Ex:Functions1var:NaturalDomain`, it is important to keep the distinction in mind between the mathematical maximal domain and the physically relevant domain whenever physical quantities are involved.
 ::::::
+
+## Polynomials
 
 For many standard single-variable functions, such as exponential or trigonometric functions, there is no universally accepted multivariable equivalent. For instance, the functions
 
@@ -246,7 +250,7 @@ Turn {numref}`Fig:Graph2d` into an applet. Make sure to call the domain $D_f$ an
 
 However, for functions of three or more variables we run into a major issue: we live in a three-dimensional world, so it is not feasible to visualise a subset of a four- or higher-dimensional space. So while for these functions the graph exists as a mathematical concept, it cannot be used to visualise the behaviour of the function. In {numref}`Section:Levelcurves` we will consider an alternative method to visualise the behaviour of functions of two or three variables.
 
-Let us return to functions of two variables. We already stated that the graph of such a function is a surface in $\mathbb{R}^3$. We will study surfaces in more depth in {numref}`Section:ImplicitEquationsR3`. Just like not every curve in $\mathbb{R}^2$ is the graph of a single-variable function, not every surface in $\mathbb{R}^3$ is the graph of a function of two variables. Recall that the defining property of a function is that for each input $(x,y)$ the function gives a *single* output $f(x,y)$. Just like we did for single-variable functions, we can check whether a surface is the graph of a function by verifying whether each vertical line, which in $\mathbb{R}^3$ takes the form 
+Let us return to functions of two variables. We already stated that the graph of such a function is a surface in $\mathbb{R}^3$. We will study surfaces in more depth in {numref}`Section:ImplicitEquationsR3` and in {numref}`Ch:Surfaces`. Just like not every curve in $\mathbb{R}^2$ is the graph of a single-variable function, not every surface in $\mathbb{R}^3$ is the graph of a function of two variables. Recall that the defining property of a function is that for each input $(x,y)$ the function gives a *single* output $f(x,y)$. Just like we did for single-variable functions, we can check whether a surface is the graph of a function by verifying whether each vertical line, which in $\mathbb{R}^3$ takes the form 
 
 $$
 \begin{cases}x&=a,\\ y&=b,\end{cases}
