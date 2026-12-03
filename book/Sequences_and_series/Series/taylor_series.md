@@ -10,6 +10,7 @@ In this section we will investigate a more general method to find power series r
 
 ## The definition
 
+::::{div} full-width
 Let $f$ be an infinitely differentiable function and suppose that $f$ can be represented by a power series for $|x-a|<R$ for some $R>0$, that is, suppose that: 
 
 $$
@@ -45,6 +46,7 @@ f^{(n)}(a)=1\cdot2\cdot3\cdot4\cdots nc_n=n!c_n,\quad n=1,2,3,\ldots.
 $$
 
 This leads to the following theorem. 
+::::
 
 ::::::{prf:theorem} Taylor series 
 :label: Thm:Series:TaylorSeries 
@@ -152,18 +154,15 @@ In order to show that the Taylor series converges to $f(x)=e^x$, we need Taylor'
 
 {numref}`Fig:Series:ExpTaylor` showcases the function $f(x)=e^x$ and some of its Taylor polynomials, which are the partial sums of the Taylor series. We can see that these Taylor polynomials are good approximations of the function $f$ around $x=0$ and that they get better and better as we take more and more terms in the Taylor series.
 
-::::::
-
-::::{figure} Images/taylor.png
+:::{applet}
+:url: calculus/approximating_functions/taylor_polynomials_of_the_exponential_function
 :name: Fig:Series:ExpTaylor
-:align: center
+:class: dark-light
 
-The function $f(x)=e^x$ and its Taylor polynomial $T_n$ for $n=1,2,3$.
-::::
-
-:::{todo}
-Replace {numref}`Fig:Series:ExpTaylor` with an applet with $n$ a slider.
+The function $e^x$ and the Taylor polynomials $T_{n-2}(x)$, $T_{n-1}(x)$ and $T_n(x)$, where $n$ is initially $3$.
 :::
+
+::::::
 
 :::{note}
 Differentiating the Maclaurin series
@@ -207,17 +206,12 @@ In {prf:ref}`Ex:Series:SinCosTaylorConvergence` we will show that the Taylor ser
 
 In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
 
-::::::
-
-:::{figure} Images/Fig-Series-SinCosTaylor.png
+:::{applet}
+:url: calculus/taylor_series/taylor_polynomials_of_the_sine_and_cosine_function
 :name: Fig:Series:SinCosTaylor
+:class: dark-light
 
-The function $f(x)=\sin(x)$ and its Taylor polynomials $T_n$ for $n=3,5,7,9$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$. You can also switch to the function $g(x)=\cos(x)$ and its Taylor polynomials to investigate the convergence of the Taylor series for $\cos(x)$.
-
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:SinCosTaylor` with an applet with $n$ a slider. Make $\sin$ and $\cos$ available in a dropdown.
+The function $f(x)=\sin(x)$ and its Taylor polynomials $T_5$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$. You can also switch to the function $g(x)=\cos(x)$ and its Taylor polynomials to investigate the convergence of the Taylor series for $\cos(x)$, see also {prf:ref}`Ex:Series:CosTaylor`.
 :::
 
 ::::::
@@ -244,7 +238,7 @@ This implies that the Taylor series for $\cos(x)$ converges for all $x\in\mathbb
 
 In {prf:ref}`Ex:Series:SinCosTaylorConvergence` we will show that the Taylor series converges to $f(x)=\cos(x)$ for all $x\in\mathbb{R}$.
 
-In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
+In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by flipping the switch to $f(x)=\cos(x)$ and increasing the number of terms in the Taylor polynomial that approximate the function.
 
 ::::::
 
@@ -263,8 +257,8 @@ $$
 
 :::
 
-:::{remark}
-It is not a coincidence that the Maclaurin series for the *odd* function $\sin(x)$ only consists of *odd* powers of $x$ and that the Maclaurin series for the *even* function $\cos(x)$ only consits of *even* powers of $x$.
+:::{prf:remark}
+It is not a coincidence that the Maclaurin series for the *odd* function $\sin(x)$ only consists of *odd* powers of $x$ and that the Maclaurin series for the *even* function $\cos(x)$ only consists of *even* powers of $x$.
 :::
 
 As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $e^x$, $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
@@ -759,10 +753,10 @@ $$
 
 ::::::
 
-:::{remark}
+:::{prf:remark}
 In {prf:ref}`Ex:Series:TaylorIntegralSin` and {prf:ref}`Ex:Series:TaylorIntegralExp` we used a substitution in the standard Maclaurin series for $\sin(x)$ and $e^x$, respectively.
 
-This is much easier than using the {prf:ref}`Def:Series:TaylorSeries` and taking derivaties of $x\sin(x^3)$ and $xe^{-x^4}$, respectively.
+This is much easier than using the {prf:ref}`Def:Series:TaylorSeries` and taking derivatives of $x\sin(x^3)$ and $xe^{-x^4}$, respectively.
 :::
 
 Now we are able to give a proof of the {prf:ref}`Basel problem <Thm:Series:BaselProblem>`.
@@ -800,6 +794,38 @@ $$
 
 For other proofs, see {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Series:FourierExample3`. Moreover, in {numref}`Sec:MultivariableIntegration:BaselProblem` we will give two more proofs. 
 
+::::{question}
+:columns: 1 1 1 1
+:type: multiple-choice
+:variant: multiple-select
+:admonition:
+:class: question
+:showanswer:
+
+Which of the following statements are true? Select all that apply.
+---
+[x] If $f(x)=\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ for $|x-a|<R$ with $R>0$, then necessarily $c_n=\dfrac{f^{(n)}(a)}{n!}$.
+> True. By {prf:ref}`Thm:Series:TaylorSeries`, a power series representation of $f$ around $x=a$ must be its Taylor series.
+
+[ ] If $f$ is infinitely differentiable and its Taylor series around $x=a$ converges for all $x\in\mathbb{R}$, then the sum of this series equals $f(x)$ for all $x\in\mathbb{R}$.
+> False. Convergence of the series does not guarantee convergence *to $f$*. Consider $f(x)=e^{-1/x^2}$ for $x\neq0$ and $f(0)=0$. All derivatives at $0$ vanish, so its Maclaurin series is identically zero, but $f(x)>0$ for $x\neq0$.
+
+[x] If $\lim\limits_{n\to\infty}R_n(x)=0$ for $|x-a|<R$, then $f$ is equal to the sum of its Taylor series for $|x-a|<R$.
+> True. This is {prf:ref}`Thm:Series:TaylorSum`.
+
+[x] For $f(x)=x\sin(x^3)$ we have $f^{(10)}(0)=-\dfrac{10!}{6}$.
+> True. Substitution gives $f(x)=x^4-\dfrac{1}{6}x^{10}+\cdots$, so $\dfrac{f^{(10)}(0)}{10!}=-\dfrac{1}{6}$.
+
+[ ] Applying the ratio test to $\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}$ is sufficient to conclude that this series equals $e^x$ for all $x\in\mathbb{R}$.
+> False. The ratio test only shows that the series converges for all $x$. To show that its sum is $e^x$, you also need $R_n(x)\to0$, see {prf:ref}`Ex:Series:ExpTaylorConvergence`.
+^^^
+= Well done! You distinguished between having a Taylor series, convergence of that series, and convergence to the function.
+> Not quite: at least one selected statement is false. Does convergence of a series tell you what its sum is?
+! You are on the right track, but at least one true statement is missing. Check each remaining option against the theorems in this section.
+& Not quite yet: you selected a false statement and missed a true one. Revisit Taylor's theorem and the role of the remainder $R_n(x)$.
+---
+::::
+
 Before we turn our attention to a special set of functions and their Taylor series in the next section, let's practice with some exercises.
 
 ## Grasple exercises
@@ -809,7 +835,7 @@ Before we turn our attention to a special set of functions and their Taylor seri
 :url: https://embed.grasple.com/exercises/6159ed73-04ff-4de5-b358-0438b9d0514f?id=64961
 :label: Grasple:64961
 :dropdown:
-:description: Deternine the first coefficients of the Taylor series.
+:description: Determine the first coefficients of the Taylor series.
 
 ::::
 
@@ -911,15 +937,6 @@ Before we turn our attention to a special set of functions and their Taylor seri
 :label: Grasple:64943
 :dropdown:
 :description: Find $a$ and $b$ such that the limit is correct.
-
-::::
-
-::::{grasple}
-:iframeclass: dark-light
-:url: https://embed.grasple.com/exercises/f87b9754-22ab-48b3-b811-9b7badfd1129?id=64959
-:label: Grasple:64959
-:dropdown:
-:description: Use Taylor series to evaluate the limit.
 
 ::::
 

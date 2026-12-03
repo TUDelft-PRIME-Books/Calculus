@@ -195,7 +195,7 @@ If the generalised integral test applies, we can use it to estimate the sum of a
 
 Let $\displaystyle\sum_{n=p}^{\infty} a_n$ be a series with terms $a_n>0$ for $n\geq N$, where $N\geq p$ is some fixed integer. Suppose that $f$ is a continuous, positive and non-increasing function on $[M,\infty)$ such that $a_n=f(n)$ for all integers $n\geq M$ for some integer $M$.
 
-Finally, assume that $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $s$ and let $s_K=\displaystyle\sum_{n=p}^K a_n$ be the $K$th partial sum with $K\geq M$ and define the **remainder** $R_K=S-s_K$. Then
+Finally, assume that $\displaystyle\sum_{n=p}^{\infty}a_n$ is convergent with sum $s$ and let $s_K=\displaystyle\sum_{n=p}^K a_n$ be the $K$th partial sum with $K\geq M$ and define the **remainder** $R_K=s-s_K$. Then
 
 $$
 \int_{K+1}^{\infty}f(x)\,dx\leq R_K\leq\int_K^{\infty}f(x)\,dx.
@@ -218,7 +218,7 @@ The two cases for estimating the sum of a series using the integral test are ill
 Note that
 
 $$
-R_K=S-s_K=a_{K+1}+a_{K+2}+a_{K+3}+\cdots
+R_K=s-s_K=a_{K+1}+a_{K+2}+a_{K+3}+\cdots
 $$
 
 is the **remainder**, so the error made when the $K$th partial sum $s_K$ is used as an approximation of the sum $s$.
@@ -295,10 +295,10 @@ $$
 s^* = s_K+\frac{T_K+T_{K+1}}{2}.
 $$
 
-Then the error $|S-s^*|$ satisfies
+Then the error $|s-s^*|$ satisfies
 
 $$
-|S-s^*|\leq\frac{T_K-T_{K+1}}{2}.
+|s-s^*|\leq\frac{T_K-T_{K+1}}{2}.
 $$
 ::::::
 
@@ -329,7 +329,7 @@ If we apply {prf:ref}`Cor:Series:IntegralTestImprovedEstimation` we find that
 M[1.2020585] $s^*=$
 > First take the average of $T_{23}$ and $T_{24}$ and add this to $s_{23}$.
 
-M[0.0000385] $|S-s^*|\leq$
+M[0.0000385] $|s-s^*|\leq$
 > Compute $\displaystyle\frac{T_{23}-T_{24}}{2}$.
 ---
 
@@ -357,7 +357,7 @@ $$
 T_K=\int_K^{\infty}\frac{dx}{x^2+1}=\arctan(x)\bigg|_K^{\infty}=\frac{1}{2}\pi-\arctan(K).
 $$
 
-Then, by {prf:ref}`Thm:Series:IntegralTestEstimatingSum`, for $R_K=S-s_K$ we have
+Then, by {prf:ref}`Thm:Series:IntegralTestEstimatingSum`, for $R_K=s-s_K$ we have
 
 $$
 T_{K+1}\leq R_K\leq T_K.
@@ -369,16 +369,16 @@ $$
 0.09066 \lesssim R_{10}\lesssim  0.09967.
 $$
 
-Since $S=s_{10}+R_{10}$ and $s_{10}\approx 0.98179$, this implies that
+Since $s=s_{10}+R_{10}$ and $s_{10}\approx 0.98179$, this implies that
 
 $$
-0.98179+0.09066\lesssim S\lesssim 0.98179+0.09967
+0.98179+0.09066\lesssim s\lesssim 0.98179+0.09967
 $$
 
 or
 
 $$
-1.07245\lesssim S\lesssim 1.08146.
+1.07245\lesssim s\lesssim 1.08146.
 $$
 
 Finally, we have
