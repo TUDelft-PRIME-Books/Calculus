@@ -211,7 +211,7 @@ In {numref}`Fig:Series:SinTaylor` you can investigate this convergence yourself 
 :name: Fig:Series:SinTaylor
 :class: dark-light
 
-The function $f(x)=\sin(x)$ and its Taylor polynomials $T_5$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$.
+The function $f(x)=\sin(x)$ and its Taylor polynomial $T_5$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the value of $n$ in the Taylor polynomial $T_n$.
 :::
 
 ::::::
@@ -245,7 +245,7 @@ In {numref}`Fig:Series:CosTaylor` you can investigate this convergence yourself 
 :name: Fig:Series:CosTaylor
 :class: dark-light
 
-The function $f(x)=\cos(x)$ and its Taylor polynomials $T_4$. You can investigate the convergence of the Taylor series for $\cos(x)$ by increasing the number of terms in the Taylor polynomial $T_n$.
+The function $f(x)=\cos(x)$ and its Taylor polynomial $T_4$. You can investigate the convergence of the Taylor series for $\cos(x)$ by increasing the value of $n$ in the Taylor polynomial $T_n$.
 :::
 
 ::::::
