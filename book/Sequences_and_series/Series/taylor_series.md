@@ -177,7 +177,7 @@ $$
 0+1+x+\frac{1}{2}x^2+\frac{1}{6}x^3+\frac{1}{24}x^4+\cdots=\sum_{n=0}^{\infty}\frac{x^n}{n!}.
 $$
 
-The function $f(x)=e^x$ has the unique property that it equals its derivative.
+The function $f(x)=e^x$ has the unique property that it equals its derivative and satisfies $f(0)=1$.
 :::
 
 Next we will deduce the Taylor series for both $\sin(x)$ and $\cos(x)$ around $x=0$ in the following examples.
@@ -258,7 +258,7 @@ $$
 :::
 
 :::{prf:remark}
-It is not a coincidence that the Maclaurin series for the *odd* function $\sin(x)$ only consists of *odd* powers of $x$ and that the Maclaurin series for the *even* function $\cos(x)$ only consists of *even* powers of $x$.
+Note that the Maclaurin series for the *odd* function $\sin(x)$ only has *odd* powers of $x$ and that the Maclaurin series for the *even* function $\cos(x)$ only has *even* powers of $x$.
 :::
 
 As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $e^x$, $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
@@ -660,7 +660,7 @@ $$
 ::::::{prf:example}
 :label: Ex:Series:TaylorIntegralSin
 
-Using $\sin(x)=\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}x^{2n+1}$ for all $x\in\mathbb{R}$ we obtain that
+Using $\sin(x)=\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}x^{2n+1}$ for all $x\in\mathbb{R}$ we obtain, using {prf:ref}`Thm:Series:DifferentiationIntegration`, that
 
 $$
 \begin{align*}
@@ -696,7 +696,7 @@ We can use this series representation of the definite integral to find an approx
 
 Note that with $n=1$ we already have an approximation of the value of the integral that is exact to two decimal places, and with $n=2$ we have an approximation of the value of the integral that is exact to three decimal places.
 
-Note that the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}\frac{1}{6n+5}$ is alternating. So, using {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` we have
+Note that the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)!}\frac{1}{6n+5}$ is alternating. So, using {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` we have for $n=0,1,2,\ldots$
 
 $$
 \left|\int_0^1x\sin(x^3)\,dx-\sum_{k=0}^n\frac{(-1)^k}{(2k+1)!}\frac{1}{6k+5}\right|\leq\frac{1}{(2n+3)!}\frac{1}{6n+11}.
@@ -707,7 +707,7 @@ $$
 ::::::{prf:example}
 :label: Ex:Series:TaylorIntegralExp
 
-Using $e^x=\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}$ for all $x\in\mathbb{R}$ we obtain that
+Using $e^x=\displaystyle\sum_{n=0}^{\infty}\frac{x^n}{n!}$ for all $x\in\mathbb{R}$ and {prf:ref}`Thm:Series:DifferentiationIntegration`, we obtain that
 
 $$
 \begin{align*}
@@ -742,7 +742,7 @@ We can use this series representation of the definite integral to find an approx
 
 In this example we have an approximation of the value of the integral that is already exact to three decimal places with $n=1$.
 
-Note that the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}\frac{1}{4n+2}\left(\frac12\right)^{4n+2}$ is alternating. So, using {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` we have
+Note that the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{n!}\frac{1}{4n+2}\left(\frac12\right)^{4n+2}$ is alternating. So, using {prf:ref}`Thm:Series:EstimatingSumAlternatingSeries` we have for $n=0,1,2,\ldots$
 
 $$
 \begin{align*}
