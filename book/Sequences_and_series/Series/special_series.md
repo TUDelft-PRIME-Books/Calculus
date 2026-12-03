@@ -504,7 +504,7 @@ Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, we rema
 :name: Fig:Series:AlternatingSeriesTest
 :class: dark-light
 
-Visualisation of the alternating series test.
+Visualisation of the proof of the alternating series test.
 :::
 
 The alternating nature of the series implies that $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $\left(b_n\right)$ is a decreasing sequence that tends to zero, the distance you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to each other. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of a certain number $s$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $s$, but both sequences seem to converge to that same number $s$.
@@ -790,7 +790,7 @@ DS[any number;any positive number;{zero};any negative number]
 
 3. In a telescoping series, many terms {gap}.
 
-4. An alternating series converges if the positive terms are {gap} and approach {gap}.
+4. An alternating series converges if the absolute values of the terms are {gap} and approach {gap}.
 :::
 ---
 ::::
