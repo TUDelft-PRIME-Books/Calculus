@@ -1,3 +1,5 @@
+(Section:VectorFields)=
+
 # Vector fields
 
 In this section we cover:
