@@ -464,6 +464,8 @@ The radius of convergence of the power series representation of $f'$ and $\displ
 ::::::
 
 ::::::{note}
+This is called **term-by-term differentiation** and **term-by-term integration**.
+
 We skip the proof of this theorem.
 ::::::
 

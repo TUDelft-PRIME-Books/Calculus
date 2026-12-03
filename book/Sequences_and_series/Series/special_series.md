@@ -231,7 +231,7 @@ For $0<p<1$ we start with a visualisation of the $N$th partial sum of the $p$-se
 :nonumber:
 :class: dark-light
 
-Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
+Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\dfrac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
 :::
 
 The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $N$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. The area of the $n$th rectangle is also larger than the integral of $f(x)=\dfrac{1}{x^p}$ between $x=n$ and $x=n+1$. From this we find:
@@ -249,7 +249,7 @@ $$
 
 However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{N\to\infty}\frac{1}{(N+1)^{p-1}}=\infty$. Hence, since $1-p>0$, the partial sums also diverge and the $p$-series is divergent for $0<p<1$.
 
-For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $N$th partial sum:
+For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\dfrac{1}{x^p}$ to find a lower bound for the $N$th partial sum:
 
 $$
 s_N > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
@@ -273,7 +273,7 @@ $$
 :nonumber:
 :class: dark-light
 
-Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
+Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\dfrac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
 :::
 
 On the other hand, see the figure above, we can also find an upper bound for the $N$th partial sum: 
@@ -504,7 +504,7 @@ Before we give the proof of {prf:ref}`Thm:Series:AlternatingSeriesTest`, we rema
 :name: Fig:Series:AlternatingSeriesTest
 :class: dark-light
 
-Visualisation of the alternating series test.
+Visualisation of the proof of the alternating series test.
 :::
 
 The alternating nature of the series implies that $s_1$ is to the right of $0$, $s_2$ is to the left of $s_1$, $s_3$ is to the right of $s_2$, and so on. Because $\left(b_n\right)$ is a decreasing sequence that tends to zero, the distance you jump to the right or to the left becomes smaller and smaller, so the partial sums seem to get closer and closer to each other. This is exactly what it means for the series to be convergent, so it seems that the theorem is plausible. The proof of the theorem will make this intuition rigorous, and makes use of the observation that the sequence of even partial sums $(s_2,s_4,s_6,\ldots)=(s_{2n})$ seems to be located on the left of a certain number $s$, and the sequence of odd partial sums $(s_1,s_3,s_5,\ldots)=(s_{2n+1})$ seems to be located on the right of $s$, but both sequences seem to converge to that same number $s$.
@@ -790,7 +790,7 @@ DS[any number;any positive number;{zero};any negative number]
 
 3. In a telescoping series, many terms {gap}.
 
-4. An alternating series converges if the positive terms are {gap} and approach {gap}.
+4. An alternating series converges if the absolute values of the terms are {gap} and approach {gap}.
 :::
 ---
 ::::
