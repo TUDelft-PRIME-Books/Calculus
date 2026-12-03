@@ -225,7 +225,7 @@ The polynomial $x^3-2x^2y^2+3z^2$ is the sum of three monomials: $x^3$, with deg
 ::::::
 
 
-
+(Subsec:Functionsmultivar:Graphs)=
 
 ## Graphs
 
