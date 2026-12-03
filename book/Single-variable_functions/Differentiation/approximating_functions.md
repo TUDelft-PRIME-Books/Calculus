@@ -586,7 +586,7 @@ The next theorem generalises the above examples and gives us the tools to always
 Define $D$ as an interval that contains the point $a$, $T_n$ as the Taylor polynomial of order $n$ of $f$ centred at $a$ and $M$ as an upper bound for $|f^{(n+1)}(x)|$ on the interval $D$. Then
 
 :::{math}
-:label: Ex:TaylorPolynomialsAdd:TaylorIneq
+:label: Eq:TaylorPolynomialsAdd:TaylorIneq
 
 |f(x)-T_n(x)|\leq \dfrac{M |x-a|^{n+1}}{(n+1)!}
 
@@ -603,7 +603,7 @@ To make talking about these formulae a little easier, we name parts of it:
 ::::{prf:definition}
 :label: Def:TaylorPolynomials:TaylorIneq
 
-The Inequality {eq}`Ex:TaylorPolynomialsAdd:TaylorIneq` is called **Taylor's inequality**.
+The Inequality {eq}`Eq:TaylorPolynomialsAdd:TaylorIneq` is called **Taylor's inequality**.
 
 The expression $f(x)-T_n(x)$ is called the **remainder** $R_n(x)$.
 
@@ -645,7 +645,7 @@ $$
 
 as we know that $\cos(x)$ and $\sin(x)$ are both between $-1$ and $1$.
 
-This means that we can choose $M$ to be equal to $2$, as $|\cos(x)+\sin(x)|\leq 2$ for all values of $x$. Using $a=0$ and $M=2$ in Inequality {eq}`Ex:TaylorPolynomialsAdd:TaylorIneq`, we get
+This means that we can choose $M$ to be equal to $2$, as $|\cos(x)+\sin(x)|\leq 2$ for all values of $x$. Using $a=0$ and $M=2$ in Inequality {eq}`Eq:TaylorPolynomialsAdd:TaylorIneq`, we get
 
 $$
 |f(x)-T_n(x)|\leq \dfrac{2|x|^{n+1}}{(n+1)!},

@@ -204,14 +204,14 @@ This implies that the Taylor series for $\sin(x)$ converges absolutely for all $
 
 In {prf:ref}`Ex:Series:SinCosTaylorConvergence` we will show that the Taylor series converges to $f(x)=\sin(x)$ for all $x\in\mathbb{R}$.
 
-In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
+In {numref}`Fig:Series:SinTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
 
 :::{applet}
-:url: calculus/taylor_series/taylor_polynomials_of_the_sine_and_cosine_function
-:name: Fig:Series:SinCosTaylor
+:url: calculus/taylor_series/taylor_polynomials_of_the_sine_function
+:name: Fig:Series:SinTaylor
 :class: dark-light
 
-The function $f(x)=\sin(x)$ and its Taylor polynomials $T_5$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$. You can also switch to the function $g(x)=\cos(x)$ and its Taylor polynomials to investigate the convergence of the Taylor series for $\cos(x)$, see also {prf:ref}`Ex:Series:CosTaylor`.
+The function $f(x)=\sin(x)$ and its Taylor polynomials $T_5$. You can investigate the convergence of the Taylor series for $\sin(x)$ by increasing the number of terms in the Taylor polynomial $T_n$.
 :::
 
 ::::::
@@ -238,7 +238,15 @@ This implies that the Taylor series for $\cos(x)$ converges for all $x\in\mathbb
 
 In {prf:ref}`Ex:Series:SinCosTaylorConvergence` we will show that the Taylor series converges to $f(x)=\cos(x)$ for all $x\in\mathbb{R}$.
 
-In {numref}`Fig:Series:SinCosTaylor` you can investigate this convergence yourself by flipping the switch to $f(x)=\cos(x)$ and increasing the number of terms in the Taylor polynomial that approximate the function.
+In {numref}`Fig:Series:CosTaylor` you can investigate this convergence yourself by increasing the number of terms in the Taylor polynomial that approximate the function.
+
+:::{applet}
+:url: calculus/taylor_series/taylor_polynomials_of_the_cosine_function
+:name: Fig:Series:CosTaylor
+:class: dark-light
+
+The function $f(x)=\cos(x)$ and its Taylor polynomials $T_4$. You can investigate the convergence of the Taylor series for $\cos(x)$ by increasing the number of terms in the Taylor polynomial $T_n$.
+:::
 
 ::::::
 
@@ -261,7 +269,7 @@ $$
 Note that the Maclaurin series for the *odd* function $\sin(x)$ only has *odd* powers of $x$ and that the Maclaurin series for the *even* function $\cos(x)$ only has *even* powers of $x$.
 :::
 
-As you can see in {numref}`Fig:Series:ExpTaylor` and {numref}`Fig:Series:SinCosTaylor`, the Taylor polynomials of $e^x$, $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
+As you can see in {numref}`Fig:Series:ExpTaylor`, {numref}`Fig:Series:SinTaylor` and {numref}`Fig:Series:CosTaylor`, the Taylor polynomials of $e^x$, $\sin(x)$ and $\cos(x)$ are good approximations of these functions around $x=0$ and they get better as we take more terms in the Taylor series. This indicates that the part that is cut off from the Taylor series, gets smaller as we take more terms in the Taylor series. In the next section we will make this precise.
 
 ## Taylor's theorem
 
@@ -829,7 +837,7 @@ For other proofs, see {prf:ref}`Ex:Series:FourierExample2` and {prf:ref}`Ex:Seri
 
 Which of the following statements are true? Select all that apply.
 ---
-[x] If $f(x)=\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ for $|x-a|<R$ with $R>0$, then necessarily $c_n=\dfrac{f^{(n)}(a)}{n!}$.
+[x] If $f(x)=\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ for $|x-a|<R$ with $R>0$, then necessarily $c_n=\dfrac{f^{(n)}(a)}{n!}$ for $n=0,1,2,\ldots$
 > True. By {prf:ref}`Thm:Series:TaylorSeries`, a power series representation of $f$ around $x=a$ must be its Taylor series.
 
 [ ] If $f$ is infinitely differentiable and its Taylor series around $x=a$ converges for all $x\in\mathbb{R}$, then the sum of this series equals $f(x)$ for all $x\in\mathbb{R}$.
