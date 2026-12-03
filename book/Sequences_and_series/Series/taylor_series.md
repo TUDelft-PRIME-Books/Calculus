@@ -322,7 +322,7 @@ This is called **Lagrange's form of the remainder term**.
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:TaylorRemainder`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 
 We use the principle of mathematical induction.
 
