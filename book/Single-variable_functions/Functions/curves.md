@@ -33,7 +33,7 @@ In this section, we will take a look at more general curves that are described b
 
 ## Implicit equations
 
-[^FootnoteDef]: In this section, we will not give a formal definition of what we mean by a curve. Instead, we assume that we have some sort of intuitive understandig of what a curve is: a line in $\mathbb{R}^2$ that is not necessarily straight. In \numref{Sec:CurvesR2} we will give a proper definition of a curve.
+[^FootnoteDef]: In this section, we will not give a formal definition of what we mean by a curve. Instead, we assume that we have some sort of intuitive understandig of what a curve is: a line in $\mathbb{R}^2$ that is not necessarily straight. In {numref}`Sec:CurvesR2` we will give a proper definition of a curve.
 
 Recall that the unit circle can represented as the set of all points $(x,y)$ satisfying the implicit equation $x^2+y^2=1$. Alternatively, we can write this equation as $x^2+y^2-1=0$. In order to generalise this concept to other curves[^FootnoteDef], we first need to define what we mean by a function of two variables. These function will be studied in way more depth in {numref}`Sec:MultivariableFunctions`.
 

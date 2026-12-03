@@ -733,3 +733,23 @@ Add Grasple exercises in {numref}`Sec:Series:BinomialSeries`.
 :description: Find the first coefficients of the Taylor series of $\displaystyle\frac{1}{\sqrt{1-t^2}}$ and $\arcsin(x)$.
 
 ::::
+
+### Applications of binomial series
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8c15e950-28b9-44e7-85c8-9931a9f8ca16?id=65023
+:label: Grasple:65023
+:dropdown:
+:description: Use Taylor series to evaluate the limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/be6504b0-059c-4d80-9ff3-16941cd4b2de?id=64946
+:label: Grasple:64946
+:dropdown:
+:description: Use a binomial series to approximate an integral.
+
+::::
