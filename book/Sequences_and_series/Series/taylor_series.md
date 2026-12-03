@@ -344,7 +344,7 @@ In the last step we used the induction hypothesis. Now we apply integration by p
 
 $$
 \begin{align*}
-R_{n+1}(x) &= \frac{1}{n!}\left(\left[-\frac{1}{n+1}(x-t)^{n+1}f^{(n+1)}(t)\right]_{t=a}^{x} + \int_a^x \frac{1}{n+1}(x-t)^{n+1}f^{(n+2)}(t)\,dt \right) \\
+R_{n+1}(x)&= \frac{1}{n!}\left(\left[-\frac{1}{n+1}(x-t)^{n+1}f^{(n+1)}(t) + \int_a^x \frac{1}{n+1}(x-t)^{n+1}f^{(n+2)}(t)\,dt \right)\right]_{t=a}^{x}\\
 &~ \quad\quad- \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1} \\
 &= \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1} + \frac{1}{(n+1)!}\int_a^x(x-t)^{n+1}f^{(n+2)}(t)\,dt \\
 &~ \quad\quad- \frac{f^{(n+1)}(a)}{(n+1)!}(x-a)^{n+1} \\
@@ -354,16 +354,41 @@ $$
 
 This proves the first part of the theorem.
 
-For the next part, we use the {prf:ref}`mean value theorem for integrals <Thm:Integration:MeanValueTheorem>`, to obtain that there exists a number $c$ between $a$ and $x$ such that
+For the second part, we also use the principle of mathematical induction.
+
+For $n=0$ we have: $R_0(x)=f(x)-T_0(x)=f(x)-f(a)$. Now we use the {prf:ref}`mean value theorem <Thm:MinMax:MVT>` to conclude that
 
 $$
-\begin{align*}
-R_n(x) &= \frac{1}{n!}\int_a^x(x-t)^nf^{(n+1)}(t)\,dt \\
-&= \frac{f^{(n+1)}(c)}{n!}\int_a^x(x-t)^n\,dt \\
-&= \frac{f^{(n+1)}(c)}{n!}\cdot\frac{1}{n+1}(x-a)^{n+1} \\
-&= \frac{f^{(n+1)}(c)}{(n+1)!}(x-a)^{n+1}.
-\end{align*}
+\frac{f(x)-f(a)}{x-a}=f'(c)\;\text{for some}\;c\;\text{between}\;a\;\text{and}\;x.
 $$
+
+Therefore, we have: $R_0(x)=f'(c)(x-a)$ for some number $c$ between $a$ and $x$.
+
+Now assume that the formula holds for a certain value of $n$. Then we have for $x>a$ by the {prf:ref}`Cauchy mean value theorem <Thm:MinMax:MVTCauchy>`
+
+$$
+\frac{R_{n+1}(x)}{(x-a)^{n+1}}=\frac{R_{n+1}(x)-R_{n+1}(a)}{(x-a)^{n+1}-(a-a)^{n+1}}=\frac{R_{n+1}'(t)}{(n+1)(t-a)^n}
+$$
+
+for some $t\in(a,x)$. Now we have
+
+$$
+R_{n+1}'(t)=f'(t)-f'(a)-f''(a)(t-a)-\cdots-\frac{f^{(n+1)}(a)}{n!}(t-a)^n.
+$$
+
+This equals $R_n(t)$ with $f$ replaced by $f'$. Using the induction hypothesis this reads
+
+$$
+\frac{(f')^{(n+1)}(s)}{(n+1)!}(t-a)^{n+1}=\frac{f^{(n+2)}(s)}{(n+2)!}(t-a)^{n+1}
+$$
+
+for some $c$ between $a$ and $t$. Therefore, we have
+
+$$
+R_{n+1}(x)=\frac{f^{(n+2)}(s)}{(n+2)!}(x-a)^{n+2}
+$$
+
+for some $c$ between $a$ and $x$. The proof for $x<a$ is similar.
 
 This concludes the proof of the theorem.
 :::
