@@ -226,14 +226,15 @@ What is the most likely conclusion you can draw about the series $\displaystyle\
 [ ] There is not enough information to conclude about $\displaystyle\sum_{n=1}^{\infty}a_n$.
 > The exact formula is not needed. The ratio test depends only on the limiting value of the ratios.
 ---
+::::
+
 :::{applet}
 :url: calculus/tests_for_general_series/ratio_test
 :name: Fig:Series:RatioTestPoll
 :class: dark-light
 
-A graph of $r_n=\left|\frac{a_{n+1}}{a_n}\right|$ for some series $\displaystyle\sum_{n=1}^{\infty}a_n$.
+A graph of $\left(r_n\right)_{n=1}^{\infty}$ with $r_n=\left|\dfrac{a_{n+1}}{a_{n}}\right|$ for some series $\displaystyle\sum_{n=1}^{\infty}a_n$.
 :::
-::::
 
 ## The root test
 
