@@ -231,7 +231,7 @@ For $0<p<1$ we start with a visualisation of the $N$th partial sum of the $p$-se
 :nonumber:
 :class: dark-light
 
-Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
+Visualisation of the partial sum $s_{N}$ of a $p$-series for $0<p<1$. For comparison the graph of $f(x)=\dfrac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
 :::
 
 The area of the $n$th rectangle is $\dfrac{1}{n^p}$, so the area of all the rectangles is exactly the $N$th partial sum of the $p$-series. The graph of $f(x)=\dfrac{1}{x^p}$ is also given for comparison. The area of the $n$th rectangle is also larger than the integral of $f(x)=\dfrac{1}{x^p}$ between $x=n$ and $x=n+1$. From this we find:
@@ -249,7 +249,7 @@ $$
 
 However, because $0<p<1$ we have $p-1<0$, so $\displaystyle\lim_{N\to\infty}\frac{1}{(N+1)^{p-1}}=\infty$. Hence, since $1-p>0$, the partial sums also diverge and the $p$-series is divergent for $0<p<1$.
 
-For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\frac{1}{x^p}$ to find a lower bound for the $N$th partial sum:
+For $p>1$ we start with observing that we can still compare with the graph of $f(x)=\dfrac{1}{x^p}$ to find a lower bound for the $N$th partial sum:
 
 $$
 s_N > \frac{1}{1-p}\left(\frac{1}{(n+1)^{p-1}} - 1\right).
@@ -273,7 +273,7 @@ $$
 :nonumber:
 :class: dark-light
 
-Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\frac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
+Visualisation of the $N$th partial sum of a $p$-series for $p>1$. For comparison the graph of $f(x)=\dfrac{1}{x^p}$ is also given. The denominators in the figure are the values of $n^p$ rounded to two decimals (without showing trailing zeros).
 :::
 
 On the other hand, see the figure above, we can also find an upper bound for the $N$th partial sum: 
