@@ -30,6 +30,7 @@ We start with a formal definition of what we consider as a power series:
 
 ::::::{prf:definition}
 :label: Def:Series:PowerSeries
+
 A series of the form
 
 $$
@@ -49,6 +50,7 @@ is called a **power series in $x-a$** or a **power series centered at $x=a$** or
 
 ::::::{prf:example}
 :label: Ex:Series:GeometricSeries
+
 The power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is a *geometric series* with common ratio $x$.
 
 Hence, this power series is absolutely convergent if $|x|<1$ and is divergent if $|x|\geq1$.
@@ -64,6 +66,7 @@ The next example illustrates how to use the ratio test to investigate the conver
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries1
+
 Let us investigate the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ which is a power series about $2$.
 
 Note that
@@ -109,6 +112,7 @@ Instead of using the ratio test, it might be useful to use the root test in some
 
 :::::{prf:example}
 :label: Ex:Series:PowerSeries2
+
 Consider the power series $\displaystyle\sum_{n=1}^{\infty}\left(\frac{n}{2n+1}\right)^nx^n$.
 
 Let $a_n=\displaystyle\left(\frac{n}{2n+1}\right)^nx^n$, then we have
@@ -134,6 +138,7 @@ The next theorem states the only three possibilities for the convergence of a po
 
 ::::::{prf:theorem}
 :label: Thm:Series:PowerSeries
+
 For a given power series
 
 $$
@@ -151,6 +156,7 @@ there are only three possibilities:
 
 ::::::{admonition} Proof of {prf:ref}`Thm:Series:PowerSeries`
 :class: tudproof, dropdown
+
 If the power series $\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ absolutely converges for $x=b$, then $\displaystyle\sum_{n=0}^{\infty}\left|c_n(b-a)^n\right|$ converges. Then the {prf:ref}`direct comparison test <Thm:Series:DirectComparisonTest>` implies that $\displaystyle\sum_{n=0}^{\infty}\left|c_n(x-a)^n\right|$ converges for all $x$ such that $|x-a|<|b-a|$.
 
 If there are values of $x$ for which the series diverges, then there exists a maximum value of $|b-a|=R$ such that the series absolutely converges for $|x-a|<R$.
@@ -181,6 +187,7 @@ If the third case in {prf:ref}`Thm:Series:PowerSeries` holds, the behaviour of t
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries3
+
 The series $\displaystyle\sum_{n=0}^{\infty}n!(x-1)^n$ is a power series about $1$.
 
 The series converges for $x=1$ with sum $1$.
@@ -203,6 +210,7 @@ This implies that the series diverges for all $x\neq1$. Hence, the series only c
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries4
+
 The series $\displaystyle\sum_{n=0}^{\infty}\frac{(x+2)^n}{n!}$ is a power series about $-2$.
 
 Hence, the series converges for $x=-2$ with sum $1$.
@@ -223,6 +231,7 @@ This implies that the series converges for all $x\neq-2$ as well. Hence, the ser
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries5
+
 The series $\displaystyle\sum_{n=1}^{\infty}\frac{x^{n+1}}{n^2}$ is a power series about $0$.
 
 For $x=0$ the series converges with sum $0$.
@@ -249,6 +258,7 @@ Hence, the interval of convergence is $[-1,1]$.
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries6
+
 The series $\displaystyle\sum_{n=0}^{\infty}\frac{(3-x)^n}{n+1}$ is a power series about $3$, which converges if $x=3$ with sum $1$.
 
 The ratio test for $x\neq3$ gives with $a_n=\displaystyle\frac{(3-x)^n}{n+1}$:
@@ -271,6 +281,7 @@ Hence, the interval of convergence is $(2,4]$.
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries7
+
 The series $\displaystyle\sum_{n=1}^{\infty}n\left(\frac{x-5}{2}\right)^n$ is a power series about $5$, which converges if $x=5$ with sum $0$.
 
 For $x\neq5$ we might apply the ratio test: let $a_n=\displaystyle n\left(\frac{x-5}{2}\right)^n$, then we have:
@@ -323,6 +334,7 @@ The next example illustrates how to use substitutions in the geometric series to
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeriesFunctions1
+
 Consider the function $\dfrac{1}{5+x}$. 
 
 Replacing $x$ by $-x-4$ in Equation {eq}`Eq:Series:GeometricSeries` we obtain
@@ -402,6 +414,7 @@ provided that $|x|<5$. This is a power series about $0$ with radius of convergen
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeriesFunctions4
+
 Now we turn to the power series representation of $\dfrac{1}{1+x^2}$.
 
 If we replace $x$ by $-x^2$ in Equation {eq}`Eq:Series:GeometricSeries` we obtain
@@ -423,6 +436,7 @@ The next theorem states the answers to these questions:
 
 ::::::{prf:theorem}
 :label: Thm:Series:DifferentiationIntegration
+
 If the power series $\displaystyle\sum_{n=0}^{\infty} c_n(x-a)^n$ has the radius of convergence $R>0$, then the function $f$ defined by
 
 $$
@@ -455,6 +469,7 @@ We skip the proof of this theorem.
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeriesExample1
+
 Consider the power series representation $h(x)=\displaystyle\frac{1}{1+x}=\sum_{n=0}^{\infty}(-1)^nx^n$ for $-1<x<1$.
 
 The derivative of $h$ is $h'(x)=-\dfrac{1}{(1+x)^2}$.
@@ -606,6 +621,7 @@ $$
 
 ::::::{prf:example}
 :label: Ex:Series:CauchyProduct1
+
 Consider the geometric series $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}$ for $|x|<1$. Then differentiation leads to
 
 $$
