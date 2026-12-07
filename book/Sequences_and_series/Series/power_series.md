@@ -8,7 +8,7 @@ In {numref}`Sec:Series:GeometricSeries` you have encountered geometric series, w
 
 Instead of interpreting $r$ as a real constant, we could see it as a variable. In that case we often write $x$ instead, and we consider a series of the form $\displaystyle\sum_{n=0}^{\infty}ax^n$ which converges if $|x|<1$ and we have $\displaystyle\sum_{n=0}^{\infty}ax^n=\frac{a}{1-x}=f(x)$.
 
-In {numref}`Fig:PowerSeries:Introduction` we have plotted the function $f(x)=\dfrac{1}{1-x}$ and the partial sums $s_N(x)=\displaystyle\sum_{n=0}^N x^n$ of the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ for $N=3$. As you can see in the figure, the function $f$ and the partial sum $s_3$ are close to each other for $x$ close to $0$, but they are not close to each other for $x$ close to $1$.
+In {numref}`Fig:PowerSeries:Introduction` we have plotted the function $f(x)=\dfrac{1}{1-x}$ and the partial sums $s_N(x)=\displaystyle\sum_{n=0}^N x^n$ of the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ for $N=3$. As you can see in the figure, the function $f$ and the partial sum $s_3$ are close to each other for $x$ close to $0$, but they are not close to each other for $x$ close to $2$, for instance.
 
 :::{figure} Images/PowerSeriesIntroduction.png
 :name: Fig:PowerSeries:Introduction
@@ -20,9 +20,9 @@ The function $f(x)=\dfrac{1}{1-x}$ and the partial sum $s_N(x)$ of the power ser
 Replace {numref}`Fig:PowerSeries:Introduction` by an applet where the user can change the value of $N$ to see how the partial sums change when $N$ increases.
 :::
 
-Now, in the figure increase the value of $N$ yourself to see how the partial sums change when $N$ increases. You should see that the partial sums get closer and closer to the function $f$ between $-1$ and $1$, but they do not get closer and closer to $f$ outside the interval $(-1,1)$. This behaviour is something special and is the subject of this section.
+Now, in the figure increase the value of $N$ yourself to see how the partial sums change when $N$ increases. You should see that the partial sums get closer to the function $f$ between $-1$ and $1$, but they do not get closer to $f$ outside the interval $(-1,1)$. This behaviour is something special and is the subject of this section.
 
-Instead of only focussing on geometric series of the form $\displaystyle\sum_{n=0}^{\infty}ax^n$, we will now consider more general series of the form $\displaystyle\sum_{n=0}^{\infty}a_nx^n$ for some sequence $(a_n)_{n=0}^{\infty}$. These series are called power series and they have similar convergence properties as geometric series. Moreover, we can use geometric series to find power series representations of functions.
+Instead of only focussing on geometric series of the form $\displaystyle\sum_{n=0}^{\infty}ax^n$, we will now consider more general series of the form $\displaystyle\sum_{n=0}^{\infty}c_nx^n$ for some sequence $(c_n)_{n=0}^{\infty}$. These series are called *power series* and they have similar convergence properties as geometric series. Moreover, we can use geometric series to find power series representations of functions.
 
 ## Power series and their convergence
 
@@ -60,9 +60,9 @@ Moreover, for $|x|<1$ the sum of the series is $\dfrac{1}{1-x}$.
 
 So how would you in general investigate the convergence of a power series $\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$?
 
-Well, a possible answer to that question is "By using the ratio test": because power series are a generalisation of geometric series, and in the proof of the ratio test, {prf:ref}`Thm:Series:RatioTest`, we have seen that the ratio test is based on the idea of comparing a series with a geometric series, it is not surprising that the ratio test might be a right tool to investigate the convergence of power series.
+Well, a possible answer to that question is "by using the ratio test": because power series are a generalisation of geometric series, and in the proof of the ratio test, {prf:ref}`Thm:Series:RatioTest`, we have seen that the ratio test is based on the idea of comparing a series with a geometric series, it is not surprising that the ratio test might be a right tool to investigate the convergence of power series.
 
-The next example illustrates how to use the ratio test to investigate the convergence of any power series and to find the interval of convergence of a power series.
+The next example illustrates how to use the ratio test to investigate the convergence behaviour of a power series.
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries1
@@ -121,9 +121,9 @@ $$
 \lim_{n\to\infty}\sqrt[n]{|a_n|}=\lim_{n\to\infty}\frac{n}{2n+1}|x|=\frac{1}{2}|x|.
 $$
 
-This implies that the series absolutely converges if $|x|<2$ and diverges if $|x|>2$. So, the radius of convergence is $R=2$.
+This implies that the series absolutely converges if $|x|<2$ and diverges if $|x|>2$.
 
-For $x=2$ the series becoms $\displaystyle\sum_{n=1}^{\infty}\left(\frac{2n}{2n+1}\right)^n$, which diverges by the test for divergence since
+For $x=2$ the series becomes $\displaystyle\sum_{n=1}^{\infty}\left(\frac{2n}{2n+1}\right)^n$, which diverges by the test for divergence since
 
 $$
 \lim_{n\to\infty}\left(\frac{2n}{2n+1}\right)^n=\lim_{n\to\infty}\left(1-\frac{1}{2n+1}\right)^n=e^{-\frac{1}{2}}=\frac{1}{\sqrt{e}}\neq0.
@@ -164,11 +164,11 @@ If there are values of $x$ for which the series diverges, then there exists a ma
 This proves the theorem.
 ::::::
 
-In {prf:ref}`Ex:Series:GeometricSeries` we have seen that the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is absolutely convergent for $|x|<1$ and divergent for $|x|\geq1$. Unsurprisingly, this even holds if $x$ is a complex number. In that case the condition $|x|<1$ defines the inside of a circle in the complex plane $\mathbb{C}$ with center $0$ and radius $1$. In {prf:ref}`Ex:Series:PowerSeries1` we have seen that the power series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ is absolutely convergent for $|x-2|<1$ and divergent for $|x-2|>1$. The condition $|x-2|<1$ defines the inside of a circle in the complex plane $\mathbb{C}$ with center $2$ and radius $1$.
+In {prf:ref}`Ex:Series:GeometricSeries` we have seen that the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is absolutely convergent for $|x|<1$ and divergent for $|x|\geq1$. Unsurprisingly, this even holds if $x$ is a complex number. In that case the condition $|x|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $0$ and radius $1$. In {prf:ref}`Ex:Series:PowerSeries1` we have seen that the power series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ is absolutely convergent for $|x-2|<1$ and divergent for $|x-2|>1$. The condition $|x-2|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $2$ and radius $1$.
 
-In general, the condition for convergence of a power series[^endpoints] can be written as $|x-a|<R$, which defines the inside of a circle in the complex plane $\mathbb{C}$ with center $a$ and radius $R$. Because of this link with circles in the complex plane, the number $R$ is called the *radius of convergence* of the power series. The interval containing all $x\in\mathbb{R}$ for which the series converges is called the interval of convergence of the power series:
+In general, the condition for convergence of a power series[^endpoints] can be written as $|x-a|<R$, which defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $a$ and radius $R$. Because of this link with circles in the complex plane, the number $R$ is called the *radius of convergence* of the power series. The interval containing all $x\in\mathbb{R}$ for which the series converges is called the *interval of convergence* of the power series:
 
-[^endpoints]: Ignoring the behaviour in the endpoints.
+[^endpoints]: Ignoring the behaviour at the endpoints.
 
 ::::::{prf:definition}
 :label: Def:Series:RadiusOfConvergence
@@ -178,12 +178,7 @@ The number $R$ in {prf:ref}`Thm:Series:PowerSeries` is called the **radius of co
 The interval containing all $x$ for which the series converges is called the **interval of convergence** of the power series.
 ::::::
 
-:::{prf:remark}
-:label: Rem:Series:PowerSeries
-
-If the third case in {prf:ref}`Thm:Series:PowerSeries` holds, the behaviour of the series for $|x-a|=R$ can be different for different power series. For some power series the series converges for all $x$ such that $|x-a|=R$, for some power series the series diverges for all $x$ such that $|x-a|=R$, and for some power series the series converges for some values of $x$ such that $|x-a|=R$ and diverges for other values of $x$ such that $|x-a|=R$. That is why you always need to investigate the convergence of a power series for the endpoints of the interval of convergence separately if the third case in {prf:ref}`Thm:Series:PowerSeries` holds.
-
-:::
+We start with an example of a power series with radius of convergence $R=0$.
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries3
@@ -208,6 +203,8 @@ This implies that the series diverges for all $x\neq1$. Hence, the series only c
 
 ::::::
 
+Next we give an example of a power series with radius of convergence $R=\infty$.
+
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries4
 
@@ -228,6 +225,10 @@ $$
 This implies that the series converges for all $x\neq-2$ as well. Hence, the series converges for all $x\in\mathbb{R}$ and the radius of convergence is $R=\infty$.
 
 ::::::
+
+If the third case in {prf:ref}`Thm:Series:PowerSeries` holds, the power series absolutely converges for all $x$ in the open interval $(a-R,a+R)$. At the endpoints of this interval the power series might be convergent or divergent. In fact, in that case the interval of convergence might be the open interval $(a-R,a+R)$, the closed interval $[a-R,a+R]$, or a half open interval $(a-R,a+R]$ or $[a-R,a+R)$.
+
+In the following examples we will see three different possibilities.
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeries5
@@ -378,18 +379,14 @@ The function $\dfrac{1}{5+x}$ and the partial sums of the two power series repre
 Replace {numref}`Fig:PowerSeries:PowerSeriesFunctions` by an applet where the user can change the value of $N$ to see how the partial sums change when $N$ increases.
 :::
 
-Note that the power series representation from {prf:ref}`Ex:Series:PowerSeriesFunctions2` is much more useful than the first one, as the interval of convergence of the first power series representation is contained in the interval of convergence of the second power series representation.
-
-:::{prf:remark}
-:label: Rem:Series:PowerSeriesFunctions
-
-A power series representation of a function $f$ is not unique, as shown in {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2`.
+:::{note}
+As we have seen in {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2` a function might have more than one power series representation. The center of the power series might be different and also the radius of convergence.
 :::
 
 ::::::{prf:example}
 :label: Ex:Series:PowerSeriesFunctions3
 
-We want to find a power series representation of $g(x)=\dfrac{x^2}{5+x}$. 
+We want to find a power series representation of $g(x)=\dfrac{x^2}{5+x}$ about $0$. 
 
 In the previous example we have found that
 
@@ -415,7 +412,7 @@ provided that $|x|<5$. This is a power series about $0$ with radius of convergen
 ::::::{prf:example}
 :label: Ex:Series:PowerSeriesFunctions4
 
-Now we turn to the power series representation of $\dfrac{1}{1+x^2}$.
+Now we turn to a power series representation of $\dfrac{1}{1+x^2}$ about $0$.
 
 If we replace $x$ by $-x^2$ in Equation {eq}`Eq:Series:GeometricSeries` we obtain
 
@@ -428,7 +425,7 @@ which is valid for $\left|-x^2\right|<1$ or equivalently for $|x|<1$. This is a 
 
 Of course, it might not always be possible to find a power series representation of a function $f$ by using substitutions in the geometric series. For instance, it is not possible to find a power series representation of $\arctan(x)$ by using substitutions in the geometric series.
 
-Note however, that the function $\dfrac{1}{1+x^2}$ in {prf:ref}`Ex:Series:PowerSeriesFunctions4` is the derivative of $\arctan(x)$. So would it be possible to integrate the power series representation of $\dfrac{1}{1+x^2}$ to find a power series representation of $\arctan(x)$?
+Note however, that the function $\dfrac{1}{1+x^2}$ in {prf:ref}`Ex:Series:PowerSeriesFunctions4` is the derivative of $\arctan(x)$. So, would it be possible to integrate the power series representation of $\dfrac{1}{1+x^2}$ to find a power series representation of $\arctan(x)$?
 
 But if we could integrate, could we perhaps also differentiate a power series representation of a function $f$ to find a power series representation of the derivative of $f$?
 
@@ -437,7 +434,7 @@ The next theorem states the answers to these questions:
 ::::::{prf:theorem}
 :label: Thm:Series:DifferentiationIntegration
 
-If the power series $\displaystyle\sum_{n=0}^{\infty} c_n(x-a)^n$ has the radius of convergence $R>0$, then the function $f$ defined by
+If the power series $\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ has the radius of convergence $R>0$, then the function $f$ defined by
 
 $$
 f(x)=c_0+c_1(x-a)+c_2(x-a)^2+\cdots=\sum_{n=0}^{\infty}c_n(x-a)^n
@@ -460,13 +457,13 @@ $$
 
 with $C\in\mathbb{R}$ an arbitrary constant. 
 
-The radius of convergence of the power series representation of $f'$ and $\displaystyle\int f(x)\,dx$ is the same as the radius of convergence of the power series representation of $f$.
+The radius of convergence of the power series representation of $f'(x)$ and $\displaystyle\int f(x)\,dx$ is the same as the radius of convergence of the power series representation of $f(x)$.
 ::::::
 
 ::::::{note}
 This is called **term-by-term differentiation** and **term-by-term integration**.
 
-We skip the proof of this theorem.
+We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analyis.
 ::::::
 
 ::::::{prf:example}
@@ -496,6 +493,26 @@ $$
 \sum_{n=0}^{\infty}\frac{n+1}{2^n}=\frac{1}{\left(1-\frac{1}{2}\right)^2}=4\quad\text{and}\quad\sum_{n=0}^{\infty}(-1)^n\frac{n+1}{2^n}=\frac{1}{\left(1+\frac{1}{2}\right)^2}=\frac{4}{9}.
 $$
 
+::::::
+
+If the power series $\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ has the radius of convergence $R>0$ and sum $f(x)$, then {prf:ref}`Thm:Series:DifferentiationIntegration` implies that $f$ is differentiable, and therefore continuous, on the open interval $(a-R,a+R)$. If the series converges at an endpoint of the interval of convergence, *Abel's theorem* says how to find its sum.
+
+:::::{prf:theorem} Abel's theorem
+:label: Thm:Series:Abel
+
+Let $\displaystyle\sum_{n=0}^{\infty}c_n(x-a)^n$ be a power series representation of a function $f$ with radius of convergence $R>0$, that is
+
+$$
+\sum_{n=0}^{\infty}c_n(x-a)^n=f(x)\;\text{for all}\;|x-a|<R.
+$$
+
+Then, if the series converges at $x=a+R$, then $\displaystyle\sum_{n=0}^{\infty}c_nR^n=\lim_{x\to R^-}f(x)$ and if the series converges at $x=a-R$, then $\displaystyle\sum_{n=0}^{\infty}c_n(-R)^n=\lim_{x\to -R^+}f(x)$.
+:::::
+
+::::::{note}
+This is sometimes also called *Abel's continuity theorem*.
+
+We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analyis.
 ::::::
 
 ::::::{prf:example}
@@ -535,10 +552,10 @@ $$
 
 For $x=-1$ we obtain the series $\displaystyle-\sum_{n=0}^{\infty}\frac{1}{n+1}$ which is divergent (this is minus the harmonic series). For $x=1$ we obtain the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}$ which is (conditionally) convergent (this is the alternating harmonic series).
 
-Since $\ln|x+1|$ is continuous at $x=1$ we conclude that
+Now, {prf:ref}`Abel's theorem <Thm:Series:Abel>` implies that
 
 $$
-\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}=\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}=\lim_{x\to1}\ln|x+1|=\ln(2).
+\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n}=\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}=\lim_{x\to1^-}\ln|x+1|=\ln(2).
 $$
 
 ::::::
@@ -570,10 +587,10 @@ $$
 
 This series is sometimes called **Gregory's series** after the Scottish mathematician [James Gregory (1638-1675)](https://en.wikipedia.org/wiki/James_Gregory_(mathematician)).
 
-Note that this series is also convergent for both $x=-1$ and $x=1$, since $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}$ is convergent due to the {prf:ref}`alternating series test <Thm:Series:AlternatingSeriesTest>`. Hence, by continuity, we have
+Note that this series is also convergent for both $x=-1$ and $x=1$, since $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}$ is convergent due to the {prf:ref}`alternating series test <Thm:Series:AlternatingSeriesTest>`. Hence, by {prf:ref}`Abel's theorem <Thm:Series:Abel>`, we have
 
 $$
-\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}=\arctan(1)=\frac{1}{4}\pi.
+\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}=\lim_{x\to 1^-}\arctan(x)=\arctan(1)=\frac{1}{4}\pi.
 $$
 
 This result
@@ -615,28 +632,29 @@ $$
 $$
 ::::::
 
-In the above discussions, we only considered the differentiation and integration of power series representations of functions and sometimes multiplied a power series representation of a function by a power of $x$ to find a power series representation of the product of the function and the power of $x$. But we can also multiply two power series representations of functions to find a power series representation of the product of the two functions. In that case the {prf:ref}`Cauchy product <Thm:Series:CauchyProduct>` might be applied. In the case of two power series we get:
+In the above discussions, we only considered the differentiation and integration of power series representations of functions and sometimes multiplied a power series representation of a function by a power of $x$ to find a power series representation of the product of the function and the power of $x$. But we can also multiply two power series representations of functions to find a power series representation of the product of the two functions. In that case the {prf:ref}`Cauchy product <Thm:Series:CauchyProduct>` might be applied. In the case of two power series we get: if
+$\displaystyle\sum_{n=0}^{\infty}a_n(x-c)^n$ and $\displaystyle\sum_{n=0}^{\infty}b_n(x-c)^n$ are two power series about $c$, then the Cauchy product of the two power series equals
 
 $$
-\left(\sum_{n=0}^{\infty}a_n(x-c)^n\right)\left(\sum_{n=0}^{\infty}b_n(x-c)^n\right)=\sum_{n=0}^{\infty}c_n(x-c)^n\quad\text{with}\quad c_n=\sum_{k=0}^na_kb_{n-k}.
+\sum_{n=0}^{\infty}c_n(x-c)^n\quad\text{with}\quad c_n=\sum_{k=0}^na_kb_{n-k}.
 $$
 
 ::::::{prf:example}
 :label: Ex:Series:CauchyProduct1
 
-Consider the geometric series $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}$ for $|x|<1$. Then differentiation leads to
+Consider the geometric series $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$ for $|x|<1$. Then differentiation leads to
 
 $$
 \frac{1}{(1-x)^2}=\sum_{n=1}^{\infty}nx^{n-1},\quad |x|<1.
 $$
 
-Using the Cauchy product we obtain
+Alternatively, using the Cauchy product we obtain
 
 $$
-\frac{1}{(1-x)^2}=\frac{1}{1-x}\cdot\frac{1}{1-x}=\left(\sum_{i=0}^{\infty}x^i\right)\left(\sum_{j=0}^{\infty}x^j\right)=\sum_{n=0}^{\infty}c_nx^n,
+\frac{1}{(1-x)^2}=\frac{1}{1-x}\cdot\frac{1}{1-x}=\sum_{n=0}^{\infty}c_nx^n,
 $$
 
-with $c_n=\displaystyle\sum_{k=0}^n1=n+1$. Now we have found that
+with $c_n=\displaystyle\sum_{k=0}^n1=n+1$. Note that
 
 $$
 \sum_{n=0}^{\infty}(n+1)x^n=\sum_{n=1}^{\infty}nx^{n-1}.
@@ -656,10 +674,10 @@ $$
 Then the Cauchy product implies that
 
 $$
-\frac{1}{(1-x)^3}=\frac{1}{1-x}\cdot\frac{1}{(1-x)^2}=\left(\sum_{n=0}^{\infty}x^n\right)\left(\sum_{n=0}^{\infty}(n+1)x^n\right)=\sum_{n=0}^{\infty}c_nx^n
+\frac{1}{(1-x)^3}=\frac{1}{1-x}\cdot\frac{1}{(1-x)^2}=\sum_{n=0}^{\infty}c_nx^n
 $$
 
-with $c_n=\displaystyle\sum_{k=0}^n1\cdot(k+1)=\sum_{k=1}^{n+1}k=\tfrac{1}{2}(n+1)(n+2)$. Hence we have
+with $c_n=\displaystyle\sum_{k=0}^n1\cdot(k+1)=\sum_{k=1}^{n+1}k=\frac{1}{2}(n+1)(n+2)$. Hence we have
 
 $$
 \frac{1}{(1-x)^3}=\frac{1}{2}\sum_{n=0}^{\infty}(n+1)(n+2)x^n.
@@ -673,10 +691,14 @@ $$
 
 ::::::
 
+Sometimes, a function might be defined by its power series representation only. Then, properties of the power series representation can be used to find properties of the function.
+
+An example of such a function is the so-called *Bessel function*.
+
 ::::::{prf:example} Bessel functions
 :label: Ex:Series:Bessel
 
-Consider the vibrating drumhead shown in {numref}`Fig:PowerSeries:Bessel`. The shape of the vibrating drumhead can be described by a so-called Bessel function, which is defined in terms of a power series.
+Consider the vibrating drumhead shown in {numref}`Fig:PowerSeries:Bessel`. The shape of the vibrating drumhead can be described partly by a so-called Bessel function, which is defined in terms of a power series.
 
 :::{figure} Images/bessel.gif
 :width: 50%
@@ -691,9 +713,9 @@ Source: https://en.wikipedia.org/wiki/Vibrations_of_a_circular_membrane.
 Replace {numref}`Fig:PowerSeries:Bessel` by our own applet, or our own animation, or improve the referencing using MetaData.
 :::
 
-The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) introduced these functions when solving Kepler's equation for describing planetary motion. Later, these Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course,  the shape of a vibrating drumhead.
+The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) introduced these kind of functions when solving Kepler's equation for describing planetary motion. Later, these Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course, the shape of a vibrating drumhead.
 
-The Bessel function $J_0(x)$ of the first kind of order $0$ is defined by: 
+The **Bessel function** $J_0(x)$ of the first kind of order $0$ is defined by: 
 
 $$
 J_0(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n}}{2^{2n}(n!)^2}.
@@ -701,19 +723,42 @@ $$
 
 Note that this is a power series in $x$ which is convergent for $x=0$. For $x\neq0$ we might apply the ratio test: let $a_n=\displaystyle\frac{(-1)^nx^{2n}}{2^{2n}(n!)^2}$, then we have:
 
-$$ 
-\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\lim\limits_{n\to\infty}\left|\frac{(-1)^{n+1}x^{2n+2}}{2^{2n+2}((n+1)!)^2}\cdot\frac{2^{2n}(n!)^2}{(-1)^nx^{2n}}\right|
-=\lim\limits_{n\to\infty}\frac{x^2}{4(n+1)^2}=0. 
+$$
+\begin{align*} 
+\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|&=\lim\limits_{n\to\infty}\left|\frac{(-1)^{n+1}x^{2n+2}}{2^{2n+2}((n+1)!)^2}\cdot\frac{2^{2n}(n!)^2}{(-1)^nx^{2n}}\right|\\
+&=\lim\limits_{n\to\infty}\frac{x^2}{4(n+1)^2}\\
+&=0.
+\end{align*} 
 $$ 
  
 Hence, the series converges for all $x\neq0$ as well. We conclude that the power series converges for all $x\in\mathbb{R}$ (the radius of convergence is $R=\infty$). This implies that the domain of the Bessel function $J_0(x)$, the interval of convergence of the series, is $(-\infty,\infty)=\mathbb{R}$.
+
+Using {prf:ref}`Thm:Series:DifferentiationIntegration` we obtain for all $x\in\mathbb{R}$
+
+$$
+\begin{align*}
+J_0'(x)&=\sum_{n=1}^{\infty}\frac{(-1)^n(2n)x^{2n-1}}{2^{2n}(n!)^2}\\
+&=\sum_{n=1}^{\infty}\frac{(-1)^nx^{2n-1}}{2^{2n-1}n!(n-1)!}\\
+&=\sum_{n=0}^{\infty}\frac{(-1)^{n+1}x^{2n+1}}{2^{2n+1}(n+1)!n!}\\
+&=-J_1(x),
+\end{align*}
+$$
+
+where
+
+$$
+J_1(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2^{2n+1}(n+1)!n!}
+$$
+
+denotes the Bessel function of the first kind of order $1$.
+
+:::{todo}
+Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
+:::
+
 ::::::
 
 ## Grasple exercises
-
-:::{todo}
-Select exercises from Grasple and add them in {numref}`Sec:Series:PowerSeries`.
-:::
 
 ::::{grasple}
 :iframeclass: dark-light
@@ -897,6 +942,15 @@ Select exercises from Grasple and add them in {numref}`Sec:Series:PowerSeries`.
 
 :::{grasple}
 :iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/0f1edfce-044a-4bac-a189-d2fa692ed5a7?id=141332
+:label: Grasple:141332
+:dropdown:
+:description: Find the sum of the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)3^n}$.
+
+::::
+
+:::{grasple}
+:iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/9e7b7b55-d459-48e9-801f-476413a6609f?id=65562
 :label: Grasple:65562
 :dropdown:
@@ -910,5 +964,23 @@ Select exercises from Grasple and add them in {numref}`Sec:Series:PowerSeries`.
 :label: Grasple:135083
 :dropdown:
 :description: Use differentiation to find the sum of several series.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/c5b5899e-c874-4baa-8642-ae4963c8b228?id=141335
+:label: Grasple:141335
+:dropdown:
+:description: Find the sum of the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(3n+1)8^n}$.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/66254aa7-3c51-446e-adcc-98c4090dac0a?id=141339
+:label: Grasple:141339
+:dropdown:
+:description: Find the sums of the series $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)(n+1)3^n}$ and $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)(n+1)}$.
 
 ::::
