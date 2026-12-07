@@ -62,11 +62,11 @@ The functions $f_1,\ldots,f_n$ are known as the **components** of the pairing $\
 ::::::
 
 :::{note}
-Since the pairing $\left\langle f_1,\ldots,f_n\right\rangle$ has codomain $\mathbb{R}^n$, it is a different type of function than what we have studied before. 
+Since the pairing $\left\langle f_1,\ldots,f_n\right\rangle$ has codomain $\mathbb{R}^n$, it is a different type of function than what we have studied mostly. 
 
-If $f_1,\ldots,f_n$ are single-variable functions, then we call this pairing a **vector function** or **vector-valued function**. Vector functions will be studied in more detail in {numref}`Section:Curves3d`.
+If $f_1,\ldots,f_n$ are single-variable functions, then we call this pairing a **vector function** or **vector-valued function**. We have seen vector functions in {numref}`Sec:Curves:Functions`.
 
-If $f_1,\ldots,f_n$ are functions of $n$ variables, then we call this pairing a **vector field** on $\mathbb{R}^n$. Vector fields will be studied in more detail in {numref}`Chapter:VectorCalculusIntro`.
+If $f_1,\ldots,f_n$ are functions of $n$ variables, then we call this pairing a **vector field** on $\mathbb{R}^n$. Vector fields will be studied in more detail in {numref}`Section:VectorFields`.
 :::
 
 Since the output of a pairing of $n$ functions is an element of $\mathbb{R}^n$, we can use this as an input for a function of $n$ variables. Specifically, if $f_1,\ldots,f_n$ are all functions of $m$ variables that are defined on some domain $D\subset\mathbb{R}^m$ and $g$ is a function of $n$ variables, then the composition
@@ -156,7 +156,7 @@ Consider the function $f(x,y)=x^5-y^3$. We will, step by step, manipulate the fu
 
 - Then we perform a stretching in the positive $z$-direction by a factor $3$ to obtain the graph given by $z=3\left(-(x-1)^5+8y^3\right)=-3(x-1)^5+24y^3$.
 
-- Finally, we perform a shift in the positive $z$-direction to obtain the graph given by $z=-3(x-1)^5+24y^3+4$.
+- Finally, we perform a shift in the positive $z$-direction of size $4$ to obtain the graph given by $z=-3(x-1)^5+24y^3+4$.
 
 That is, we obtain the graph of the function $g(x,y)=-3(x-1)^5+24y^3+4$.
 
@@ -238,7 +238,7 @@ $$
  f(x,-y,z)=x(-y)z^2+x^2z^4=-xyz^2+x^2z^4.
 $$
 
-In addition, it is even in $z$ on $\mathbb{R}^3$, as we have
+On the other hand, it is even in $z$ on $\mathbb{R}^3$, as we have
 
 $$
  f(x,y,-z)=xy(-z)^2+x^2(-z)^4=xyz^2+x^2z^4=f(x,y,z).
