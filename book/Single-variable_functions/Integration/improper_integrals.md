@@ -192,11 +192,13 @@ $$
 
 Hence, we have
 
+$$
 \begin{align*}
 \int_{-\infty}^{\infty}\frac{dx}{1+x^2} &= \int_{-\infty}^c\frac{dx}{1+x^2}+\int_c^{\infty}\frac{dx}{1+x^2}\\
 &= \arctan(c)+\frac{1}{2}\pi+\frac{1}{2}\pi-\arctan(c)\\
 &= \pi.
 \end{align*}
+$$
 
 Note that the value of the integral does not depend on the choice of $c$. So, we could have chosen $c=0$ for simplicity.
 
