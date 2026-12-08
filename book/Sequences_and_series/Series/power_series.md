@@ -10,14 +10,12 @@ Instead of interpreting $r$ as a real constant, we could see it as a variable. I
 
 In {numref}`Fig:PowerSeries:Introduction` we have plotted the function $f(x)=\dfrac{1}{1-x}$ and the partial sums $s_N(x)=\displaystyle\sum_{n=0}^N x^n$ of the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ for $N=3$. As you can see in the figure, the function $f$ and the partial sum $s_3$ are close to each other for $x$ close to $0$, but they are not close to each other for $x$ close to $2$, for instance.
 
-:::{figure} Images/PowerSeriesIntroduction.png
+:::{applet}
+:url: calculus\power_series\power_series_of_f1
 :name: Fig:PowerSeries:Introduction
+:class: dark-light
 
-The function $f(x)=\dfrac{1}{1-x}$ and the partial sum $s_N(x)$ of the power series $\displaystyle\sum_{n=0}^{\infty}x^n$. You can change the value of $N$ to see how the partial sums change when $N$ increases.
-:::
-
-:::{todo}
-Replace {numref}`Fig:PowerSeries:Introduction` by an applet where the user can change the value of $N$ to see how the partial sums change when $N$ increases.
+The function $f(x)=\dfrac{1}{1-x}$ and the partial sum $s_N(x)$ of the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ with $N=3$ initially. You can change the value of $N$ to see how the partial sums change when $N$ increases.
 :::
 
 Now, in the figure increase the value of $N$ yourself to see how the partial sums change when $N$ increases. You should see that the partial sums get closer to the function $f$ between $-1$ and $1$, but they do not get closer to $f$ outside the interval $(-1,1)$. This behaviour is something special and is the subject of this section.
@@ -369,14 +367,12 @@ which is valid for $\left|-\dfrac{x}{5}\right|<1$ or equivalently for $|x|<5$. T
 
 In {prf:ref}`Ex:Series:PowerSeriesFunctions1` we have found a power series representation of $\dfrac{1}{5+x}$ which is valid for $-5<x<-3$, and in {prf:ref}`Ex:Series:PowerSeriesFunctions2` we have found a power series representation of $\dfrac{1}{5+x}$ which is valid for $-5<x<5$. In {numref}`Fig:PowerSeries:PowerSeriesFunctions` we have plotted the function $\dfrac{1}{5+x}$ and the partial sums of the two power series representations for $N=3$. In the figure you can increase the value of $N$ yourself to see how the partial sums change when $N$ increases.
 
-:::{figure} Images/PowerSeriesFunctions.png
+:::{applet}
+:url: calculus\power_series\power_series_of_f2
 :name: Fig:PowerSeries:PowerSeriesFunctions
+:class: dark-light
 
 The function $\dfrac{1}{5+x}$ and the partial sums of the two power series representations from {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2`. You can change the value of $N$ to see how the partial sums change when $N$ increases.
-:::
-
-:::{todo}
-Replace {numref}`Fig:PowerSeries:PowerSeriesFunctions` by an applet where the user can change the value of $N$ to see how the partial sums change when $N$ increases.
 :::
 
 :::{note}
@@ -757,6 +753,31 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :::
 
 ::::::
+
+:::{question}
+:type: short-answer
+:variant: blocks
+:admonition:
+:class: question
+:showanswer:
+
+Consider the function $f$ defined by
+
+$$
+f(x)=\sum_{n=1}^{\infty}\frac{(x-3)^n}{n^2\,2^n}.
+$$
+---
+M[\lbrack 1,5\rbrack] What is the interval of convergence of the power series for $f$?
+= The radius of convergence is $R=2$ and the series converges at both endpoints, so the interval of convergence is $[1,5]$.
+> First find the radius of convergence, for instance with the Ratio Test. Then check separately whether the series converges at each of the two endpoints.
+M[2] Now consider the power series for $f'$, obtained by term-by-term differentiation. What is its radius of convergence?
+= Term-by-term differentiation does not change the radius of convergence, so it is still $R=2$.
+> Have another look at {prf:ref}`Thm:Series:DifferentiationIntegration`. What does it say about the radius of convergence of the differentiated series?
+M[5] At which endpoint does the series for $f$ converge, while the series for $f'$ diverges? Give the value of $x$.
+= At $x=5$ the series for $f'$ becomes $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2n}$, which is a multiple of the harmonic series and therefore diverges. At $x=1$ it becomes an alternating series that still converges.
+> Write down the series for $f'$ and substitute each endpoint of the interval of convergence of $f$. Which tests can you use for the resulting series?
+---
+:::
 
 ## Grasple exercises
 
