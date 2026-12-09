@@ -45,7 +45,7 @@ $$
 \sum_{n=0}^{\infty}c_n(x-a)^n=c_0+c_1(x-a)+c_2(x-a)^2+\cdots
 $$
  
-is called a **power series in $x-a$** or a **power series centered at $x=a$** or a **power series about $a$**.
+is called a **power series in $x-a$** or a **power series centred at $x=a$** or a **power series about $a$**.
 ::::::
 
 ::::::{prf:example}
@@ -164,9 +164,9 @@ If there are values of $x$ for which the series diverges, then there exists a ma
 This proves the theorem.
 ::::::
 
-In {prf:ref}`Ex:Series:GeometricSeries` we have seen that the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is absolutely convergent for $|x|<1$ and divergent for $|x|\geq1$. Unsurprisingly, this even holds if $x$ is a complex number. In that case the condition $|x|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $0$ and radius $1$. In {prf:ref}`Ex:Series:PowerSeries1` we have seen that the power series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ is absolutely convergent for $|x-2|<1$ and divergent for $|x-2|>1$. The condition $|x-2|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $2$ and radius $1$.
+In {prf:ref}`Ex:Series:GeometricSeries` we have seen that the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is absolutely convergent for $|x|<1$ and divergent for $|x|\geq1$. Unsurprisingly, this even holds if $x$ is a complex number. In that case the condition $|x|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with centre $0$ and radius $1$. In {prf:ref}`Ex:Series:PowerSeries1` we have seen that the power series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ is absolutely convergent for $|x-2|<1$ and divergent for $|x-2|>1$. The condition $|x-2|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with centre $2$ and radius $1$.
 
-In general, the condition for convergence of a power series[^endpoints] can be written as $|x-a|<R$, which defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $a$ and radius $R$. Because of this link with circles in the complex plane, the number $R$ is called the *radius of convergence* of the power series. The interval containing all $x\in\mathbb{R}$ for which the series converges is called the *interval of convergence* of the power series:
+In general, the condition for convergence of a power series[^endpoints] can be written as $|x-a|<R$, which defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with centre $a$ and radius $R$. Because of this link with circles in the complex plane, the number $R$ is called the *radius of convergence* of the power series. The interval containing all $x\in\mathbb{R}$ for which the series converges is called the *interval of convergence* of the power series:
 
 [^endpoints]: Ignoring the behaviour at the endpoints.
 
@@ -380,7 +380,7 @@ Replace {numref}`Fig:PowerSeries:PowerSeriesFunctions` by an applet where the us
 :::
 
 :::{note}
-As we have seen in {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2` a function might have more than one power series representation. The center of the power series might be different and also the radius of convergence.
+As we have seen in {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2` a function might have more than one power series representation. The centre of the power series might be different and also the radius of convergence.
 :::
 
 ::::::{prf:example}
@@ -698,7 +698,11 @@ An example of such a function is the so-called *Bessel function*.
 ::::::{prf:example} Bessel functions
 :label: Ex:Series:Bessel
 
-Consider the vibrating drumhead shown in {numref}`Fig:PowerSeries:Bessel`. The shape of the vibrating drumhead can be described partly by a so-called Bessel function, which is defined in terms of a power series.
+Consider the vibrating drumhead shown in {numref}`Fig:PowerSeries:Bessel`. The shape of the vibrating drumhead can be described by a function in *polar coordinates*. See {numref}`Sec:CoordinateSystems:PolarCoordinates`. The value of the function then describes the (positive or negative) height of the drumhead with respect to its equilibrium position.
+
+The motion of the drumhead can be described by a so-called *partial differential equation*. In {numref}`Sec:PartialDerivatives` we will briefly discuss these. However, it turns out that the function of two variables can be expressed as two single-variable functions, one in the radial variable and one in the angular variable, both satisfying an *ordinary differential equation*.
+
+The single-variable function in the radial variable is a so-called *Bessel function*. In {numref}`Sec:ODE2:Series` we will see how we can find a series representation for a solution of the differential equation that it satisfies. It turns out that there is no closed-form expression for this function. Therefore, it can only be defined by a power series.
 
 :::{figure} Images/bessel.gif
 :width: 50%
@@ -758,6 +762,25 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 
 ::::::
 
+:::{note}
+Bessel functions naturally describe damped vibrations. Only in the special case of order $\pm\frac{1}{2}$ the Bessel function of the first kind can be expressed as a quotient of a trigonometric function and a root function:
+
+$$
+J_{1/2}(x)=\sqrt{\frac{2}{\pi x}}\sin(x)\quad\text{and}\quad J_{-1/2}(x)=\sqrt{\frac{2}{\pi x}}\cos(x).
+$$
+
+```{figure} Images/besselhalf.png
+---
+width: 75%
+name: The Bessel functions of the first kind of order $\pm\frac{1}{2}$
+align: center
+---
+The Bessel functions of the first kind of order $\pm\frac{1}{2}$.
+```
+
+See {numref}`Sec:ODE2:Series` for more details.
+:::
+
 ## Grasple exercises
 
 ::::{grasple}
@@ -765,7 +788,7 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :url: https://embed.grasple.com/exercises/300aabd4-eacd-4f76-8bf9-e88bfca969f6?id=65534
 :label: Grasple:65534
 :dropdown:
-:description: What is the center of the power series?
+:description: What is the centre of the power series?
 
 ::::
 
@@ -774,7 +797,7 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :url: https://embed.grasple.com/exercises/92b1f6b9-1d1f-4782-84d0-d89df49400d5?id=65533
 :label: Grasple:65533
 :dropdown:
-:description: What is the center of the power series?
+:description: What is the centre of the power series?
 
 ::::
 
@@ -783,7 +806,7 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :url: https://embed.grasple.com/exercises/25aeddd0-0af5-41e7-840c-e4ad43859ced?id=65518
 :label: Grasple:65518
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
@@ -792,7 +815,7 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :url: https://embed.grasple.com/exercises/73aeba96-c207-4c35-ad5d-e2a2a960381a?id=65525
 :label: Grasple:65525
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
@@ -801,7 +824,7 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :url: https://embed.grasple.com/exercises/87853ba6-e687-42e9-b61b-bc7fb0f91352?id=65522
 :label: Grasple:65522
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
@@ -810,7 +833,7 @@ Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
 :url: https://embed.grasple.com/exercises/e74750ad-0e4b-4705-b816-19dde5ee258d?id=65528
 :label: Grasple:65528
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
