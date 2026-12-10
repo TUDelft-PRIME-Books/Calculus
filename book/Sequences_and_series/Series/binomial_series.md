@@ -514,7 +514,7 @@ In order to see that the radius of convergence equals $R=1$ we apply the ratio t
 
 $$
 \begin{align*}
-\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|&=\lim\limits_{n\to\infty}\left|\binom{\alpha}{n+1}x^{n+1}\bigg/\binom{\alpha}{n}x^n\right|\\
+\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|&=\lim\limits_{n\to\infty}\left|\binom{\alpha}{n+1}x^{n+1}\Big/\binom{\alpha}{n}x^n\right|\\
 &=\lim\limits_{n\to\infty}\left|\frac{\alpha(\alpha-1)(\alpha-2)\cdots(\alpha-n+1)(\alpha-n)}{\alpha(\alpha-1)(\alpha-2)\cdots(\alpha-n+1)}\frac{n!}{(n+1)!}x\right|\\
 &=\lim\limits_{n\to\infty}\left|\frac{\alpha-n}{n+1}x\right|\\
 &=|x|.

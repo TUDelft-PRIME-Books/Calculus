@@ -241,7 +241,7 @@ $$
 s_N &= \sum_{n=1}^{N}\dfrac{1}{n^p} \\
 &> \sum_{n=1}^{N}\int_{n}^{n+1} \dfrac{1}{x^p}\,dx \\
 &= \int_{1}^{N+1} \dfrac{1}{x^p}\,dx \\
-&= \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^{N+1} \\
+&= \Big[\frac{1}{1-p}\frac{1}{x^{p-1}}\Big]_1^{N+1} \\
 &= \frac{1}{1-p}\frac{1}{(N+1)^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
 &= \frac{1}{1-p}\left(\frac{1}{(N+1)^{p-1}} - 1\right).
 \end{align*}
@@ -284,7 +284,7 @@ s_N &= \sum_{n=1}^N\frac{1}{n^p} \\
 &= \frac{1}{1^p} + \sum_{n=2}^{N}\frac{1}{n^p} \\
 &< 1 + \sum_{n=2}^N\int_{n-1}^n\frac{1}{x^p}dx \\
 &= 1 + \int_1^N\frac{1}{x^p}dx \\
-&= 1 + \bigg[\frac{1}{1-p}\frac{1}{x^{p-1}}\bigg]_1^N \\
+&= 1 + \Big[\frac{1}{1-p}\frac{1}{x^{p-1}}\Big]_1^N \\
 &= 1 + \frac{1}{1-p}\frac{1}{N^{p-1}} - \frac{1}{1-p}\frac{1}{1^{p-1}} \\
 &= 1 + \frac{1}{1-p}\left(\frac{1}{N^{p-1}} - 1\right).
 \end{align*}

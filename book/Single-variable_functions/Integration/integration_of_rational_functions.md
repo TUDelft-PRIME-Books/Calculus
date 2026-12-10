@@ -347,7 +347,7 @@ $$
 \begin{align*}
 \int_0^1\frac{1}{(1+x^2)^2}\,dx&=\int_0^{\frac{1}{4}\pi}\cos^2(t)\,dt \\
 &=\int_0^{\frac{1}{4}\pi}\frac{1}{2}(1+\cos(2t))\,dt\\
-&=\bigg[\frac{1}{2}t+\frac{1}{4}\sin(2t)\bigg]_0^{\frac{1}{4}\pi}\\
+&=\Big[\frac{1}{2}t+\frac{1}{4}\sin(2t)\Big]_0^{\frac{1}{4}\pi}\\
 &=\frac{1}{8}\pi+\frac{1}{4}.
 \end{align*}
 $$
@@ -386,7 +386,7 @@ $$
 \begin{align*}
 \int_1^{\sqrt{3}}\frac{dx}{(1+x^2)^3}&=\int_{\frac{1}{4}\pi}^{\frac{1}{3}\pi}\cos^4(t)\,dt\\
 &=\int_{\frac{1}{4}\pi}^{\frac{1}{3}\pi}\left(\frac{3}{8}+\frac{1}{2}\cos(2t)+\frac{1}{8}\cos(4t)\right)\,dt\\
-&=\bigg[\frac{3}{8}t+\frac{1}{4}\sin(2t)+\frac{1}{32}\sin(4t)\bigg]_{\frac{1}{4}\pi}^{\frac{1}{3}\pi}\\
+&=\Big[\frac{3}{8}t+\frac{1}{4}\sin(2t)+\frac{1}{32}\sin(4t)\Big]_{\frac{1}{4}\pi}^{\frac{1}{3}\pi}\\
 &=\frac{1}{8}\pi+\frac{1}{8}\sqrt{3}-\frac{1}{64}\sqrt{3}-\frac{3}{32}\pi-\frac{1}{4}\\
 &= \frac{1}{32}\pi + \frac{7}{64}\sqrt{3} - \frac{1}{4}.
 \end{align*}

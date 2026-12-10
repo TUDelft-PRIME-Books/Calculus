@@ -113,7 +113,7 @@ This function $\displaystyle\frac{1}{x\sqrt{x}}$ is continuous on $[1,\infty)$ a
 $$
 \begin{align*}
 \int_1^{\infty}\frac{dx}{x\sqrt{x}} &= \lim_{R\to\infty}\int_1^R\frac{dx}{x\sqrt{x}} \\
-&= \lim_{R\to\infty}\bigg[-\frac{2}{\sqrt{x}}\bigg]_1^R \\
+&= \lim_{R\to\infty}\Big[-\frac{2}{\sqrt{x}}\Big]_1^R \\
 &= \lim_{R\to\infty}\left(-\frac{2}{\sqrt{R}}+2\right) \\
 &= 2.
 \end{align*}
@@ -138,7 +138,7 @@ In this case we have another function that is continuous on $[1,\infty)$ and the
 $$
 \begin{align*}
 \int_1^{\infty}\frac{dx}{\sqrt{x}} &= \lim_{R\to\infty}\int_1^R\frac{dx}{\sqrt{x}} \\
-&= \lim_{R\to\infty}\bigg[2\sqrt{x}\bigg]_1^R \\
+&= \lim_{R\to\infty}\Big[2\sqrt{x}\Big]_1^R \\
 &= \lim_{R\to\infty}\left(2\sqrt{R}-2\right) \\
 \end{align*}
 $$
@@ -173,7 +173,7 @@ Now we have for the first integral
 $$
 \begin{align*}
 \int_{-\infty}^c\frac{dx}{1+x^2} &= \lim_{R\to-\infty}\int_R^c\frac{dx}{1+x^2} \\
-&= \lim_{R\to-\infty}\bigg[\arctan(x)\bigg]_R^c\\
+&= \lim_{R\to-\infty}\Big[\arctan(x)\Big]_R^c\\
 &= \lim_{R\to-\infty}\left(\arctan(c)-\arctan(R)\right) \\
 &=\arctan(c)+\frac{1}{2}\pi
 \end{align*}
@@ -184,7 +184,7 @@ and for the second integral
 $$
 \begin{align*}
 \int_c^{\infty}\frac{dx}{1+x^2}&=\lim_{R\to\infty}\int_c^R\frac{dx}{1+x^2}\\
-&=\lim_{R\to\infty}\bigg[\arctan(x)\bigg]_c^R\\
+&=\lim_{R\to\infty}\Big[\arctan(x)\Big]_c^R\\
 &=\lim_{R\to\infty}\left(\arctan(R)-\arctan(c)\right)\\
 &=\frac{1}{2}\pi-\arctan(c).
 \end{align*}
@@ -323,7 +323,7 @@ The function $\displaystyle\cos(x)$ on the interval $[0,\infty)$.
 $$
 \begin{align*}
 \int_0^{\infty}\cos(x)\,dx &= \lim_{R\to\infty}\int_0^R\cos(x)\,dx \\
-&= \lim_{R\to\infty}\bigg[\sin(x)\bigg]_0^R \\
+&= \lim_{R\to\infty}\Big[\sin(x)\Big]_0^R \\
 &=\lim_{R\to\infty}\sin(R).
 \end{align*}
 $$
@@ -335,10 +335,10 @@ This limit does not exist and is neither $\infty$ nor $-\infty$. In this case we
 ::::::{note}
 :name: Note:Integration:ImproperIntegralsNotation
 
-We will often use the short notation $\displaystyle\int_1^{\infty}\frac{dx}{x^2}=\bigg[-\frac{1}{x}\bigg]_1^{\infty}=1$. This means
+We will often use the short notation $\displaystyle\int_1^{\infty}\frac{dx}{x^2}=\Big[-\frac{1}{x}\Big]_1^{\infty}=1$. This means
 
 $$
-\int_1^{\infty}\frac{dx}{x^2}=\lim_{R\to\infty}\bigg[-\frac{1}{x}\bigg]_1^R=\lim_{R\to\infty}\left(-\frac{1}{R}+1\right)=1.
+\int_1^{\infty}\frac{dx}{x^2}=\lim_{R\to\infty}\Big[-\frac{1}{x}\Big]_1^R=\lim_{R\to\infty}\left(-\frac{1}{R}+1\right)=1.
 $$
 
 ::::::
@@ -435,7 +435,7 @@ Now we have
 $$
 \begin{align*}
 \int_{-1}^0\frac{dx}{x^2} &= \lim_{t\to 0^-}\int_{-1}^t\frac{dx}{x^2} \\
-&= \lim_{t\to0^-}\bigg[-\frac{1}{x}\bigg]_{-1}^t \\
+&= \lim_{t\to0^-}\Big[-\frac{1}{x}\Big]_{-1}^t \\
 &= \lim_{t\to 0^-}\left(-\frac{1}{t}-1\right) \\
 &= \infty.
 \end{align*}
@@ -446,7 +446,7 @@ At this point we can already conclude that the integral $\displaystyle\int_{-1}^
 $$
 \begin{align*}
 \int_0^1\frac{dx}{x^2} &= \lim_{t\to 0^+}\int_t^1\frac{dx}{x^2} \\
-&= \lim_{t\to 0^+}\bigg[-\frac{1}{x}\bigg]_t^1 \\
+&= \lim_{t\to 0^+}\Big[-\frac{1}{x}\Big]_t^1 \\
 &= \lim_{t\to 0^+}\left(-1+\frac{1}{t}\right) \\
 &= \infty.
 \end{align*}
@@ -466,7 +466,7 @@ $$
 The calculation
 
 $$
-\int_{-1}^1\frac{dx}{x^2}=-\frac{1}{x}\bigg|_{-1}^1=-1-1=-2
+\int_{-1}^1\frac{dx}{x^2}=-\frac{1}{x}\Big|_{-1}^1=-1-1=-2
 $$
 
 is clearly wrong! Note that the integrand is positive on $[-1,1]$. The evaluation is incorrect because the integrand is not continuous at $x=0$. So, the fundamental theorem of calculus does not apply.
@@ -496,7 +496,7 @@ with
 $$
 \begin{align*}
 \int_0^1\frac{dx}{x-1} &= \lim_{c\to 1^-}\int_0^c\frac{dx}{x-1} \\
-&= \lim_{c\to 1^-}\bigg[\ln|x-1|\bigg]_0^c \\
+&= \lim_{c\to 1^-}\Big[\ln|x-1|\Big]_0^c \\
 &= \lim_{c\to 1^-}\ln|c-1| \\
 &= -\infty
 \end{align*}
@@ -507,7 +507,7 @@ and
 $$
 \begin{align*}
 \int_1^3\frac{dx}{x-1} &= \lim_{c\to1^+}\int_c^3\frac{dx}{x-1} \\
-&= \lim_{c\to 1^+}\bigg[\ln|x-1|\bigg]_c^3 \\
+&= \lim_{c\to 1^+}\Big[\ln|x-1|\Big]_c^3 \\
 &= \lim_{c\to 1^+}\left(\ln(2)-\ln|c-1|\right) \\
 &= \infty.
 \end{align*}
@@ -529,7 +529,7 @@ $$
 and it is also incorrect to state that
 
 $$
-\int_0^3\frac{dx}{x-1}=\ln|x-1|\bigg|_0^3=\ln(2)-\ln(1)=\ln(2).
+\int_0^3\frac{dx}{x-1}=\ln|x-1|\Big|_0^3=\ln(2)-\ln(1)=\ln(2).
 $$
 
 Since the integrand is not continuous at $x=1$ the fundamental theorem does not apply.
@@ -561,7 +561,7 @@ Hence, we have
 
 $$
 \begin{align*}
-\int_0^1\ln(x)\,dx &= \lim_{t\to o^+}\bigg[x\ln(x)-x\bigg]_t^1 \\
+\int_0^1\ln(x)\,dx &= \lim_{t\to o^+}\Big[x\ln(x)-x\Big]_t^1 \\
 &= \lim_{t\to 0^+}\left(-1-t\ln(t)+t\right).
 \end{align*}
 $$
@@ -676,7 +676,7 @@ $$
 For $x\geq1$ we have $0\leq\dfrac{x}{1+x^3}\leq\dfrac{x}{x^3}=\dfrac{1}{x^2}$, and since
 
 $$
-\int_1^{\infty}\frac{dx}{x^2}=\bigg[-\frac{1}{x}\bigg]_1^{\infty}=1,
+\int_1^{\infty}\frac{dx}{x^2}=\Big[-\frac{1}{x}\Big]_1^{\infty}=1,
 $$
 
 we obtain that the second integral is *convergent* and that 
@@ -721,7 +721,7 @@ $$
 For $x\geq1$ we have $x^2\geq x$, so $-x^2\leq-x$ and $0<e^{-x^2}\leq e^{-x}$. Thus
 
 $$
-0<\int_1^{\infty}e^{-x^2}\,dx\leq\int_1^{\infty}e^{-x}\,dx=\bigg[-e^{-x}\bigg]_1^{\infty}=e^{-1}.
+0<\int_1^{\infty}e^{-x^2}\,dx\leq\int_1^{\infty}e^{-x}\,dx=\Big[-e^{-x}\Big]_1^{\infty}=e^{-1}.
 $$
 
 We conclude that $\displaystyle\int_0^{\infty}e^{-x^2}\,dx$ is convergent and that
@@ -804,7 +804,7 @@ Using this relation to find an upper bound for $\displaystyle\int_{0}^{\infty}e^
 
 $$
 \int_0^{\infty}e^{-x^2}\,dx \leq \int_0^{\infty}e^{bx+\frac{1}{4}b^2}\,dx
-= \bigg[\frac{1}{b}e^{bx+\frac14b^2}\bigg]_{0}^{\infty}
+= \Big[\frac{1}{b}e^{bx+\frac14b^2}\Big]_{0}^{\infty}
 = \left\{\begin{array}{rcl}
 -\frac{1}{b}e^{\frac14b^2} & \text{for} & b<0, \\
 \infty & \text{for} & b>0. \\
@@ -868,7 +868,7 @@ Consider $\displaystyle\int_1^{\infty}\frac{2+\cos(x)}{x}\,dx$.
 Note that $-1\leq\cos(x)\leq1$ and therefore $1\leq2+\cos(x)\leq3$. This implies that
 
 $$
-\frac{2+\cos(x)}{x}\geq\frac{1}{x}\quad\text{and}\quad\int_1^{\infty}\frac{dx}{x}=\ln(x)\bigg|_1^{\infty}=\infty.
+\frac{2+\cos(x)}{x}\geq\frac{1}{x}\quad\text{and}\quad\int_1^{\infty}\frac{dx}{x}=\ln(x)\Big|_1^{\infty}=\infty.
 $$
 
 This implies that $\displaystyle\int_1^{\infty}\frac{2+\cos(x)}{x}\,dx$ is divergent.
@@ -890,7 +890,7 @@ Consider $\displaystyle\int_1^{\infty}\frac{1+e^{-x}}{\sqrt{x}}\,dx$.
 Note that $1+e^{-x}>1$ and
 
 $$
-\int_1^{\infty}\frac{dx}{\sqrt{x}}=2\sqrt{x}\bigg|_1^{\infty}=\infty.
+\int_1^{\infty}\frac{dx}{\sqrt{x}}=2\sqrt{x}\Big|_1^{\infty}=\infty.
 $$
 
 We conclude that $\displaystyle\int_1^{\infty}\frac{1+e^{-x}}{\sqrt{x}}\,dx$ is divergent.
@@ -936,7 +936,7 @@ For $0<a<\infty$ we have
 1. For $p\neq1$ we have
 
    $$
-   \int_a^{\infty}\frac{dx}{x^p}=\lim_{R\to\infty}\int_a^R\frac{dx}{x^p}=\lim_{R\to\infty}\bigg[\frac{x^{1-p}}{1-p}\bigg]_a^R=\lim_{R\to\infty}\left(\frac{R^{1-p}}{1-p}-\frac{a^{1-p}}{1-p}\right).
+   \int_a^{\infty}\frac{dx}{x^p}=\lim_{R\to\infty}\int_a^R\frac{dx}{x^p}=\lim_{R\to\infty}\Big[\frac{x^{1-p}}{1-p}\Big]_a^R=\lim_{R\to\infty}\left(\frac{R^{1-p}}{1-p}-\frac{a^{1-p}}{1-p}\right).
    $$
 
    This limit exists if $1-p<0$ (then: $\displaystyle\lim_{R\to\infty}\frac{R^{1-p}}{1-p}=0$) and $\displaystyle\lim_{R\to\infty}\frac{R^{1-p}}{1-p}$ equals $\infty$ if $1-p>0$.
@@ -952,7 +952,7 @@ For $0<a<\infty$ we have
 1. For $p\neq1$ we have
    
    $$
-   \int_0^a\frac{dx}{x^p}=\lim_{c\to 0^+}\int_c^a\frac{dx}{x^p}=\lim_{c\to 0^+}\bigg[\frac{x^{1-p}}{1-p}\bigg]_c^a=\lim_{c\to 0^+}\left(\frac{a^{1-p}}{1-p}-\frac{c^{1-p}}{1-p}\right).
+   \int_0^a\frac{dx}{x^p}=\lim_{c\to 0^+}\int_c^a\frac{dx}{x^p}=\lim_{c\to 0^+}\Big[\frac{x^{1-p}}{1-p}\Big]_c^a=\lim_{c\to 0^+}\left(\frac{a^{1-p}}{1-p}-\frac{c^{1-p}}{1-p}\right).
    $$
 
    This limit exists if $1-p>0$ (then: $\displaystyle\lim_{c\to 0^+}\frac{c^{1-p}}{1-p}=0$) and $\displaystyle\lim_{c\to 0^+}\frac{c^{1-p}}{1-p}$ equals $-\infty$ if $1-p<0$.
@@ -975,7 +975,7 @@ For $0<a<\infty$ we have
    Using the definition, we have
    
    $$
-   \int_1^{\infty}\frac{dx}{x^2}=\lim_{R\to\infty}\int_1^R\frac{dx}{x^2}=\lim_{R\to\infty}\bigg[-\frac{1}{x}\bigg]_1^R=\lim_{R\to\infty}\left(-\frac{1}{R}+1\right)=1.
+   \int_1^{\infty}\frac{dx}{x^2}=\lim_{R\to\infty}\int_1^R\frac{dx}{x^2}=\lim_{R\to\infty}\Big[-\frac{1}{x}\Big]_1^R=\lim_{R\to\infty}\left(-\frac{1}{R}+1\right)=1.
    $$
 
 2. The integral $\displaystyle\int_1^{\infty}\frac{dx}{x}$ is divergent since it is a $p$-integral with $p=1\leq1$.
@@ -983,7 +983,7 @@ For $0<a<\infty$ we have
    Using the definition, we have
 
    $$
-   \int_1^{\infty}\frac{dx}{x}=\lim_{R\to\infty}\int_1^R\frac{dx}{x}=\lim_{R\to\infty}\bigg[\ln(x)\bigg]_1^R=\lim_{R\to\infty}\ln(R)=\infty.
+   \int_1^{\infty}\frac{dx}{x}=\lim_{R\to\infty}\int_1^R\frac{dx}{x}=\lim_{R\to\infty}\Big[\ln(x)\Big]_1^R=\lim_{R\to\infty}\ln(R)=\infty.
    $$
 
 ::::::
@@ -1059,7 +1059,7 @@ We consider four cases:
 $$
 \begin{align*}
    \int_0^1t^{x-1}e^{-t}\,dt &\geq \int_0^1t^{x-1}e^{-1}\,dt \\
-   &= \lim_{s\rightarrow0^+}\bigg[\frac{t^{x}}{x}e^{-1}\bigg]_s^1 \\
+   &= \lim_{s\rightarrow0^+}\Big[\frac{t^{x}}{x}e^{-1}\Big]_s^1 \\
    &= \lim_{s\rightarrow0^+}\frac{1}{x}e^{-1}\left(1-s^{x}\right)\\
    &= \infty.
    \end{align*}
@@ -1072,7 +1072,7 @@ $$
 $$
    \begin{align*}
    \int_0^1t^{-1}e^{-t}\,dt &\geq \int_0^1t^{-1}e^{-1}\,dt \\
-   &= \lim_{s\rightarrow0^+}\bigg[\ln(t)e^{-1}\bigg]_s^1 \\
+   &= \lim_{s\rightarrow0^+}\Big[\ln(t)e^{-1}\Big]_s^1 \\
    &= \lim_{s\rightarrow0^+}e^{-1}\left(0-\ln(s)\right)\\
    &= \infty.
    \end{align*}
@@ -1085,7 +1085,7 @@ $$
 $$
 \begin{align*}
    \int_0^1t^{x-1}e^{-t}\,dt &\leq \int_0^1t^{x-1}\,dt \\
-   &= \lim_{s\rightarrow0^+}\bigg[\frac{t^{x}}{x}\bigg]_s^1 \\
+   &= \lim_{s\rightarrow0^+}\Big[\frac{t^{x}}{x}\Big]_s^1 \\
    &= \lim_{s\rightarrow0^+}\frac{1}{x}\left(1-s^{x}\right)\\
    &= \frac{1}{x}.
    \end{align*}
@@ -1098,7 +1098,7 @@ $$
 $$
 \begin{align*}
    \int_0^1t^{x-1}e^{-t}\,dt &\leq \int_0^1t^{x-1}\,dt \\
-   &= \bigg[\frac{t^{x}}{x}\bigg]_0^1 \\
+   &= \Big[\frac{t^{x}}{x}\Big]_0^1 \\
    &= \frac{1}{x}\left(1- 0\right)\\
    &= \frac{1}{x}.
    \end{align*}
@@ -1121,7 +1121,7 @@ Now we turn to the second part $\displaystyle\int_1^\infty t^{x-1}e^{-t}\,dt$ an
 $$
 \begin{align*}
    \int_1^\infty t^{x-1}e^{-t}\,dt &\leq \int_1^\infty e^{-t}\,dt \\
-   &= \lim_{R\rightarrow\infty}\bigg[-e^{-t}\bigg]_0^R \\
+   &= \lim_{R\rightarrow\infty}\Big[-e^{-t}\Big]_0^R \\
    &= \lim_{s\rightarrow0^+}\left(-e^{-R}+1\right)\\
    &= 1.
    \end{align*}
@@ -1149,8 +1149,8 @@ $$
 \begin{align*}
    \int_N^\infty t^{x-1}e^{-t}\,dt &\leq \int_N^\infty e^{at}e^{-t}\,dt \\
    &= \lim_{R\rightarrow\infty}\int_N^R e^{(a-1)t}\,dt \\
-   &= \lim_{R\rightarrow\infty}\bigg[\frac{1}{a-1}e^{(a-1)t}\bigg]_N^R \\
-   &= \lim_{R\rightarrow\infty}\frac{1}{a-1}\bigg(e^{(a-1)R}-e^{(a-1)N}\bigg).
+   &= \lim_{R\rightarrow\infty}\Big[\frac{1}{a-1}e^{(a-1)t}\Big]_N^R \\
+   &= \lim_{R\rightarrow\infty}\frac{1}{a-1}\Big(e^{(a-1)R}-e^{(a-1)N}\Big).
    \end{align*}
 $$
 
@@ -1183,7 +1183,7 @@ Using integration by parts we obtain for $x>0$
 $$
 \begin{align*}
 \Gamma(x+1)&=\int_0^{\infty}t^xe^{-t}\,dt\\
-&=\bigg[-t^xe^{-t}\bigg]_{t=0}^{\infty}+\int_0^{\infty}e^{-t}\,xt^{x-1}\,dt\\
+&=\Big[-t^xe^{-t}\Big]_{t=0}^{\infty}+\int_0^{\infty}e^{-t}\,xt^{x-1}\,dt\\
 &=0+x\int_0^{\infty}t^{x-1}e^{-t}\,dt\\
 &=x\,\Gamma(x).
 \end{align*}
@@ -1205,7 +1205,7 @@ $$
 ::::::{admonition} Proof of {prf:ref}`Cor:Integration:GammaFunctionFactorial`
 :class: tudproof
 
-Note that $\Gamma(1)=\displaystyle\int_0^{\infty}e^{-t}\,dt=-e^{-t}\bigg|_0^{\infty}=1$.
+Note that $\Gamma(1)=\displaystyle\int_0^{\infty}e^{-t}\,dt=-e^{-t}\Big|_0^{\infty}=1$.
 
 Then, using {prf:ref}`Thm:Integration:GammaFunctionRelation`, we have $\Gamma(2)=1\cdot\Gamma(1)=1$, $\Gamma(3)=2\cdot\Gamma(2)=2\cdot1=2$, $\Gamma(4)=3\cdot\Gamma(3)=3\cdot2=6$, and so on.
 

@@ -273,7 +273,7 @@ $$
 We can easily evaluate the last integral:
 
 $$
-\int_1^{N+1}\frac{1}{x}\,dx=\bigg[\ln(x)\bigg]_1^{N+1}=\ln(N+1).
+\int_1^{N+1}\frac{1}{x}\,dx=\Big[\ln(x)\Big]_1^{N+1}=\ln(N+1).
 $$
 
 This means that
@@ -537,7 +537,7 @@ t_N &= \sum_{n=1}^N\frac{1}{n^2} \\
 &= 1+\sum_{n=2}^N\frac{1}{n^2} \\
 &< 1+\sum_{n=2}^N\int_{n-1}^{n}\frac{1}{x^2}\,dx \\
 &= 1+\int_1^N\frac{1}{x^2}\,dx \\
-&= 1+\bigg[-\frac{1}{x}\bigg]_1^N \\
+&= 1+\Big[-\frac{1}{x}\Big]_1^N \\
 &= 1+\left(-\frac{1}{N}+1\right) \\
 &= 2-\frac{1}{N} \\
 &< 2.

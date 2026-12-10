@@ -475,7 +475,7 @@ The even function $|x|$ and its integral on $[-a,a]$.
 Inspection of the graph shows that the area above the $x$-axis and to the left of the $y$-axis equals the area above the $x$-axis and right of the $y$-axis. Because both areas are taken with a positive sign in {prf:ref}`Def:Integration:DefiniteGeneral`, we find
 
 $$
-\int_{-a}^a|x|\,dx=2\int_0^ax\,dx=x^2\bigg|_0^a=a^2.
+\int_{-a}^a|x|\,dx=2\int_0^ax\,dx=x^2\Big|_0^a=a^2.
 $$
 
 ::::::
