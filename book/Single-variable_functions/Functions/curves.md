@@ -6,7 +6,7 @@
 
 ## Introduction
 
-In {numref}`Subsec:Functions1dGraphs` we saw that the circle with radius $1$, centered around the origin, i.e. the unit circle, cannot be the graph of a function. Indeed, the circle fails the vertical line test ({prf:ref}`Thm:Functions1var:VerticalLineTest`). Still, it is useful to find an equation describing the circle. Because the unit circle is not the graph of a function, this equation can never be of the form $y=f(x)$, but maybe some other type of equation will do. The circle is defined as the set of all points $(x,y)$ which have distance $1$ (the radius of the circle) to the origin (the center of the circle). The distance of any point $(x,y)$ to $(0,0)$ can, using the Pythagorean theorem ({prf:ref}`Thm:Trigonometry:Pythagoras`), be computed as $\sqrt{x^2+y^2}$. So all points on the circle must satisfy the equation $\sqrt{x^2+y^2}=1$, which we can simplify, by squaring, to the equation $x^2+y^2=1^2=1$. Conversely, any point $(x,y)$ that satisfies $x^2+y^2=1$ has distance $1$ to the origin, so it must lie on the circle. As such, the equation $x^2+y^2=1$ gives a precise description of the circle. We call such an equation an **implicit equation** for $x$ and $y$. It is called implicit, because knowing the value of, say, $x$ does not allow us to directly find the corresponding value(s) of $y$ or vice-versa. By contrast, an **explicit equation** is an equation of the form $y=f(x)$ or $x=g(y)$, where knowing the value of one variable directly determines the value of the other variable (though not necessarily the other way around). The equation $x^2+y^2=1$ can be turned into the explicit equations $y=\sqrt{1-x^2}$ and $y=-\sqrt{1-x^2}$, which describe, respectively, the upper and lower halves of the unit circle.
+In {numref}`Subsec:Functions1dGraphs` we saw that the circle with radius $1$, centered around the origin, i.e. the unit circle, cannot be the graph of a function. Indeed, the circle fails the vertical line test ({prf:ref}`Thm:Functions1var:VerticalLineTest`). Still, it is useful to find an equation describing the circle. Because the unit circle is not the graph of a function, this equation can never be of the form $y=f(x)$, but maybe some other type of equation will do. The circle is defined as the set of all points $(x,y)$ which have distance $1$ (the radius of the circle) to the origin (the centre of the circle). The distance of any point $(x,y)$ to $(0,0)$ can, using the Pythagorean theorem ({prf:ref}`Thm:Trigonometry:Pythagoras`), be computed as $\sqrt{x^2+y^2}$. So all points on the circle must satisfy the equation $\sqrt{x^2+y^2}=1$, which we can simplify, by squaring, to the equation $x^2+y^2=1^2=1$. Conversely, any point $(x,y)$ that satisfies $x^2+y^2=1$ has distance $1$ to the origin, so it must lie on the circle. As such, the equation $x^2+y^2=1$ gives a precise description of the circle. We call such an equation an **implicit equation** for $x$ and $y$. It is called implicit, because knowing the value of, say, $x$ does not allow us to directly find the corresponding value(s) of $y$ or vice-versa. By contrast, an **explicit equation** is an equation of the form $y=f(x)$ or $x=g(y)$, where knowing the value of one variable directly determines the value of the other variable (though not necessarily the other way around). The equation $x^2+y^2=1$ can be turned into the explicit equations $y=\sqrt{1-x^2}$ and $y=-\sqrt{1-x^2}$, which describe, respectively, the upper and lower halves of the unit circle.
 
 :::{applet}
 :url: calculus/curves_in_R%5E2/vertical_line_test_for_the_unit_circle
@@ -122,9 +122,9 @@ Now, we give a geometrical description of these objects and then we try to find 
 
 An **ellipse** is a curve in $\mathbb{R}^2$ surrounding two points, called the **focal points** of the ellipse, such that for all points on the curve, the sum of the distances to the two focal points is a constant $2a$ that is greater than the distance between the focal points. A **circle** is an ellipse for which the two focal points coincide.
 
-The midpoint of the line segment joining the two focal points is called the **center** of the ellipse. In case the ellipse is not a circle, the line through the focal points is called the **major axis** of the ellipse, while the line perpendicular to the major axis is called the **minor axis** of the ellipse. The intersection points of the major axis with the ellipse are called the **vertices** of the ellipse, while the intersection points of the minor axis with the ellipse are called the **co-vertices**.
+The midpoint of the line segment joining the two focal points is called the **centre** of the ellipse. In case the ellipse is not a circle, the line through the focal points is called the **major axis** of the ellipse, while the line perpendicular to the major axis is called the **minor axis** of the ellipse. The intersection points of the major axis with the ellipse are called the **vertices** of the ellipse, while the intersection points of the minor axis with the ellipse are called the **co-vertices**.
 
-If $c$ denotes the distance from any focal point to the center, the number $e=\frac{c}{a}$ is called the **eccentricity** of the ellipse.
+If $c$ denotes the distance from any focal point to the centre, the number $e=\frac{c}{a}$ is called the **eccentricity** of the ellipse.
 ::::::
 
 :::{applet}
@@ -132,15 +132,15 @@ If $c$ denotes the distance from any focal point to the center, the number $e=\f
 :name: Fig:Curves:Ellipse
 :class: dark-light
 
-An ellipse with focal points $F_1$ and $F_2$ such that for each point $A$ on the ellipse the sum of the distances to $F_1$ and $F_2$ is $\operatorname{dist}(V_1,V_2)<\operatorname{dist}(F_1,F_2)$. The center $C$ is also shown, as are the vertices $V_1$ and $V_2$ and the co-vertices $W_1$ and $W_2$ of the ellipse.
+An ellipse with focal points $F_1$ and $F_2$ such that for each point $A$ on the ellipse the sum of the distances to $F_1$ and $F_2$ is $\operatorname{dist}(V_1,V_2)<\operatorname{dist}(F_1,F_2)$. The centre $C$ is also shown, as are the vertices $V_1$ and $V_2$ and the co-vertices $W_1$ and $W_2$ of the ellipse.
 :::
 
-In order to find an equation for an ellipse, we will, for convenience, first assume that the center of the ellipse is the origin and that the major axis is either the $x$-axis or $y$-axis. In that case we obtain the following result.
+In order to find an equation for an ellipse, we will, for convenience, first assume that the centre of the ellipse is the origin and that the major axis is either the $x$-axis or $y$-axis. In that case we obtain the following result.
 
 ::::::{prf:theorem} 
 :label: Thm:Curves:Ellipse
 
-Let $a>0$ and $b>0$ and consider an ellipse of which the vertices and co-vertices are $(a,0)$, $(-a,0)$, $(0,b)$ and $(0,-b)$ (so that the center of the ellipse is at the origin). Let $c\geq 0$ be the distance between the focal points.
+Let $a>0$ and $b>0$ and consider an ellipse of which the vertices and co-vertices are $(a,0)$, $(-a,0)$, $(0,b)$ and $(0,-b)$ (so that the centre of the ellipse is at the origin). Let $c\geq 0$ be the distance between the focal points.
 
 - If $a>b$, the major axis is the $x$-axis and we have $b^2=a^2-c^2$.
 - If $a<b$, the major axis is the $y$-axis and we have $a^2=b^2-c^2$.
@@ -220,7 +220,7 @@ $$
 ::::::{prf:corollary} 
 :label: Cor:Curves:Ellipse
 
-Let $a>0$ and $b>0$ and consider an ellipse of which the vertices and co-vertices are $(x_0+a,y_0)$, $(x_0-a,y_0)$, $(x_0,y_0+b)$ and $(x_0,y_0-b)$ (so that the center of the ellipse is at the point $(x_0,y_0)$ and the axes are the lines $x=x_0$ and $y=y_0$). Then the ellipse is described by the equation
+Let $a>0$ and $b>0$ and consider an ellipse of which the vertices and co-vertices are $(x_0+a,y_0)$, $(x_0-a,y_0)$, $(x_0,y_0+b)$ and $(x_0,y_0-b)$ (so that the centre of the ellipse is at the point $(x_0,y_0)$ and the axes are the lines $x=x_0$ and $y=y_0$). Then the ellipse is described by the equation
 
 $$
  \frac{\left(x-x_0\right)^2}{a^2}+\frac{\left(y-y_0\right)^2}{b^2}=1.
@@ -256,7 +256,7 @@ What is the eccentricity of a circle with radius $a$?
 [x] $0$.
 > That is correct. A circle is a special case of an ellipse in which the two foci coincide at the centre. Since the distance from the centre to a focus is $c=0$ the eccentricity is $e=\dfrac{c}{a}={0}{a}=0$.
 [ ] Undefined.
-> Does a circle have foci? And a center? And a (co-)vertices?
+> Does a circle have foci? And a centre? And a (co-)vertices?
 [ ] $\infty$.
 > You probable used the formula $e=\dfrac{a}{c}$. Is that the correct formula?
 [ ] $1$.
@@ -270,7 +270,7 @@ What is the eccentricity of a circle with radius $a$?
 ::::::{prf:example} 
 :label: Example:Curves:Ellipse
 
-Consider the ellipse with vertices $(-1,2)$ and $(-1,8)$ and co-vertices $(-3,5)$ and $(1,5)$. Then the major axis of the ellipse is the line $x=-1$, while the minor axis is the line $y=5$. As such, the center of the ellipse is the intersection of these axes, which is the point $(-1,5)$. The distance from the center to the vertices is $3$, while the distance from the center to the co-vertices is $2$. According to {prf:ref}`Cor:Curves:Ellipse`, the ellipse is defined by the equation
+Consider the ellipse with vertices $(-1,2)$ and $(-1,8)$ and co-vertices $(-3,5)$ and $(1,5)$. Then the major axis of the ellipse is the line $x=-1$, while the minor axis is the line $y=5$. As such, the centre of the ellipse is the intersection of these axes, which is the point $(-1,5)$. The distance from the centre to the vertices is $3$, while the distance from the centre to the co-vertices is $2$. According to {prf:ref}`Cor:Curves:Ellipse`, the ellipse is defined by the equation
 
 $$
  \frac{\left(x-(-1)\right)^2}{2^2}+\frac{\left(y-5\right)^2}{3^2}=1,
@@ -330,9 +330,9 @@ If you drag the diamond to the right part of the hyperbola, the distance between
 
 A **hyperbola** is a curve in $\mathbb{R}^2$ such that there are two points, called the **focal points** of the hyperbola, such that for all points on the curve, the absolute difference of the distances to the two focal points is a constant $2a$. 
 
-The midpoint of the line segment joining the two focal points is called the **center** of the hyperbola. The line through the focal points is called the **major axis** of the hyperbola. The intersection points of the major axis with the hyperbola are called the **vertices** of the hyperbola. The line through the center perpendicular to the major axis is called the **minor axis** of the hyperbola.
+The midpoint of the line segment joining the two focal points is called the **centre** of the hyperbola. The line through the focal points is called the **major axis** of the hyperbola. The intersection points of the major axis with the hyperbola are called the **vertices** of the hyperbola. The line through the centre perpendicular to the major axis is called the **minor axis** of the hyperbola.
 
-If $c$ denotes the distance from any focal point to the center, the number $e=\frac{c}{a}$ is called the **eccentricity** of the hyperbola.
+If $c$ denotes the distance from any focal point to the centre, the number $e=\frac{c}{a}$ is called the **eccentricity** of the hyperbola.
 ::::::
 
 :::{applet}
@@ -340,15 +340,15 @@ If $c$ denotes the distance from any focal point to the center, the number $e=\f
 :name: Fig:Curves:Hyperbola
 :class: dark-light
 
-A hyperbola with focal points $F_1$ and $F_2$ such that for each point $A$ on the hyperbola the absolute difference between the distances to $F_1$ and $F_2$ is $\operatorname{dist}(V_1,V_2)>\operatorname{dist}(F_1,F_2)$. The center $C$ and the vertices $V_1$ and $V_2$ of the hyperbola are also shown.
+A hyperbola with focal points $F_1$ and $F_2$ such that for each point $A$ on the hyperbola the absolute difference between the distances to $F_1$ and $F_2$ is $\operatorname{dist}(V_1,V_2)>\operatorname{dist}(F_1,F_2)$. The centre $C$ and the vertices $V_1$ and $V_2$ of the hyperbola are also shown.
 :::
 
-In order to find an equation for a hyperbola, we will first assume, for convenience, that the center of the hyperbola is the origin and that the major axis is the $x$-axis. In that case we obtain the following result.
+In order to find an equation for a hyperbola, we will first assume, for convenience, that the centre of the hyperbola is the origin and that the major axis is the $x$-axis. In that case we obtain the following result.
 
 ::::::{prf:theorem} 
 :label: Thm:Curves:Hyperbola
 
-Let $0<a<c$ and consider a hyperbola of which the vertices are $(a,0)$ and $(-a,0)$ and the focal points are $(c,0)$ and $(-c,0)$ (so that the center of the hyperbola is at the origin and the major axis is the $x$-axis). Then the hyperbola is described by the equation
+Let $0<a<c$ and consider a hyperbola of which the vertices are $(a,0)$ and $(-a,0)$ and the focal points are $(c,0)$ and $(-c,0)$ (so that the centre of the hyperbola is at the origin and the major axis is the $x$-axis). Then the hyperbola is described by the equation
 
 $$
  \frac{x^2}{a^2}-\frac{y^2}{b^2}=1,
@@ -416,13 +416,13 @@ $$
 
 Let $0<a<c$ and write $b^2=c^2-a^2$. 
 
-Consider a hyperbola of which the vertices are $(x_0-a,y_0)$ and $(x_0+a,y_0)$ and the focal points are $(x_0-c,y_0)$ and $(x_0+c,y_0)$ (so that the center of the hyperbola is at the point $(x_0,y_0)$ and the major axis is the line $y=y_0$). Then the hyperbola is described by the equation
+Consider a hyperbola of which the vertices are $(x_0-a,y_0)$ and $(x_0+a,y_0)$ and the focal points are $(x_0-c,y_0)$ and $(x_0+c,y_0)$ (so that the centre of the hyperbola is at the point $(x_0,y_0)$ and the major axis is the line $y=y_0$). Then the hyperbola is described by the equation
 
 $$
  \frac{\left(x-x_0\right)^2}{a^2}-\frac{\left(y-y_0\right)^2}{b^2}=1.
 $$
 
-Similarly, the hyperbola of which the vertices are $(x_0,y_0-a)$ and $(x_0,y_0+a)$ and the focal points are $(x_0,y_0-c)$ and $(x_0,y_0+c)$ (so that the center of the hyperbola is at the point $(x_0,y_0)$ and the major axis is the line $x=x_0$) is described by the equation
+Similarly, the hyperbola of which the vertices are $(x_0,y_0-a)$ and $(x_0,y_0+a)$ and the focal points are $(x_0,y_0-c)$ and $(x_0,y_0+c)$ (so that the centre of the hyperbola is at the point $(x_0,y_0)$ and the major axis is the line $x=x_0$) is described by the equation
 
 $$
  \frac{\left(y-y_0\right)^2}{a^2}-\frac{\left(x-x_0\right)^2}{b^2}=1.
@@ -464,7 +464,7 @@ $$
 ::::::{prf:example} 
 :label: Ex:Curves:Hyperbola1
 
-Consider the hyperbola with vertices $(0,0)$ and $(4,0)$ and focal points $(-1,0)$ and $(5,0)$. Since the vertices both lie on the $x$-axis, the $x$-axis is the major axis of this hyperbola. In addition, the center of the hyperbola is the midpoint of the line segment joining the vertices, so the midpoint must be $(2,0)$. The distance from the center to the vertices is $2$ and the distance from the center to the focal points is $3$. As such, according to {prf:ref}`Cor:Curves:Hyperbola` an equation for the hyperbola is given by
+Consider the hyperbola with vertices $(0,0)$ and $(4,0)$ and focal points $(-1,0)$ and $(5,0)$. Since the vertices both lie on the $x$-axis, the $x$-axis is the major axis of this hyperbola. In addition, the centre of the hyperbola is the midpoint of the line segment joining the vertices, so the midpoint must be $(2,0)$. The distance from the centre to the vertices is $2$ and the distance from the centre to the focal points is $3$. As such, according to {prf:ref}`Cor:Curves:Hyperbola` an equation for the hyperbola is given by
 
 $$
  \frac{(x-2)^2}{2^2}-\frac{(y-0)^2}{3^2-2^2}=1,

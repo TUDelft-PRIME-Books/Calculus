@@ -342,7 +342,7 @@ As long as all the demanded derivatives of $f$ at $a$ exist, we can find a Taylo
 ::::{prf:definition} 
 :label: Def:ApproximatingFunctions:TaylorPolynomials
 
-The **Taylor polynomial $T_n$ of order $n$ of $f$ with center $a$** is given by 
+The **Taylor polynomial $T_n$ of order $n$ of $f$ with centre $a$** is given by 
 
 :::{math} 
 :label: Eq:ApproximatingFunctions:Tn
@@ -365,7 +365,7 @@ $$
 T_n(x)=\sum_{k=0}^n \frac{f^{(k)}(a)}{k!}(x-a)^k.
 $$
 
-For example, the Taylor polynomial of order $3$ of $f$ with center $a$ is equal to
+For example, the Taylor polynomial of order $3$ of $f$ with centre $a$ is equal to
 
 $$
 T_3(x)=\sum_{k=0}^3 \frac{f^{(k)}(a)}{k!}(x-a)^k = f(a)+f'(a)(x-a)+\frac{f''(a)}{2}(x-a)^2+\frac{f^{(3)}(a)}{6}(x-a)^3.
@@ -677,7 +677,7 @@ These inequalities can also be visualised as in {numref}`Fig:ApproximatingFuncti
 :class: dark-light
 
 Visualisation of Taylor’s inequality for $f(x)=\cos(x)+\sin(x)$, with initially $n=1$, $M=2$ and $D=[-\pi,\pi]$. \
-You can change the left and right bound of $D$, the value of $M$, the value of $n$ and the center of the Taylor polynomial. \
+You can change the left and right bound of $D$, the value of $M$, the value of $n$ and the centre of the Taylor polynomial. \
 If $M$ is such that Taylor's inequality holds for the selected $D$ and $n$, the region indicated by Taylor's inequality is solid green, otherwise it is dashed red.
 :::
 

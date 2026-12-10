@@ -161,7 +161,7 @@ Then we define:
 
 ::::::
 
-If we take the point $P(x,y)$ on the **unit circle** (the circle with the origin as center and radius $r=1$, see {numref}`Fig:Trigonometry:UnitCircle`), we have $x=\cos(\theta)$ and $y=\sin(\theta)$.
+If we take the point $P(x,y)$ on the **unit circle** (the circle with the origin as centre and radius $r=1$, see {numref}`Fig:Trigonometry:UnitCircle`), we have $x=\cos(\theta)$ and $y=\sin(\theta)$.
 
 :::{applet}
 :url: calculus/trigonometry/trigonometric_ratios_and_the_unit_circle
@@ -234,7 +234,7 @@ Before we proceed with properties of the sine, the cosine and the tangent we dea
 
 ## Thales's theorem
 
-Let $AB$ be any *diameter* of a circle with center $M$, id est, $A$ and $B$ lie on the circle and $M$ lies on the line segment from $A$ to $B$ as shown in {numref}`Fig:Trigonometry:Thales`. Let $C$ be an arbitrary point on the circle not equal to $A$ or $B$.
+Let $AB$ be any *diameter* of a circle with centre $M$, id est, $A$ and $B$ lie on the circle and $M$ lies on the line segment from $A$ to $B$ as shown in {numref}`Fig:Trigonometry:Thales`. Let $C$ be an arbitrary point on the circle not equal to $A$ or $B$.
 
 :::{applet}
 :url: calculus/trigonometry/thales’s_theorem
@@ -275,7 +275,7 @@ This theorem also has a more general version:
 ::::::{prf:theorem} Inscribed angle theorem
 :label: Thm:Trigonometry:InscribedAngle 
 
-If $AB$ is a chord of a circle with center $M$ and $C$ is an any point on the circle lying on the same side of the chord $AB$ as $M$, then
+If $AB$ is a chord of a circle with centre $M$ and $C$ is an any point on the circle lying on the same side of the chord $AB$ as $M$, then
 
 $$
 \angle ACB = \frac12\angle AMB.
@@ -510,7 +510,7 @@ Now we consider the circumscribed circle of the triangle as shown next:
 Another illustration for the proof of the law of sines.
 :::
 
-Consider the line segment $BD$ with length $|BD|=2r$ through the center $M$ of the circumscribed circle of the triangle. According to {prf:ref}`Thales's theorem <Thm:Trigonometry:Thales>` the triangle $\triangle ABD$ then is a right-angled triangle. Since $C$ and $D$ are two points on the same circle, which are connected to the same chord $AB$, we have $\gamma=\delta$ by {prf:ref}`Thm:Trigonometry:InscribedAngle`. Then we have
+Consider the line segment $BD$ with length $|BD|=2r$ through the centre $M$ of the circumscribed circle of the triangle. According to {prf:ref}`Thales's theorem <Thm:Trigonometry:Thales>` the triangle $\triangle ABD$ then is a right-angled triangle. Since $C$ and $D$ are two points on the same circle, which are connected to the same chord $AB$, we have $\gamma=\delta$ by {prf:ref}`Thm:Trigonometry:InscribedAngle`. Then we have
 
 $$
 \sin(\gamma)=\sin(\delta)=\frac{c}{2r}\quad\Longleftrightarrow\quad\frac{c}{\sin(\gamma)}=2r.
@@ -550,7 +550,7 @@ This leads to the following table of standard values:
 :name: Tab:Trigonometry:StandardValues
 :header-rows: 2
 :align: center
-:class: mid-align center-align
+:class: mid-align centre-align
 
 * - $\theta$ (in radians)
   - $0$
@@ -632,7 +632,7 @@ It is important to memorise these standard values. It might be helpful to note t
 ```{list-table} Standard values of sine and cosine for angles in the first quadrant.
 :header-rows: 2
 :align: center
-:class: mid-align center-align
+:class: mid-align centre-align
 
 * - $\theta$ (in radians)
   - $0$

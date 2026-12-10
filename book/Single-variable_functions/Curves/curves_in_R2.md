@@ -286,7 +286,7 @@ We have studied ellipses in {numref}`Subsec:CurvesEllipses`. Here, we will study
 ::::::{prf:theorem} 
 :label: Thm:CurvesR2:EllipseParam
 
-Let $a>0$ and $b>0$ and consider an ellipse of which the vertices and co-vertices are $(x_0+a,y_0)$, $(x_0-a,y_0)$, $(x_0,y_0+b)$ and $(x_0,y_0-b)$ (so that the center of the ellipse is at the point $(x_0,y_0)$ and the axes are the lines $x=x_0$ and $y=y_0$). Then 
+Let $a>0$ and $b>0$ and consider an ellipse of which the vertices and co-vertices are $(x_0+a,y_0)$, $(x_0-a,y_0)$, $(x_0,y_0+b)$ and $(x_0,y_0-b)$ (so that the centre of the ellipse is at the point $(x_0,y_0)$ and the axes are the lines $x=x_0$ and $y=y_0$). Then 
 
 $$
  x(t)=x_0+a\cos(t),\qquad y(t)=y_0+b\sin(t),\qquad 0\leq t\leq 2\pi
@@ -328,7 +328,7 @@ Finally, we notice that for $0<t<\frac{\pi}{2}$ we have $y(t)=y_0+b\sin(t)>y_0$,
 
 Consider the parametrisation of an ellipse from {prf:ref}`Thm:CurvesR2:EllipseParam`. If the ellipse is actually a circle (i.e. when $a=b$, or, equivalently, $c=0$), the parameter $t$ can be interpreted as the angle between the positive $x$-axis and the line segment from the origin to the point $(x(t),y(t))$ measured counterclockwise, as usual. However, for ellipses that are not circles this is not the case. The French painter and mathematician  [Philippe de La Hire (1640-1718)](https://en.wikipedia.org/wiki/Philippe_de_La_Hire) discovered the following interpretation of the parameter $t$.
 
-See {numref}`Fig:CurvesR2:deLaHire`. In this figure we have drawn everything in the $(x-x_0,y-y_0)$-plane. Consider two circles with the same center as the ellipse with radius $b$ and $a$, respectively. If we draw the line segment which has angle $t$ with the positive $x-x_0$-axis, then this line segment crosses the first circle at the point $B:(x_0+b\cos(t),y_0+b\sin(t))$ and the second circle at the point $A:(x_0+a\cos(t),y_0+a\sin(t))$. Then the point $(x,y)=(x_0+a\cos(t),y_0+b\sin(t))$ on the ellipse is found by intersecting the line through $B$ parallel to the horizontal $x-x_0$-axis of the ellipse with the line through $A$ parallel to the vertical $y-y_0$-axis of the ellipse, see the figure below.
+See {numref}`Fig:CurvesR2:deLaHire`. In this figure we have drawn everything in the $(x-x_0,y-y_0)$-plane. Consider two circles with the same centre as the ellipse with radius $b$ and $a$, respectively. If we draw the line segment which has angle $t$ with the positive $x-x_0$-axis, then this line segment crosses the first circle at the point $B:(x_0+b\cos(t),y_0+b\sin(t))$ and the second circle at the point $A:(x_0+a\cos(t),y_0+a\sin(t))$. Then the point $(x,y)=(x_0+a\cos(t),y_0+b\sin(t))$ on the ellipse is found by intersecting the line through $B$ parallel to the horizontal $x-x_0$-axis of the ellipse with the line through $A$ parallel to the vertical $y-y_0$-axis of the ellipse, see the figure below.
 
 :::{applet}
 :url: calculus/curves_in_R%5E2/interpretation_by_de_la_Hire
@@ -396,7 +396,7 @@ A common parametrisation of a hyperbola uses the hyperbolic cosine and sine func
 ::::::{prf:theorem} 
 :label: Thm:Curves:HyperbolaParam
 
-Let $0<a<c$ and consider a hyperbola of which the vertices are $(x_0-a,y_0)$ and $(x_0+a,y_0)$ and the focal points are $(x_0-c,y_0)$ and $(x_0+c,y_0)$ (so that the center of the hyperbola is at the point $(x_0,y_0)$ and the major axis is the line $y=y_0$). Let $b=\sqrt{c^2-a^2}$. Then 
+Let $0<a<c$ and consider a hyperbola of which the vertices are $(x_0-a,y_0)$ and $(x_0+a,y_0)$ and the focal points are $(x_0-c,y_0)$ and $(x_0+c,y_0)$ (so that the centre of the hyperbola is at the point $(x_0,y_0)$ and the major axis is the line $y=y_0$). Let $b=\sqrt{c^2-a^2}$. Then 
 
 $$
  x(t)=x_0-a\cosh(t),\qquad y(t)=y_0+b\sinh(t),\qquad -\infty<t<\infty

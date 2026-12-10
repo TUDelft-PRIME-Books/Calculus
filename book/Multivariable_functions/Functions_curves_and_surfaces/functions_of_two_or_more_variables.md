@@ -351,7 +351,7 @@ $$
  (x+1)^2+y^2+(z-2)^2=9.
 $$
 
-This is the equation for a sphere with radius $\sqrt{9}=3$ and center $(-1,0,2)$. It is a common mistake to now think that the graph of $f$ is exactly this sphere. A reason why this is incorrect, is that a sphere can never be the graph of a function, as it fails {prf:ref}`Thm:Functionsmultivar:VerticalLineTest`. For instance, the line
+This is the equation for a sphere with radius $\sqrt{9}=3$ and centre $(-1,0,2)$. It is a common mistake to now think that the graph of $f$ is exactly this sphere. A reason why this is incorrect, is that a sphere can never be the graph of a function, as it fails {prf:ref}`Thm:Functionsmultivar:VerticalLineTest`. For instance, the line
 
 $$
 \begin{cases}x=-1,\\ y=0,\end{cases}

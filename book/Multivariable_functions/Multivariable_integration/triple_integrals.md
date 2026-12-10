@@ -8,7 +8,7 @@ In this section we cover:
 - Triple integrals: general regions
 - Multiple integrals: basic ideas
 - Improper triple integrals (discontinuous integrand)
-- Applications: total mass/charge, center of mass, moments of inertia,\ldots
+- Applications: total mass/charge, centre of mass, moments of inertia,\ldots
 - Applications as motivation and/or illustration of the use of multiple integrals.
 
 ## Introduction
@@ -435,7 +435,7 @@ $$
  
 are the **moments** of $E$ about the three coordinate planes $x=0$, $y=0$ and $z=0$, respectively.
 
-The **center of mass** of $E$ is located at the point $(\overline{x},\overline{y},\overline{z})$ with
+The **centre of mass** of $E$ is located at the point $(\overline{x},\overline{y},\overline{z})$ with
  
 $$
 \begin{align*}
@@ -446,7 +446,7 @@ $$
 
 where $m=\displaystyle\iiint\limits_E\rho(x,y,z)\,dV$ denotes the (total) mass of  $E$.
 
-If the mass density function $\rho(x,y,z)$ is constant, then the center of mass is called the **centroid** of the solid $E$.
+If the mass density function $\rho(x,y,z)$ is constant, then the centre of mass is called the **centroid** of the solid $E$.
 
 If $\rho(x,y,z)\geq0$ is a mass density function defined on a solid $E$ in $\mathbb{R}^3$, then the integrals
 
