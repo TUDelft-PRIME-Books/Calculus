@@ -6,9 +6,9 @@
 
 We have seen that Taylor polynomials, the partial sums of Taylor series, can be used to approximate a function $f(x)$ near a point $x=a$ as closely as is needed by taking the order large enough, provided we stay within the interval of convergence.
 
-If the function $f$ is however periodic, then approximating $f$ by (Taylor) polynomials might not be the best approach, since the Taylor polynomials are not periodic. Examples where periodic functions appear are abundant in physics and engineering, for instance in the description of waves, signal processes or heat flows. In these cases it is useful to decompose such functions in standard periodic functions.
+If the function $f$ is however periodic, then approximating $f$ by (Taylor) polynomials might not be the best approach, since the Taylor polynomials are not periodic. Examples where periodic functions appear are abundant in physics and engineering, for instance in the description of waves, signal processes or heat flows. In these cases it is useful to express such functions in standard periodic functions.
 
-We first focus on an important property of trigonometric functions, the orthogonality, and then we use this property to decompose periodic functions in so-called Fourier series.
+We first focus on an important property of trigonometric functions, the orthogonality, and then we use this property to express periodic functions in so-called Fourier series.
 
 ## Orthogonality of trigonometric functions
 
@@ -17,7 +17,7 @@ We repeat the definition of periodic functions from {numref}`Subsec:PropertiesFu
 :::{fetch} {prf:ref}`Def:PropertiesFunctions:Periodic`
 :::
 
-Now consider the functions $\displaystyle\cos\left(\frac{n\pi x}{L}\right)$ and $\displaystyle\sin\left(\frac{n\pi x}{L}\right)$ with $n$ a positive integer. These functions are all periodic with period $2L$. Moreover, they satisfy a remarkable property (compare with {numref}`Grasple:134494`):
+Now consider the functions $\displaystyle\cos\left(\frac{n\pi x}{L}\right)$ and $\displaystyle\sin\left(\frac{n\pi x}{L}\right)$ with $n$ a positive integer. These functions are all periodic with period $2L$. Their fundamental period is $\dfrac{2L}{n}$. Moreover, they satisfy a remarkable property (compare with {numref}`Grasple:134494`):
 
 ::::::{prf:theorem}
 :label: Thm:Series:Orthogonality
@@ -101,25 +101,11 @@ $$
 
 :::
 
-The property that the integrals of the products of these functions are zero when $m\neq n$ and are positive when $m=n$ is called the **orthogonality** of these functions. This is a very important property, which allows us to decompose periodic functions in terms of these trigonometric functions.
+The property that the integrals of the products of these functions are zero when $m\neq n$ and are positive when $m=n$ is called the **orthogonality** of these functions. This is a very important property, which allows us to express periodic functions in terms of these trigonometric functions.
 
-The formal definition of orthogonality for arbitrary functions is as follows:
+So, how can we use this orthogonality of the sine and cosine functions of {prf:ref}`Thm:Series:Orthogonality` to express periodic functions in terms of these trigonometric functions? And which of these sine and cosine functions functions do we need?
 
-::::::{prf:definition}
-:label: Def:Series:Orthogonality
-
-Let $f$ and $g$ be functions defined on an interval $(\alpha,\beta)$. The inner product of $f$ and $g$, denoted by $\langle f,g\rangle$, is defined as
-
-$$
-\langle f,g\rangle=\displaystyle\int_{\alpha}^{\beta}f(x)g(x)\,dx.
-$$
-
-If $\langle f,g\rangle=0$, then $f$ and $g$ are called **orthogonal**.
-::::::
-
-So how can we use this orthogonality of the sine and cosine functions of {prf:ref}`Thm:Series:Orthogonality` to decompose periodic functions in terms of these functions? And which of these sine and cosine functions functions do we need?
-
-To introduce the answer to that question, first note that we already have a cosine function or a sine function, or for that matter any linear combination of these functions with the same period, the decomposition is already given by the function itself, similar to how a Taylor series of a polynomial is already given by the polynomial itself.
+To introduce the answer to that question, first note that if we already have a cosine function or a sine function, or for that matter any linear combination of these functions with the same period, the decomposition is already given by the function itself, similar to how a Taylor series of a polynomial is already given by the polynomial itself.
 
 Things become harder when we add a constant to such a function. This is investigated in the following example.
 
@@ -211,7 +197,7 @@ The idea of writing a function as a linear combination of trigonometric function
 
 ## Definition of Fourier series
 
-We start with giving a formal definition of Fourier series:
+We start by giving a formal definition of Fourier series:
 
 ::::::{prf:definition} Fourier series
 :label: Def:Series:FourierSeries
@@ -224,9 +210,9 @@ $$
 with $L>0$ is called a **Fourier series**.
 ::::::
 
-Fourier series are named after the French mathematician [Jean-Baptiste Joseph Fourier (1768-1830)](https://en.wikipedia.org/wiki/Joseph_Fourier), who introduced this type of series in his work on the theory of heat.
+Fourier series are named after the French mathematician [Jean-Baptiste Joseph Fourier (1768-1830)](https://en.wikipedia.org/wiki/Joseph_Fourier), who introduced this type of series in his work on the theory of heat flow.
 
-Before we can use Fourier series to decompose periodic functions, we need to introduce the concept of bounded variation, which is a technical condition on the function $f$ that we want to decompose. We will not go into the details of this concept, but it is sufficient to know that piecewise-continuous functions are of bounded variation.
+Before we can use Fourier series to express periodic functions, we need to introduce the concept of bounded variation, which is a technical condition on the function $f$ that we want to decompose. We will not go into the details of this concept, but it is sufficient to know that piecewise-continuous functions are of bounded variation.
 
 :::{prf:definition}
 A function $f$ is called of **bounded variation** on an interval $[a,b]$ if there exists a number $M\geq 0$ such that for every partition $P=\{x_0,x_1,\ldots,x_n\}$ of the interval $[a,b]$ we have
