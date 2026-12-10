@@ -221,7 +221,7 @@ Let us consider an example.
 Consider the function $f$ defined by
 
 :::{math}
-:label: Eq:Series:FourierExample 1
+:label: Eq:Series:FourierExample1
 
 f(x) = \begin{cases}
 0, & -2 \leq x < 0, \\
