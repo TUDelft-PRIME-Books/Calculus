@@ -838,7 +838,7 @@ $$
  x^2+y^2=R^2,
 $$
 
-which describe circles with radius $R$ and center $(0,0)$. The goal is to find all curves that have the property that whenever it intersects one of these circles in $\mathcal{F}$, it does so orthogonally. For this we apply implicit differentiation (see {numref}`Subsec:ImplicitDiff`) to a circle in $\mathcal{F}$ to obtain
+which describe circles with radius $R$ and centre $(0,0)$. The goal is to find all curves that have the property that whenever it intersects one of these circles in $\mathcal{F}$, it does so orthogonally. For this we apply implicit differentiation (see {numref}`Subsec:ImplicitDiff`) to a circle in $\mathcal{F}$ to obtain
 
 $$
  2x+2y\frac{dy}{dx}=0,
