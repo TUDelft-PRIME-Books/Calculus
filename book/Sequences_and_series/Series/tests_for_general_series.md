@@ -343,8 +343,8 @@ The series $\displaystyle\sum a_n$ is convergent by the integral test. Using the
 $$
 \begin{align*}
 \int_0^{\infty}e^{-\sqrt{x}}\,dx&=\int_0^{\infty}e^{-t}\,2t\,dt\\
-&=-2te^{-t}\bigg|_0^{\infty}+2\int_0^{\infty}e^{-t}\,dt \\
-&=0-2e^{-t}\bigg|_0^{\infty}\\
+&=-2te^{-t}\Big|_0^{\infty}+2\int_0^{\infty}e^{-t}\,dt \\
+&=0-2e^{-t}\Big|_0^{\infty}\\
 &=2.
 \end{align*}
 $$

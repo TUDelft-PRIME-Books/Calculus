@@ -279,7 +279,7 @@ $$
 or
 
 $$
-\int_a^bf(x)\,dx=F(x)\bigg|_a^b=F(b)-F(a).
+\int_a^bf(x)\,dx=F(x)\Big|_a^b=F(b)-F(a).
 $$
 
 ::::::
@@ -301,7 +301,7 @@ The function $\sin(x)$ on the interval $[0,\pi]$.
 This is the same as calculating the area under one positive arc of the sine function, which is shown in the figure above, and this area is:
 
 $$
-\int_0^{\pi}\sin(x)\,dx=-\cos(x)\bigg|_0^{\pi}=-\cos(\pi)+\cos(0)=-(-1)+1=2.
+\int_0^{\pi}\sin(x)\,dx=-\cos(x)\Big|_0^{\pi}=-\cos(\pi)+\cos(0)=-(-1)+1=2.
 $$
 
 ::::::
@@ -312,7 +312,7 @@ $$
 Another example is the evaluation of the integral $\displaystyle\int_1^e\frac{1}{x}\,dx$:
 
 $$
-\int_1^e\frac{1}{x}\,dx=\ln(x)\bigg|_1^e=\ln(e)-\ln(1)=1-0=1.
+\int_1^e\frac{1}{x}\,dx=\ln(x)\Big|_1^e=\ln(e)-\ln(1)=1-0=1.
 $$
 
 ::::::
@@ -323,7 +323,7 @@ $$
 Integration of the function $\displaystyle f(x)=\frac{1}{1+x^2}$ from $0$ to $1$ gives:
 
 $$
-\int_0^1\frac{1}{1+x^2}\,dx=\arctan(x)\bigg|_0^1=\arctan(1)-\arctan(0)=\frac{1}{4}\pi-0=\frac{1}{4}\pi.
+\int_0^1\frac{1}{1+x^2}\,dx=\arctan(x)\Big|_0^1=\arctan(1)-\arctan(0)=\frac{1}{4}\pi-0=\frac{1}{4}\pi.
 $$
 
 ::::::
