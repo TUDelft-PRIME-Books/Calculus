@@ -256,7 +256,7 @@ $$
 \frac{f(x^-)+f(x^+)}{2},
 $$ 
 
-where $f(x^-)=\lim\limits_{t\to x^{-}}f(t)$ and $f(x^+)=\lim\limits_{t\to x^{+}}f(t)$.
+where $f(x^-)=\lim\limits_{t\to x^{-}}f(t)$ and $f(x^+)=\lim\limits_{t\to x^{+}}f(t)$, provided that both limits exist.
 
 At points $x$ where $f$ is continuous, we have $\lim\limits_{t\to x^{-}}f(t)=f(x)=\lim\limits_{t\to x^{+}}f(t)$, and therefore $\displaystyle\frac{f(x^-)+f(x^+)}{2}=f(x)$.
 ::::::
@@ -651,7 +651,7 @@ $$
 \frac{2}{3}+\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}\cos(n\pi x).
 $$
 
-The function $f$ is an example of a *full-wave rectified sine wave*, which is a function that looks like the absolute value of a sine wave. Even better, because the function $f$ is continuous on $\mathbb{R}$, the Gibbs phenomenon should not occur here and we can state that 
+The function $f$ is an example of a *full-wave rectified wave*, which is a function that looks like the absolute value of a wave. Even better, because the function $f$ is continuous on $\mathbb{R}$, the Gibbs phenomenon should not occur here and we can state that 
 
 $$
 f(x)=\frac{2}{3}+\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}\cos(n\pi x)\;\text{for all}\;x\in\mathbb{R}.
@@ -660,14 +660,14 @@ $$
 As you can see in {numref}`Fig:Series:RectifiedSineFourier`, where we have plotted some partial sums of the Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur.
 
 :::{figure} Images/fourier3.png
-:name: Fig:Series:RectifiedSineFourier
+:name: Fig:Series:RectifiedFourier
 :width: 50%
 
-A full-wave rectified sine wave.
+A full-wave rectified wave.
 :::
 
 :::{todo}
-Replace {numref}`Fig:Series:RectifiedSineFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
+Replace {numref}`Fig:Series:RectifiedFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
 :::
 
 For $x=0$ {prf:ref}`Fourier's convergence theorem <Thm:Series:FourierConvergence>` implies:
