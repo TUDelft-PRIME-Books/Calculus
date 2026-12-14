@@ -368,7 +368,7 @@ Inspecting the integrand we recognise $\dfrac{1}{x}$ as the derivative of $\ln(x
 If we set $u=\ln(x)$, then we have $du=\dfrac{1}{x}\,dx$. Furthermore, we have if $x=1$ then $u=\ln(1)=0$, and if $x=e$ then $u=\ln(e)=1$. Hence, we find that
 
 $$
-\int_1^e\frac{\ln(x)}{x}\,dx=\int_0^1u\,du=\frac{1}{2}u^2\bigg|_0^1=\frac{1}{2}.
+\int_1^e\frac{\ln(x)}{x}\,dx=\int_0^1u\,du=\frac{1}{2}u^2\Big|_0^1=\frac{1}{2}.
 $$
 
 {numref}`Fig:Integration:SubstitutionDefiniteIntegralExample1` illustrates the original integral on the bottom-left and the new integral on the bottom-right. Note that the area under the curve of the original integrand is equal to the area under the curve of the new integrand, which is exactly what we have proved in {prf:ref}`Thm:Integration:SubstitutionDefiniteIntegral`. The graph in the top shows the relation between the variable $x$ and the variable $u$.
@@ -393,7 +393,7 @@ $$
 \begin{align*}
 \int_{\frac{1}{4}}^1\frac{e^{\frac{1}{\sqrt{x}}}}{x\sqrt{x}}\,dx &= \int_2^1 e^u\left(-2\right)\,du \\
 &= \int_1^2 2e^u\,du \\
-&= 2e^u\bigg|_1^2 \\
+&= 2e^u\Big|_1^2 \\
 &= 2(e^2-e).
 \end{align*}
 $$

@@ -749,7 +749,7 @@ $$
 \int_0^{\frac{1}{2}\pi}\frac{dx}{1+\sin(x)} &= \int_0^1\frac{1}{1+\dfrac{2t}{1+t^2}}\cdot\frac{2\,dt}{1+t^2} \\
 &= \int_0^1\frac{2}{1+t^2+2t}\,dt \\
 &= \int_0^1\frac{2\,dt}{(1+t)^2}\\
-&=-\frac{2}{1+t}\bigg|_0^1 \\
+&=-\frac{2}{1+t}\Big|_0^1 \\
 &=-1+2 \\
 &=1.
 \end{align*}
@@ -767,7 +767,7 @@ $$
 &= \int_0^1\frac{1-t^2}{1+t^2+1-t^2}\cdot\frac{2}{1+t^2}\,dt\\
 &= \int_0^1\frac{1-t^2}{1+t^2}\,dt \\
 &= \int_0^1\frac{2-(1+t^2)}{1+t^2}\,dt\\
-&=\bigg[2\arctan(t)-t\bigg]_0^1 \\
+&=\Big[2\arctan(t)-t\Big]_0^1 \\
 &=\frac{1}{2}\pi-1.
 \end{align*}
 $$
@@ -787,7 +787,7 @@ $$
 &= \int_0^1\frac{2}{1+t^2+2t+1-t^2}\,dt\\
 &= \int_0^1\frac{2}{2+2t}\,dt\\
 &= \int_0^1\frac{dt}{1+t} \\
-&= \ln(1+t)\bigg|_0^1\\
+&= \ln(1+t)\Big|_0^1\\
 &=\ln(2).
 \end{align*}
 $$
@@ -806,7 +806,7 @@ $$
 \int_0^{\frac{1}{4}\pi}\frac{1}{\cos(t)}\,dt&=\int_0^{\sqrt{2}-1}\frac{1}{\dfrac{1-u^2}{1+u^2}}\cdot\frac{2\,du}{1+u^2}\\
 &=\int_0^{\sqrt{2}-1}\frac{2}{1-u^2}\,du\\
 &=\int_0^{\sqrt{2}-1}\left(\frac{1}{1+u}+\frac{1}{1-u}\right)\,du\\
-&=\bigg[\ln(1+u)-\ln(1-u)\bigg]_0^{\sqrt{2}-1}\\
+&=\Big[\ln(1+u)-\ln(1-u)\Big]_0^{\sqrt{2}-1}\\
 &=\ln(\sqrt{2})-\ln(2-\sqrt{2})\\
 &=\ln\left(\frac{\sqrt{2}}{2-\sqrt{2}}\right)\\
 &=\ln\left(\frac{\sqrt{2}}{2-\sqrt{2}}\cdot\frac{2+\sqrt{2}}{2+\sqrt{2}}\right)\\
