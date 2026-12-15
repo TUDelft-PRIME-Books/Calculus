@@ -687,38 +687,33 @@ $$
 
 ::::::
 
-Sometimes, a function might be defined by its power series representation. Then, properties of the power series representation can be used to find properties of the function.
-
-An example of such a function is the so-called *Bessel function*, which can be for example be related to vibrating drumheads.
-
 :::::{margin}
 ::::{figure} Images/Drumhead.png
 :name: Fig:PowerSeries:Drumhead
 
-A drumhead.
+A drum.
 ::::
 :::::
 
-Consider the drumhead in {numref}`Fig:PowerSeries:Drumhead`. If we would hit the drumhead with a drumstick, the membrane that is the drumhead will start vibrating, for example as shown in {numref}`Fig:PowerSeries:Bessel`.
+Sometimes, a function might be defined by its power series representation. Then, properties of the power series representation can be used to find properties of the function.
 
-:::{figure} Images/bessel.gif
-:width: 50%
-:name: Fig:PowerSeries:Bessel
-:align: center
+An example of such a function is a so-called _Bessel function_, which can be related to vibrating drumheads, for example.
+
+Consider the drum in {numref}`Fig:PowerSeries:Drumhead`. If we would hit the drum with a drumstick, the membrane that is the drumhead will start vibrating, for example as shown in {numref}`Fig:PowerSeries:VibratingDrumhead`.
+
+:::{applet}
+:url: calculus/power_series/vibrating_drumhead
+:name: Fig:PowerSeries:VibratingDrumhead
+:class: dark-light
 
 The motion of a vibrating drumhead.
-Source: https://en.wikipedia.org/wiki/Vibrations_of_a_circular_membrane.
 :::
 
-:::{todo}
-Replace {numref}`Fig:PowerSeries:Bessel` by our own applet, or our own animation, or improve the referencing using MetaData. Perhaps in sideline?
-:::
+The shape of the vibrating drumhead can be described by a function $u$ of _time_ and position, where *polar coordinates*, see {numref}`Sec:CoordinateSystems:PolarCoordinates`, are most commonly used to denote the position. The value $u(r,\theta,t)$ of the function $u$ then describes the (positive or negative) height of the drumhead with respect to its equilibrium position, i.e. in rest, at a position $(x,y)$ with polar coordinates $(r,\theta)$ and time $t$.
 
-The shape of the vibrating drumhead can be described by a function $u$ of _time_ and place, where in place *polar coordinates*, see {numref}`Sec:CoordinateSystems:PolarCoordinates`, are most commonly used. The value $u(r,\theta,t)$ of the function $u$ then describes the (positive or negative) height of the drumhead with respect to its equilibrium position, i.e. in rest, at polar coordinates $(r,\theta)$ and time $t$.
+The motion of the drumhead can be described by a so-called *partial differential equation* for the function $u$. In {numref}`Sec:PartialDerivatives` we will briefly discuss this. However, it turns out that the function of three variables can be expressed as linear combinations of products of three single-variable functions. Each product consists of one function in the radial variable $r$, one in the angular variable $\theta$ and one in the time variable $t$, all satisfying an *ordinary differential equation*.
 
-The motion of the drumhead can be described by a so-called *partial differential equation* for the function $u$. In {numref}`Sec:PartialDerivatives` we will briefly discuss these. However, it turns out that the function of three variables can be expressed as linear combinations of products of three single-variable functions. Each product consist of one function in the radial variable $r$, one in the angular variable $\theta$ and one in the time variable $t$, both satisfying an *ordinary differential equation*.
-
-The single-variable functions in $\theta$ and $t$ are given by homogeneous second-order linear ordinary differential equations with constant coefficients, which are treated in {numref}`Sec:ODE2:Homogeneous`. For now we ignore these functions, and focus on the radial function.
+The single-variable functions in $\theta$ and $t$ are given by homogeneous second-order linear ordinary differential equations with constant coefficients, which are treated in {numref}`Sec:ODE2:Homogeneous`. For now we ignore these functions, and focus on the function in the radial variable $r$.
 
 The single-variable function in the radial variable is a so-called *Bessel function*. In {numref}`Sec:ODE2:Series` we will see how we can find a series representation for a solution of the differential equation that it satisfies. It turns out that there is no closed-form expression for this function. It can, however, be defined by a power series.
 
@@ -767,16 +762,12 @@ $$
 
 {numref}`Fig:PowerSeries:BesselHalf` shows the graphs of $J_0(x)$ and $J_1(x)$.
 
-:::{figure} Images/besselhalf.png
-:width: 50%
-:name: Fig:PowerSeries:BesselHalf:old
-:align: center
+:::{applet}
+:url: calculus/power_series/Bessel_functions_0_and_1
+:name: Fig:PowerSeries:BesselHalf
+:class: dark-light
 
 The graphs of the functions $J_0(x)$, the Bessel function of the first kind of order $0$, and $J_1(x)$, the Bessel function of the first kind of order $1$.
-:::
-
-:::{todo}
-Replace {numref}`Fig:PowerSeries:BesselHalf:old` with an applet showing the graphs of both $J_0(x)$ and $J_1(x)$.
 :::
 
 ::::::
