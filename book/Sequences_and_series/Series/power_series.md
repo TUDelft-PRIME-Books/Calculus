@@ -43,7 +43,7 @@ $$
 \sum_{n=0}^{\infty}c_n(x-a)^n=c_0+c_1(x-a)+c_2(x-a)^2+\cdots
 $$
  
-is called a **power series in $x-a$** or a **power series centered at $x=a$** or a **power series about $a$**.
+is called a **power series in $x-a$** or a **power series centred at $x=a$** or a **power series about $a$**.
 ::::::
 
 ::::::{prf:example}
@@ -162,9 +162,9 @@ If there are values of $x$ for which the series diverges, then there exists a ma
 This proves the theorem.
 ::::::
 
-In {prf:ref}`Ex:Series:GeometricSeries` we have seen that the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is absolutely convergent for $|x|<1$ and divergent for $|x|\geq1$. Unsurprisingly, this even holds if $x$ is a complex number. In that case the condition $|x|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $0$ and radius $1$. In {prf:ref}`Ex:Series:PowerSeries1` we have seen that the power series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ is absolutely convergent for $|x-2|<1$ and divergent for $|x-2|>1$. The condition $|x-2|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $2$ and radius $1$.
+In {prf:ref}`Ex:Series:GeometricSeries` we have seen that the power series $\displaystyle\sum_{n=0}^{\infty}x^n$ is absolutely convergent for $|x|<1$ and divergent for $|x|\geq1$. Unsurprisingly, this even holds if $x$ is a complex number. In that case the condition $|x|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with centre $0$ and radius $1$. In {prf:ref}`Ex:Series:PowerSeries1` we have seen that the power series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}(x-2)^{n-1}$ is absolutely convergent for $|x-2|<1$ and divergent for $|x-2|>1$. The condition $|x-2|<1$ defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with centre $2$ and radius $1$.
 
-In general, the condition for convergence of a power series[^endpoints] can be written as $|x-a|<R$, which defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with center $a$ and radius $R$. Because of this link with circles in the complex plane, the number $R$ is called the *radius of convergence* of the power series. The interval containing all $x\in\mathbb{R}$ for which the series converges is called the *interval of convergence* of the power series:
+In general, the condition for convergence of a power series[^endpoints] can be written as $|x-a|<R$, which defines the inside of a circle (an open disk) in the complex plane $\mathbb{C}$ with centre $a$ and radius $R$. Because of this link with circles in the complex plane, the number $R$ is called the *radius of convergence* of the power series. The interval containing all $x\in\mathbb{R}$ for which the series converges is called the *interval of convergence* of the power series:
 
 [^endpoints]: Ignoring the behaviour at the endpoints.
 
@@ -376,7 +376,7 @@ The function $\dfrac{1}{5+x}$ and the partial sums of the two power series repre
 :::
 
 :::{note}
-As we have seen in {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2` a function might have more than one power series representation. The center of the power series might be different and also the radius of convergence.
+As we have seen in {prf:ref}`Ex:Series:PowerSeriesFunctions1` and {prf:ref}`Ex:Series:PowerSeriesFunctions2` a function might have more than one power series representation. The centre of the power series might be different and also the radius of convergence.
 :::
 
 ::::::{prf:example}
@@ -460,6 +460,8 @@ The radius of convergence of the power series representation of $f'(x)$ and $\di
 This is called **term-by-term differentiation** and **term-by-term integration**.
 
 We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analyis.
+
+We emphasise that if the radius of convergence $R>0$ is finite, the behaviour at the endpoints of the interval of convergence might be different after differentiation or integration.
 ::::::
 
 ::::::{prf:example}
@@ -508,7 +510,7 @@ Then, if the series converges at $x=a+R$, then $\displaystyle\sum_{n=0}^{\infty}
 ::::::{note}
 This is sometimes also called *Abel's continuity theorem*.
 
-We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analyis.
+We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analysis.
 ::::::
 
 ::::::{prf:example}
@@ -687,31 +689,40 @@ $$
 
 ::::::
 
-Sometimes, a function might be defined by its power series representation only. Then, properties of the power series representation can be used to find properties of the function.
+:::::{margin}
+::::{figure} Images/Drumhead.png
+:name: Fig:PowerSeries:Drumhead
 
-An example of such a function is the so-called *Bessel function*.
+A drum.
+::::
+:::::
 
-::::::{prf:example} Bessel functions
-:label: Ex:Series:Bessel
+Sometimes, a function might be defined by its power series representation. Then, properties of the power series representation can be used to find properties of the function.
 
-Consider the vibrating drumhead shown in {numref}`Fig:PowerSeries:Bessel`. The shape of the vibrating drumhead can be described partly by a so-called Bessel function, which is defined in terms of a power series.
+An example of such a function is a so-called _Bessel function_, which can be related to vibrating drumheads, for example.
 
-:::{figure} Images/bessel.gif
-:width: 50%
-:name: Fig:PowerSeries:Bessel
-:align: center
+Consider the drum in {numref}`Fig:PowerSeries:Drumhead`. If we would hit the drum with a drumstick, the membrane that is the drumhead will start vibrating, for example as shown in {numref}`Fig:PowerSeries:VibratingDrumhead`.
+
+:::{applet}
+:url: calculus/power_series/vibrating_drumhead
+:name: Fig:PowerSeries:VibratingDrumhead
+:class: dark-light
 
 The motion of a vibrating drumhead.
-Source: https://en.wikipedia.org/wiki/Vibrations_of_a_circular_membrane.
 :::
 
-:::{todo}
-Replace {numref}`Fig:PowerSeries:Bessel` by our own applet, or our own animation, or improve the referencing using MetaData.
-:::
+The shape of the vibrating drumhead can be described by a function $u$ of _time_ and position, where *polar coordinates*, see {numref}`Sec:CoordinateSystems:PolarCoordinates`, are most commonly used to denote the position. The value $u(r,\theta,t)$ of the function $u$ then describes the (positive or negative) height of the drumhead with respect to its equilibrium position, i.e. in rest, at a position $(x,y)$ with polar coordinates $(r,\theta)$ and time $t$.
 
-The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) introduced these kind of functions when solving Kepler's equation for describing planetary motion. Later, these Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course, the shape of a vibrating drumhead.
+The motion of the drumhead can be described by a so-called *partial differential equation* for the function $u$. In {numref}`Sec:PartialDerivatives` we will briefly discuss this. However, it turns out that the function of three variables can be expressed as linear combinations of products of three single-variable functions. Each product consists of one function in the radial variable $r$, one in the angular variable $\theta$ and one in the time variable $t$, all satisfying an *ordinary differential equation*.
 
-The **Bessel function** $J_0(x)$ of the first kind of order $0$ is defined by: 
+The single-variable functions in $\theta$ and $t$ are given by homogeneous second-order linear ordinary differential equations with constant coefficients, which are treated in {numref}`Sec:ODE2:Homogeneous`. For now we ignore these functions, and focus on the function in the radial variable $r$.
+
+The single-variable function in the radial variable is a so-called *Bessel function*. In {numref}`Sec:ODE2:Series` we will see how we can find a series representation for a solution of the differential equation that it satisfies. It turns out that there is no closed-form expression for this function. It can, however, be defined by a power series.
+
+::::::{prf:example}
+:label: Ex:Series:Bessel
+
+One of the most commonly used Bessel functions is the **Bessel function** $J_0(x)$ of the first kind of order $0$, which is defined by: 
 
 $$
 J_0(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n}}{2^{2n}(n!)^2}.
@@ -735,24 +746,37 @@ $$
 \begin{align*}
 J_0'(x)&=\sum_{n=1}^{\infty}\frac{(-1)^n(2n)x^{2n-1}}{2^{2n}(n!)^2}\\
 &=\sum_{n=1}^{\infty}\frac{(-1)^nx^{2n-1}}{2^{2n-1}n!(n-1)!}\\
-&=\sum_{n=0}^{\infty}\frac{(-1)^{n+1}x^{2n+1}}{2^{2n+1}(n+1)!n!}\\
-&=-J_1(x),
+&=\sum_{n=0}^{\infty}\frac{(-1)^{n+1}x^{2n+1}}{2^{2n+1}(n+1)!n!}. \\
 \end{align*}
+$$
+
+This last power series is exactly minus the **Bessel function** $J_1(x)$ of the first kind of order $1$, so we have found the relation
+
+$$
+J_0'(x) = -J_1(x),
 $$
 
 where
 
 $$
-J_1(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2^{2n+1}(n+1)!n!}
+J_1(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2^{2n+1}(n+1)!n!}.
 $$
 
-denotes the Bessel function of the first kind of order $1$.
+{numref}`Fig:PowerSeries:BesselHalf` shows the graphs of $J_0(x)$ and $J_1(x)$.
 
-:::{todo}
-Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
+:::{applet}
+:url: calculus/power_series/Bessel_functions_0_and_1
+:name: Fig:PowerSeries:BesselHalf
+:class: dark-light
+
+The graphs of the functions $J_0(x)$, the Bessel function of the first kind of order $0$, and $J_1(x)$, the Bessel function of the first kind of order $1$.
 :::
 
 ::::::
+
+::::{note}
+The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) originally introduced these Bessel functions when solving Kepler's equation for describing planetary motion. Later, the Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course, the shape of a vibrating drumhead.
+::::
 
 :::{question}
 :type: short-answer
@@ -786,7 +810,7 @@ M[5] At which endpoint does the series for $f$ converge, while the series for $f
 :url: https://embed.grasple.com/exercises/300aabd4-eacd-4f76-8bf9-e88bfca969f6?id=65534
 :label: Grasple:65534
 :dropdown:
-:description: What is the center of the power series?
+:description: What is the centre of the power series?
 
 ::::
 
@@ -795,7 +819,7 @@ M[5] At which endpoint does the series for $f$ converge, while the series for $f
 :url: https://embed.grasple.com/exercises/92b1f6b9-1d1f-4782-84d0-d89df49400d5?id=65533
 :label: Grasple:65533
 :dropdown:
-:description: What is the center of the power series?
+:description: What is the centre of the power series?
 
 ::::
 
@@ -804,7 +828,7 @@ M[5] At which endpoint does the series for $f$ converge, while the series for $f
 :url: https://embed.grasple.com/exercises/25aeddd0-0af5-41e7-840c-e4ad43859ced?id=65518
 :label: Grasple:65518
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
@@ -813,7 +837,7 @@ M[5] At which endpoint does the series for $f$ converge, while the series for $f
 :url: https://embed.grasple.com/exercises/73aeba96-c207-4c35-ad5d-e2a2a960381a?id=65525
 :label: Grasple:65525
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
@@ -822,7 +846,7 @@ M[5] At which endpoint does the series for $f$ converge, while the series for $f
 :url: https://embed.grasple.com/exercises/87853ba6-e687-42e9-b61b-bc7fb0f91352?id=65522
 :label: Grasple:65522
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 
@@ -831,7 +855,7 @@ M[5] At which endpoint does the series for $f$ converge, while the series for $f
 :url: https://embed.grasple.com/exercises/e74750ad-0e4b-4705-b816-19dde5ee258d?id=65528
 :label: Grasple:65528
 :dropdown:
-:description: Find the center, the radius of convergence and the interval of convergence of the power series.
+:description: Find the centre, the radius of convergence and the interval of convergence of the power series.
 
 ::::
 

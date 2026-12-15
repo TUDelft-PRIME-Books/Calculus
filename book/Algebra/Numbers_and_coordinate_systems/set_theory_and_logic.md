@@ -8,6 +8,8 @@ We will also introduce the special notations for natural numbers, integers and r
 
 :::{todo}
 Write {numref}`Sec:Algebra:SetTheoryAndLogic` in more detail, including examples and exercises.
+
+Include the common used symbols and their meaning, such as $\Rightarrow$ and $\Leftrightarrow$.
 :::
 
 

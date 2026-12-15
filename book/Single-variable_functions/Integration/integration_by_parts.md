@@ -418,7 +418,7 @@ $$
 This implies that
 
 $$
-\int_a^b f(x)g'(x)\,dx+\int_a^b g(x)f'(x)\,dx=f(x)g(x)\bigg|_a^b.
+\int_a^b f(x)g'(x)\,dx+\int_a^b g(x)f'(x)\,dx=f(x)g(x)\Big|_a^b.
 $$
 
 In conclusion, we have the following theorem:
@@ -430,7 +430,7 @@ If $f$ and $g$ are continuous on $[a,b]$, integrable and differentiable on $(a,b
 
 :::{math}
 :label: Eq:Integration:PartsDefiniteIntegralDifferentialNotation
-\int_a^bf(x)g'(x)\,dx=f(x)g(x)\bigg|_a^b-\int_a^bg(x)f'(x)\,dx.
+\int_a^bf(x)g'(x)\,dx=f(x)g(x)\Big|_a^b-\int_a^bg(x)f'(x)\,dx.
 :::
 
 ::::::
@@ -476,7 +476,7 @@ To evaluate a definite integral of the form $\displaystyle\int_{a}^{b} I(x)\,dx$
 We apply the method of integration by parts for definite integrals to $\displaystyle\int_1^e\ln(x)\,dx$:
 
 $$
-\int_1^e\ln(x)\,dx=x\ln(x)\bigg|_1^e-\int_1^ex\,\frac{1}{x}\,dx=e-\int_1^e1\,dx=e-(e-1)=1.
+\int_1^e\ln(x)\,dx=x\ln(x)\Big|_1^e-\int_1^ex\,\frac{1}{x}\,dx=e-\int_1^e1\,dx=e-(e-1)=1.
 $$
 
 ::::::
@@ -490,7 +490,7 @@ Let us try to evaluate the integral $\displaystyle\int_0^{\frac{1}{2}}\arcsin(x)
 
 $$
 \begin{align*}
-\int_0^{\frac{1}{2}}\arcsin(x)\,dx&=x\arcsin(x)\bigg|_0^{\frac{1}{2}}-\int_0^{\frac{1}{2}}x\,\frac{1}{\sqrt{1-x^2}}\,dx\\
+\int_0^{\frac{1}{2}}\arcsin(x)\,dx&=x\arcsin(x)\Big|_0^{\frac{1}{2}}-\int_0^{\frac{1}{2}}x\,\frac{1}{\sqrt{1-x^2}}\,dx\\
 &=\frac{1}{2}\cdot\frac{1}{6}\pi-\int_0^{\frac{1}{2}}\frac{x}{\sqrt{1-x^2}}\,dx.
 \end{align*}
 $$
@@ -499,7 +499,7 @@ For the latter integral we use the substitution $u=1-x^2$ to obtain
 
 $$
 \begin{align*}
-\int_0^{\frac{1}{2}}\arcsin(x)\,dx&=\frac{1}{12}\pi+\sqrt{1-x^2}\bigg|_0^{\frac{1}{2}}\\
+\int_0^{\frac{1}{2}}\arcsin(x)\,dx&=\frac{1}{12}\pi+\sqrt{1-x^2}\Big|_0^{\frac{1}{2}}\\
 &=\frac{1}{12}\pi+\frac{1}{2}\sqrt{3}-1.
 \end{align*}
 $$
@@ -523,8 +523,8 @@ Now we use integration by parts, with $u=t$ and $dv=e^t\,dt$ and therefore $du=d
 $$
 \begin{align*}
 \int_4^9e^{\sqrt{x}}\,dx&=2\int_2^3te^t\,dt \\
-&=2te^t\bigg|_2^3-2\int_2^3e^t\,dt\\
-&=6e^3-4e^2-2e^t\bigg|_2^3 \\
+&=2te^t\Big|_2^3-2\int_2^3e^t\,dt\\
+&=6e^3-4e^2-2e^t\Big|_2^3 \\
 &=6e^3-4e^2-2e^3+2e^2\\
 &=4e^3-2e^2.
 \end{align*}
@@ -540,7 +540,7 @@ Since we recognise $\dfrac{1}{1+x^2}$ as the derivative of $\arctan(x)$, we can 
 
 $$
 \begin{align*}
-\int_0^1\frac{\ln(1+x)}{1+x^2}\,dx&=\ln(1+x)\arctan(x)\bigg|_0^1-\int_0^1\frac{\arctan(x)}{1+x}\,dx\\
+\int_0^1\frac{\ln(1+x)}{1+x^2}\,dx&=\ln(1+x)\arctan(x)\Big|_0^1-\int_0^1\frac{\arctan(x)}{1+x}\,dx\\
 &=\frac{1}{4}\pi\ln(2)-\int_0^1\frac{\arctan(x)}{1+x}\,dx.
 \end{align*}
 $$
@@ -589,7 +589,7 @@ $$
 \begin{align*}
 &\int_0^{\alpha}\frac{x}{(1+x^2)(1+\alpha x)}\,dx\\
 &=\frac{1}{1+\alpha^2}\int_0^{\alpha}\left(\frac{\alpha+x}{1+x^2}-\frac{\alpha}{1+\alpha x}\right)\,dx\\
-&=\frac{1}{1+\alpha^2}\bigg[\alpha\arctan(x)+\frac{1}{2}\ln(1+x^2)-\ln(1+\alpha x)\bigg]_0^{\alpha}\\
+&=\frac{1}{1+\alpha^2}\Big[\alpha\arctan(x)+\frac{1}{2}\ln(1+x^2)-\ln(1+\alpha x)\Big]_0^{\alpha}\\
 &=\frac{1}{1+\alpha^2}\left(\alpha\arctan(\alpha)+\frac{1}{2}\ln(1+\alpha^2)-\ln(1+\alpha^2)\right)\\
 &=\frac{\alpha}{1+\alpha^2}\arctan(\alpha)-\frac{\ln(1+\alpha^2)}{2(1+\alpha^2)}.
 \end{align*}
@@ -617,7 +617,7 @@ Similarly, using integration by parts, the integral $\displaystyle\int_0^1\frac{
 
 $$
 \begin{align*}
-\alpha\int_0^{\alpha}\frac{\arctan(x)}{1+\alpha x}\,dx&=\arctan(x)\ln(1+\alpha x)\bigg|_0^{\alpha}-\int_0^{\alpha}\frac{\ln(1+\alpha x)}{1+x^2}\,dx\\
+\alpha\int_0^{\alpha}\frac{\arctan(x)}{1+\alpha x}\,dx&=\arctan(x)\ln(1+\alpha x)\Big|_0^{\alpha}-\int_0^{\alpha}\frac{\ln(1+\alpha x)}{1+x^2}\,dx\\
 &=\arctan(\alpha)\ln(1+\alpha^2)-\int_0^{\alpha}\frac{\ln(1+\alpha x)}{1+x^2}\,dx.
 \end{align*}
 $$
@@ -646,14 +646,14 @@ M[0] Let $f$ be a function that satisfies $f(x)\cos(x)=f'(x)\sin(x)$. Then $\dis
 $$
 \begin{align*}
 \int_0^{\pi}f(x)\cos(x)\,dx&=\int_0^{\pi}f'(x)\sin(x)\,dx\\
- &=f(x)\sin(x)\bigg|_0^{\pi}-\int_0^{\pi}f(x)\cos(x)\,dx.
+ &=f(x)\sin(x)\Big|_0^{\pi}-\int_0^{\pi}f(x)\cos(x)\,dx.
 \end{align*}
 $$
 
 Hence, we have
 
 $$
-\int_0^{\pi}f(x)\cos(x)\,dx=\frac{1}{2}f(x)\sin(x)\bigg|_0^{\pi}=0.
+\int_0^{\pi}f(x)\cos(x)\,dx=\frac{1}{2}f(x)\sin(x)\Big|_0^{\pi}=0.
 $$
 
 ---

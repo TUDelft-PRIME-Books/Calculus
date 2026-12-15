@@ -33,7 +33,7 @@ we have
 $$
 \begin{align*}
 \int_0^1\frac{\arctan(x)}{x}\,dx&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}\int_0^1x^{2n}\,dx\\
-&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}\cdot\frac{x^{2n+1}}{2n+1}\bigg|_0^1\\
+&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}\cdot\frac{x^{2n+1}}{2n+1}\Big|_0^1\\
 &=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)^2}\\
 &=G.
 \end{align*}
@@ -61,9 +61,9 @@ Using integration by parts we obtain
 
 $$
 \begin{align*}
-\int_0^1x^n\ln(x)\,dx&=\frac{1}{n+1}x^{n+1}\ln(x)\bigg|_0^1-\frac{1}{n+1}\int_0^1x^{n+1}\cdot\frac{1}{x}\,dx\\
+\int_0^1x^n\ln(x)\,dx&=\frac{1}{n+1}x^{n+1}\ln(x)\Big|_0^1-\frac{1}{n+1}\int_0^1x^{n+1}\cdot\frac{1}{x}\,dx\\
 &=0-\frac{1}{n+1}\int_0^1x^n\,dx\\
-&=-\frac{1}{(n+1)^2}x^{n+1}\bigg|_0^1\\
+&=-\frac{1}{(n+1)^2}x^{n+1}\Big|_0^1\\
 &=-\frac{1}{(n+1)^2},\quad n=0,1,2,\ldots
 \end{align*}
 $$

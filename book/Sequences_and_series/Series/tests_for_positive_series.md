@@ -107,7 +107,7 @@ Consider the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$.
 The function $f(x)=\displaystyle\frac{1}{x^2+1}$ is continuous, positive and non-increasing on $[1,\infty)$ and
 
 $$
-\int_1^{\infty}\frac{1}{x^2+1}\,dx=\arctan(x)\bigg|_1^{\infty}=\frac{1}{2}\pi-\frac{1}{4}\pi=\frac{1}{4}\pi.
+\int_1^{\infty}\frac{1}{x^2+1}\,dx=\arctan(x)\Big|_1^{\infty}=\frac{1}{2}\pi-\frac{1}{4}\pi=\frac{1}{4}\pi.
 $$ 
 
 The integral $\displaystyle\int_1^{\infty}\frac{1}{x^2+1}\,dx$ is therefore convergent, which implies that the series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}$ is convergent as well.
@@ -181,7 +181,7 @@ $$
 This derivative is non-positive for $x\geq e\approx 2.718$, which means that $f$ is non-increasing for $x\geq e$. Since $N=p=2 < e < 3$, we can apply the integral test with $M=3$ in the theorem. We have
 
 $$
-\int_{3}^\infty\frac{\ln(x)}{x}\,dx=\frac{1}{2}\ln^2(x)\bigg|_3^{\infty}=\infty.
+\int_{3}^\infty\frac{\ln(x)}{x}\,dx=\frac{1}{2}\ln^2(x)\Big|_3^{\infty}=\infty.
 $$
 
 This implies that the series $\displaystyle\sum_{n=2}^{\infty}\frac{\ln(n)}{n}$ is divergent.
@@ -354,7 +354,7 @@ $$
 How good is this approximation? Let
 
 $$
-T_K=\int_K^{\infty}\frac{dx}{x^2+1}=\arctan(x)\bigg|_K^{\infty}=\frac{1}{2}\pi-\arctan(K).
+T_K=\int_K^{\infty}\frac{dx}{x^2+1}=\arctan(x)\Big|_K^{\infty}=\frac{1}{2}\pi-\arctan(K).
 $$
 
 Then, by {prf:ref}`Thm:Series:IntegralTestEstimatingSum`, for $R_K=s-s_K$ we have
