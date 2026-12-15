@@ -570,7 +570,7 @@ $$
 Hence the Fourier series of $f$ is given by
 
 :::{math}
-:name: Eq:Series:SawToothFourier
+:label: Eq:Series:SawToothFourier
 
 \frac{4}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(n\pi x).
 :::
@@ -579,15 +579,12 @@ In {numref}`Fig:Series:SawToothFourier` you can see a plot of some partial sums 
 
 The function $f$ is an example of a *sawtooth wave*, which is a function that changes linearly and then jumps down or up.
 
-:::{figure} Images/fourier2.png
+:::{applet}
+:url: calculus/fourier_series/sawtooth_wave_and_truncated_Fourier_series
 :name: Fig:Series:SawToothFourier
-:width: 50%
+:class: dark-light
 
-A sawtooth wave.
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:SawToothFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
+A sawtooth wave together with the corresponding Fourier series truncated at $N=5$ (initially).
 :::
 
 Around the jump points the Gibbs phenomenon is visible.
@@ -649,17 +646,14 @@ $$
 f(x)=\frac{2}{3}+\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}\cos(n\pi x)\;\text{for all}\;x\in\mathbb{R}.
 $$
 
-As you can see in {numref}`Fig:Series:RectifiedCosineFourier`, where we have plotted some partial sums of the Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur.
+As you can see in {numref}`Fig:Series:RectifiedCosineFourier`, where we have plotted a partial sum of the Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur when increasing $N$ in the figure.
 
-:::{figure} Images/fourier3.png
+:::{applet}
+:url: calculus/fourier_series/full-wave_rectified_wave_and_truncated_Fourier_series
 :name: Fig:Series:RectifiedCosineFourier
-:width: 50%
+:class: dark-light
 
-A full-wave rectified wave.
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:RectifiedCosineFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
+A full-wave rectified wave together with the corresponding Fourier series truncated at $N=5$ (initially).
 :::
 
 For $x=0$ {prf:ref}`Fourier's convergence theorem <Thm:Series:FourierConvergence>` implies:
@@ -792,15 +786,12 @@ $$
 {numref}`Fig:Series:TriangularWave` shows a plot of the partial sums of the Fourier cosine series of $f_{\text{even}}$ together with the function $f_{\text{even}}$ itself. We also included the partial sums of the Fourier sine series of $f_{\text{odd}}$ in the plot to show the difference between the two extensions.
 You can change the value of $N$ to see how the approximation changes.
 
-:::{figure} Images/fourier5.png
+:::{applet}
+:url: calculus/fourier_series/triangular_wave_and_truncated_Fourier_series
 :name: Fig:Series:TriangularWave
-:width: 50%
+:class: dark-light
 
-Truncated Fourier series of the even and odd periodic extensions of $f(x)=2x$ on $[0,1]$.
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:TriangularWave` with an applet, where you can change the value of $N$ to see how the approximation changes.
+The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ with the corresponding Fourier series truncated at $N=5$ (initially).
 :::
 
 The even periodic extension $f_{\text{even}}$ is an example of a *triangular wave*.
