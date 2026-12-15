@@ -3,7 +3,7 @@
 
 ## Introduction
 
-In the previous section we have seen that a sequence is an ordered list of numbers. We have also seen that there are many different types of sequences, such as arithmetic, harmonic, geometric and alternating sequences. These sequences have different properties, such as being increasing or decreasing, being bounded above or below, and so on. In this section we will study these properties in more detail.
+In the previous section, we have defined sequences and have seen some examples, like arithmetic, harmonic, geometric and alternating sequences. In this section we will study some of their properties.
 
 ## Increasing and decreasing sequences
 
@@ -11,8 +11,8 @@ Consider the following sequences:
 
 $$
 \begin{array}{rcl}
-(a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\
-(b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\
+(a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\[2.5mm]
+(b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\[2.5mm]
 (c_n)_{n=1}^{\infty} & \text{with} & c_n=\dfrac{5}{2}+\cos(n\pi).
 \end{array}
 $$
@@ -37,9 +37,9 @@ As you can see, the terms of the sequence $(a_n)$ seem to keep going up, the ter
 ::::{prf:definition}
 :label: Def:PropertiesOfSequences:Affirming
 
-A sequence $(a_n)_{n=p}^{\infty}$ is called **strictly increasing** if $a_{n+1} > a_n$ for all $n\geq p$.
+A sequence $(a_n)_{n=p}^{\infty}$ is called **strictly increasing** or just **increasing** if $a_{n+1} > a_n$ for all $n\geq p$.
 
-A sequence $(a_n)_{n=p}^{\infty}$ is called **strictly decreasing** if $a_{n+1} < a_n$ for all $n\geq p$.
+A sequence $(a_n)_{n=p}^{\infty}$ is called **strictly decreasing** or just **decreasing** if $a_{n+1} < a_n$ for all $n\geq p$.
 
 A sequence $(a_n)_{n=p}^{\infty}$ is called **ultimately increasing** if there exists a number $N\geq p$ such that $a_{n+1} > a_n$ for all $n\geq N$.
 
@@ -47,7 +47,7 @@ A sequence $(a_n)_{n=p}^{\infty}$ is called **ultimately decreasing** if there e
 
 ::::
 
-Next to the affirming definitions of {prf:ref}`Def:PropertiesOfSequences:Affirming`, we also have some invalidating definitions.
+Moreover, we also have the following definitions.
 
 ::::{prf:definition}
 :label: Def:PropertiesOfSequences:Invalidating
@@ -58,7 +58,7 @@ A sequence $(a_n)_{n=p}^{\infty}$ is called **non-decreasing** if $a_{n+1} \geq 
 
 ::::::
 
-Because of the similarity of the behaviour of non-decreasing and non-increasing sequences, we will often use the term *monotonic* to refer to both of these types of sequences:
+Because the behaviour of non-decreasing and non-increasing sequences is quite similar, we will often use the term *monotonic* to refer to both of these types of sequences:
 
 ::::{prf:definition}
 :label: Def:PropertiesOfSequences:Monotonic
@@ -79,7 +79,7 @@ $$
 a_{n+1} - a_n = \dfrac{n+1}{2} - \dfrac{n}{2} = \dfrac{1}{2}>0.
 $$
 
-As this difference is positive for all $n\in\{1,2,3,\ldots\}$, we conclude that the sequence $(a_n)_{n=1}^{\infty}$ is _strictly increasing_.
+As this difference is positive for all $n\in\{1,2,3,\ldots\}$, we conclude that the sequence $(a_n)_{n=1}^{\infty}$ is _strictly increasing_, hence also _monotonic_.
 ::::
 
 ::::{prf:example}
@@ -89,17 +89,16 @@ We look at the difference between two consecutive terms in the sequence $(b_n)_{
 
 $$
 \begin{align*}
-b_{n+1} - b_n &= \dfrac{5}{(n+1)^2} - \dfrac{5}{n^2} \\
-&= \dfrac{5n^2}{n^2(n+1)^2} - \dfrac{5(n+1)^2}{n^2(n+1)^2} \\
-&= \dfrac{5n^2 - 5(n+1)^2}{n^2(n+1)^2} \\
-&= \dfrac{5n^2 - 5(n^2+2n+1)}{n^2(n+1)^2} \\
-&= -\dfrac{10n+5}{n^2(n+1)^2}<0
+b_{n+1} - b_n &= \frac{5}{(n+1)^2} - \frac{5}{n^2} \\
+&= \frac{5n^2}{n^2(n+1)^2} - \frac{5(n+1)^2}{n^2(n+1)^2} \\
+&= \frac{5n^2 - 5(n^2+2n+1)}{n^2(n+1)^2} \\
+&= -\frac{10n+5}{n^2(n+1)^2}<0
 \end{align*}
 $$
 
 for all $n\in\{1,2,3,\ldots\}$.
 
-We conclude that the sequence $(b_n)_{n=1}^{\infty}$ is _strictly decreasing_.
+We conclude that the sequence $(b_n)_{n=1}^{\infty}$ is _strictly decreasing_ hence also _monotonic_.
 ::::
 
 ::::{prf:example}
@@ -109,8 +108,7 @@ We look at the difference between two consecutive terms in the sequence $(c_n)_{
 
 $$
 \begin{align*}
-c_{n+1} - c_n &= \left(\dfrac52+\cos((n+1)\pi)\right)-\left(\dfrac52+\cos(n\pi)\right) \\
-&= \cos((n+1)\pi)-\cos(n\pi) \\
+c_{n+1} - c_n &= \left(\frac52+\cos((n+1)\pi)\right)-\left(\frac52+\cos(n\pi)\right) \\
 &= \cos(n\pi+\pi)-\cos(n\pi) \\
 &= -\cos(n\pi)-\cos(n\pi) \\
 &= -2\cos(n\pi) \\
@@ -123,20 +121,20 @@ Because $(-1)^n$ is either $1$ or $-1$, the sign of this difference is alternati
 We conclude that the sequence $(c_n)$ is *non-monotonic*, as it is neither non-increasing nor non-decreasing.
 ::::
 
-For several of the common types of sequences of {numref}`Sec:Sequences:Types` we can easily determine whether they are strictly increasing, strictly decreasing or non-monotonic:
+For several of the common types of sequences of {numref}`Sec:Sequences:Types`, we can easily determine whether they are strictly increasing, strictly decreasing or non-monotonic:
 
 ::::{prf:theorem}
 :label: Thm:PropertiesOfSequences:CommonTypesBehaviour
 
-- An *arithmetic* sequence is *strictly increasing* if the common difference $d$ is *positive*, and *strictly decreasing* if the common difference $d$ is *negative*.
+- An *arithmetic* sequence is *(strictly) increasing* if the common difference $d$ is *positive*, and *(strictly) decreasing* if the common difference $d$ is *negative*.
 
-- A *harmonic* sequence is *strictly decreasing* if the reciprocals of its terms form an *strictly increasing* arithmetic sequence, and *strictly increasing* if the reciprocals of its terms form a *strictly decreasing* arithmetic sequence.
+- A *harmonic* sequence is *(strictly) decreasing* if the reciprocals of its terms form a *(strictly) increasing* arithmetic sequence, and *(strictly) increasing* if the reciprocals of its terms form a *(strictly) decreasing* arithmetic sequence.
 
-- A *geometric* sequence is *strictly increasing* if its initial term is positive and the common ratio $r>1$, or if its initial term is negative and the common ratio $0<r<1$.
+- A *geometric* sequence is *(strictly) increasing* if its initial term is positive and the common ratio $r>1$, or if its initial term is negative and the common ratio $0<r<1$.
 
-- A *geometric* sequence is *strictly decreasing* if its initial term is positive and the common ratio $0<r<1$, or if its initial term is negative and the common ratio $r>1$.
+- A *geometric* sequence is *(strictly) decreasing* if its initial term is positive and the common ratio $0<r<1$, or if its initial term is negative and the common ratio $r>1$.
 
-- Every *alternating sequence* is non-monotonic.
+- Every *alternating sequence* is *non-monotonic*.
 ::::
 
 For sequences that are not of such a common type, it sometimes is harder to show whether they are strictly increasing, strictly decreasing, monotonic or one of the other classifications, as the next examples show.
@@ -169,7 +167,7 @@ Note that
 
 $$
 \begin{align*}
-&~ & \dfrac{2n+2}{n^2+2n+2} & < \dfrac{2n}{n^2+1} \\
+&~ & \frac{2n+2}{n^2+2n+2} & < \frac{2n}{n^2+1} \\
 &\Longleftrightarrow & (2n+2)(n^2+1) & < 2n(n^2+2n+2) \\
 &\Longleftrightarrow & 2n^3+2n^2+2n+2 & < 2n^3+4n^2+4n \\
 &\Longleftrightarrow & 2 & < 2n^2+2n \\
@@ -190,19 +188,19 @@ $$
 \frac{1}{2},\quad1,\quad\frac{9}{8},\quad1,\quad\frac{25}{32},\quad\frac{9}{16},\quad\frac{49}{128},\quad\ldots
 $$
 
-Note that $c_2-c_1=\frac{1}{2}>0$ and $c_3-c_2=\frac{1}{8}>0$, However, $c_4-c_3=-\frac{1}{8}<0$ and $c_5-c_4=-\frac{7}{32}<0$. So this sequence is non-monotonic, but it might be ultimately decreasing.
+Note that $c_2-c_1=\frac{1}{2}>0$ and $c_3-c_2=\frac{1}{8}>0$. However, $c_4-c_3=-\frac{1}{8}<0$ and $c_5-c_4=-\frac{7}{32}<0$. So this sequence is non-monotonic, but it might be ultimately decreasing.
 
 To investigate this, we consider the ratio between two consecutive terms:
 
 $$
 \begin{align*}
-\dfrac{c_{n+1}}{c_n} &= \dfrac{(n+1)^2}{2^{n+1}}\cdot\dfrac{2^{n}}{n^2} \\
-&= \dfrac{2^n}{2^{n+1}}\cdot\dfrac{(n+1)^2}{n^2} \\
-&= \dfrac{1}{2}\cdot\dfrac{(n+1)^2}{n^2}.
+\dfrac{c_{n+1}}{c_n} &= \frac{(n+1)^2}{2^{n+1}}\cdot\frac{2^{n}}{n^2} \\
+&= \frac{2^n}{2^{n+1}}\cdot\frac{(n+1)^2}{n^2} \\
+&= \frac{1}{2}\cdot\frac{(n+1)^2}{n^2}.
 \end{align*}
 $$
 
-If this sequence would be ultimately decreasing, then we should be able to find an integer $N\geq 1$ such $\dfrac{1}{2}\cdot\dfrac{(n+1)^2}{n^2}<1$ for all $n\geq N$. We will solve this inequality to find such an integer $N$:
+If $(c_n)_{n=1}^{\infty}$ would be ultimately decreasing, then we should be able to find an integer $N\geq 1$ such $\dfrac{1}{2}\cdot\dfrac{(n+1)^2}{n^2}<1$ for all $n\geq N$. We will solve this inequality to find such an integer $N$:
 
 $$
 \begin{align*}
@@ -215,9 +213,9 @@ $$
 \end{align*}
 $$
 
-The quadratic expression on the right of the last inequality would be zero if $n=1-\sqrt{2}\approx -0.414<0$ or if $n=1+\sqrt{2}\approx 2.414>0$. Since $n$ is a positive integer, we conclude that $n^2 - 2n - 1>0$ for all $n\geq3$. Hence, we have $\dfrac{1}{2}\cdot\dfrac{(n+1)^2}{n^2}<1$ for all $n\geq3$.
+Since $n$ is a positive integer, we conclude that $n^2 - 2n - 1>0$ for all $n\geq3$. Hence, we have $\dfrac{1}{2}\cdot\dfrac{(n+1)^2}{n^2}<1$ for all $n\geq3$.
 
-This means that this sequence is indeed *ultimately decreasing* (for $n\geq3$).
+This means that this sequence is indeed *ultimately decreasing*.
 ::::::
 
 Solving or reducing these inequalities can sometimes be hard, but luckily we can do this also in another way.
@@ -226,8 +224,8 @@ In {numref}`Fig:PropertiesOfSequences:Functions` we show the sequences from {num
 
 $$
 \begin{array}{rcl}
-(a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\
-(b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\
+(a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\[2.5mm]
+(b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\[2.5mm]
 (c_n)_{n=1}^{\infty} & \text{with} & c_n=\dfrac{5}{2}+\cos(n\pi),
 \end{array}
 $$
@@ -236,8 +234,8 @@ but also the functions $f$, $g$ and $h$ defined by
 
 $$
 \begin{array}{rcl}
-f(n) & = & \dfrac{n}{2}, \\
-g(n) & = & \dfrac{5}{n^2}, \\
+f(n) & = & \dfrac{n}{2}, \\[2.5mm]
+g(n) & = & \dfrac{5}{n^2}, \\[2.5mm]
 h(n) & = & \dfrac{5}{2}+\cos(n\pi).
 \end{array}
 $$
@@ -257,7 +255,7 @@ The applet should have a parameter in the url to set the initial number of terms
 
 As you can see, the function $f$, just like the sequence $(a_n)$, is strictly increasing. Even better, the function $g$ is strictly decreasing, similar to how the sequence $(b_n)$ is strictly decreasing. Finally, the non-monotonic nature of the sequence $(c_n)$ is also reflected in the function $h$.
 
-This relation between sequences and functions can be formalised in the next theorem:
+This relation between sequences and functions is formalised in the next theorem:
 
 ::::{prf:theorem}
 :label: Thm:PropertiesOfSequences:Functions
@@ -279,7 +277,7 @@ Let $(a_n)_{n=p}^{\infty}$ be a sequence and $f:\mathbb{R}\rightarrow\mathbb{R}$
 ::::{warning}
 :name: Warn:PropertiesOfSequences:Functions
 
-Note that this theorem only states a relation between the affirmative properties of functions and sequences. For the invalidating properties of {prf:ref}`Def:PropertiesOfSequences:Invalidating` no such theorem exists.
+For the properties of {prf:ref}`Def:PropertiesOfSequences:Invalidating` no such theorem exists.
 
 ::::
 
@@ -307,7 +305,7 @@ $$
 f'(x)=\frac{x+1-x}{(x+1)^2}=\frac{1}{(x+1)^2}>0.
 $$
 
-This implies that $f$ is strictly increasing and therefore that the sequence stricly increases too.
+This implies that $f$ is strictly increasing and therefore that the sequence strictly increases too.
 ::::::
 
 ::::::{prf:example}
@@ -336,15 +334,15 @@ $$
 g'(x)=\frac{2(x^2+1)-2x\cdot2x}{(x^2+1)^2}=\frac{2(1-x^2)}{(x^2+1)^2},
 $$
 
-which is negative for $x>1$. This implies that $g$ is strictly decreasing on $(1,\infty)$ and so $g(n+1)<g(n)$. Therefore $(b_n)$ is strictly decreasing.
+which is negative for $x>1$. This implies that $g$ is strictly decreasing on $(1,\infty)$ and so $g(n+1)<g(n)$. Therefore, $(b_n)_{n=1}^{\infty}$ is strictly decreasing.
 ::::::
 
-If a sequence is defined by a recursive formula, it is often somewhat more difficult to show any of the properties. However, not always, as in the next example:
+If a sequence is defined by a recursive formula, it is often somewhat more difficult to show any of the properties. Not always, however, as in the next example:
 
 ::::::{prf:example}
 :label: Ex:PropertiesOfSequences:Fibonacci
 
-We revisit the Fibonacci sequence from {numref}`Sec:Sequences:Fibonacci`: $\{F_n\}_{n=1}^{\infty}$ with $F_1=F_2=1$ and 
+We revisit the Fibonacci sequence from {numref}`Sec:Sequences:Fibonacci`: $\left(F_n\right)_{n=1}^{\infty}$ with $F_1=F_2=1$ and 
 
 $$
 F_{n+2}=F_{n+1}+F_n\quad\text{for}\quad n=1,2,3,\ldots.
@@ -353,16 +351,16 @@ $$
 The first few terms of the Fibonacci sequence are
 
 $$
-1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, \ldots
+1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, \ldots,
 $$
 
-from which we can see that after the second term it seems to keep increasing. We take a look at the difference of two consecutive terms, with $n\geq1$:
+from which we can see that after the second term it seems to keep increasing. Because we start with two positive numbers, and keep adding these positive numbers, every term in the Fibonacci sequence will be positive. For the difference of two consecutive terms we have
 
 $$
-F_{n+2} - F_{n+1} = \left(F_{n+1}+F_n\right)-F_{n+1} = F_n.
+F_{n+2} - F_{n+1} =  F_n,
 $$
 
-Because we start with two positive numbers, and keep adding these positive numbers, every term in the Fibonacci sequence will be positive. This implies that $F_{n+2}-F_{n+1}$ is positive for all $n$ for which we are allowed to use the recursive formula.
+This implies that $F_{n+2}-F_{n+1}$ is positive for all $n$ for which we are allowed to use the recursive formula.
 
 This is the case if $n\geq1$, and indeed we see that $F_3-F_2 = 2 - 1 = 1 > 0$. This results in the conclusion that $F_2<F_3$, $F_3<F_4$ and so on. In conclusion we can say that the Fibonacci sequence is *ultimately increasing*. Because this occurs for $n\geq2$, and $F_1=F_2$, we can also say that the Fibonacci sequence is *non-decreasing*.
 
@@ -379,12 +377,12 @@ We will apply the {prf:ref}`principle of mathematical induction <Thm:Algebra:Mat
 
 To do that, we first need to reformulate what we want to show. Using {prf:ref}`Def:PropertiesOfSequences:Affirming`, we see that we must show that $a_{n+1} > a_n$ for all $n=1,2,3,\ldots$. So our statement $S_n$ is $a_{n+1} > a_n$.
 
-First, consider $n=1$. Then the statement $S_1$ is $a_2>a_1$. Because we have $a_1=1$ and $a_2=3$, we also have $a_2-a_1=3-2=1$ and therefore $a_2>a_1$. This means our first statement $S_1$ is true.
+First, consider $n=1$. Then the statement $S_1$ is $a_2>a_1$. Because we have $a_1=1$ and $a_2=3$, so $a_2>a_1$. This means our first statement $S_1$ is true.
 
 Second, assume that the statement $S_k$ given by $a_{k+1} > a_k$ is true for some $k$. Then we must show that the statement $S_{k+1}$ given by $a_{k+2} > a_{k+1}$ is also true, which we will do next:
 
 $$
-a_{k+2}=\frac{1}{2}(a_{k+1}+5) > \frac{1}{2}(a_l+5)=a_{k+1}.
+a_{k+2}=\frac{1}{2}(a_{k+1}+5) > \frac{1}{2}(a_k+5)=a_{k+1}.
 $$
 
 As this shows that $S_{k+1}$ is true if $S_{k}$ is true, we conclude that our general statement $S_n$ is true for $n\geq 1$.
@@ -420,8 +418,8 @@ Again we consider the same sequences as before:
 
 $$
 \begin{array}{rcl}
-(a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\
-(b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\
+(a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\[2.5mm]
+(b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\[2.5mm]
 (c_n)_{n=1}^{\infty} & \text{with} & c_n=\dfrac{5}{2}+\cos(n\pi).
 \end{array}
 $$

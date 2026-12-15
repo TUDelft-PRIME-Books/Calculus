@@ -459,7 +459,9 @@ The radius of convergence of the power series representation of $f'(x)$ and $\di
 ::::::{note}
 This is called **term-by-term differentiation** and **term-by-term integration**.
 
-We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analysis.
+We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analyis.
+
+We emphasise that if the radius of convergence $R>0$ is finite, the behaviour at the endpoints of the interval of convergence might be different after differentiation or integration.
 ::::::
 
 ::::::{prf:example}

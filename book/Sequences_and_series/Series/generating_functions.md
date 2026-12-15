@@ -8,30 +8,30 @@ For every sequence we may define a corresponding power series for which the coef
 ::::::{prf:definition} Generating function
 :label: Def:Series:GeneratingFunction
 
-If $\{a_n\}_{n=p}^{\infty}$ denotes a sequence, then a series of the form $\displaystyle\sum_{n=p}^{\infty}a_nx^n$ is called a **generating series** for the sequence. If the series converges for $x\in I$ for some nonempty interval $I$ with sum $F(x)$, then
+If $\{a_n\}_{n=p}^{\infty}$ denotes a sequence, then a series of the form $\displaystyle\sum_{n=p}^{\infty}a_nx^n$ is called a **generating series** for the sequence. If the series converges for $x\in I$ for some nonempty interval $I$ with sum $f(x)$, then
 
 $$
-F(x)=\sum_{n=p}^{\infty}a_nx^n
+f(x)=\sum_{n=p}^{\infty}a_nx^n
 $$
 
 is called a **generating function** for the sequence.
 ::::::
 
-Note that the series $\displaystyle\sum_{n=p}^{\infty}$ is a power series in $x$. Using the ratio test, for instance, we might be able to find the radius of convergence and therefore the interval of convergence $I$. For $x\in I$ the value of $F(x)$ might give rise to interesting properties of the corresponding sequence.
+Note that the series $\displaystyle\sum_{n=p}^{\infty}$ is a power series in $x$. Using the ratio test, for instance, we might be able to find the radius of convergence and therefore the interval of convergence $I$. For $x\in I$ the value of $f(x)$ might give rise to interesting properties of the corresponding sequence.
 
 :::{prf:example}
 :label: Ex:Series:GeneratingFunctionsExample
 
-1) The sequence $\{1,1,1,\ldots\}$ has the generating series $\displaystyle\sum_{n=0}^{\infty}x^n$ which converges for $|x|<1$ with sum $\dfrac{1}{1-x}$. We have
+1) The sequence $(1,1,1,\ldots)$ has the generating series $\displaystyle\sum_{n=0}^{\infty}x^n$ which converges for $|x|<1$ with sum $\dfrac{1}{1-x}$. We have
 
 $$
 \frac{1}{1-x}=\sum_{n=0}^{\infty}=1+x+x^2+\cdots,\quad |x|<1.
 $$
 
-2) A generating series for the natural numbers $\{n\}_{n=0}^{\infty}$ is $\displaystyle\sum_{n=0}^{\infty}nx^n$. Applying the ratio test
+2) A generating series for the natural numbers $(n)_{n=0}^{\infty}$ is $\displaystyle\sum_{n=0}^{\infty}nx^n$. Applying the ratio test,
 
 $$
-\lim\limits_{n\to\infty}\left|\frac{n+1}{n}\right|=1
+\lim\limits_{n\to\infty}\left|\frac{n+1}{n}\right|=1,
 $$
 
 we conclude that the series absolutely converges for $|x|<1$. Note that $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}$ for $|x|<1$. Differentiating we obtain that $\displaystyle\frac{1}{(1-x)^2}=\sum_{n=1}^{\infty}nx^{n-1}$ for $|x|<1$. We conclude that for $|x|<1$
@@ -40,9 +40,9 @@ $$
 \frac{x}{(1-x)^2}=\sum_{n=0}^{\infty}nx^n=0+x+2x^2+3x^3+\cdots
 $$
 
-is a generating function for the sequence of the natural numbers $\{n\}_{n=0}^{\infty}$.
+is a generating function for the sequence of the natural numbers $(n)_{n=0}^{\infty}$.
 
-3) The generating function for the sequence $\{\frac{1}{n!}\}_{n=0}^{\infty}$ equals
+3) The generating function for the sequence $\left(\frac{1}{n!}\right)_{n=0}^{\infty}$ equals
 
 $$
 1+x+\frac{1}{2}x^2+\frac{1}{6}x^3+\cdots=\sum_{n=0}^{\infty}\frac{1}{n!}x^n=e^x,\quad x\in\mathbb{R}.
@@ -50,14 +50,14 @@ $$
 
 :::
 
-In this section we will study the sequence of {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>`, but we will start with the sequence of so-called *harmonic numbers*.
+Later in this section we will study the sequence of {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>`, but we will start with the sequence of so-called *harmonic numbers*.
 
 ## The harmonic numbers
 
-We have seen the {prf:ref}`harmonic series <Ex:Series:HarmonicSeries>` $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$ as an example of a divergent series although the general term tends to zero. The partial sums
+We have seen the {prf:ref}`harmonic series <Ex:Series:HarmonicSeries>` $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$ as an example of a divergent series although the general term tends to zero. The partial sums,
 
 $$
-H_n=\sum_{k=1}^n\frac{1}{k},\quad n=1,2,3,\ldots
+H_n=\sum_{k=1}^n\frac{1}{k},\quad n=1,2,3,\ldots,
 $$
 
 are called the **harmonic numbers**. The first ten are
