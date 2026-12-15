@@ -605,7 +605,7 @@ $$
  f_{\text{even}}(x)=\left\{\begin{array}{l}f(x),\quad&\text{if}\,x\in[0,a)\\  f(-x),\quad&\text{if}\,x\in(-a,0)\end{array}\right.
 $$
 
-is even on $(-a,a)$. It is called the **even extension of $f$** to $(-a,a)$..
+is even on $(-a,a)$. It is called the **even extension of $f$** to $(-a,a)$.
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:PropertiesFunctions:EvenOddExtension`
@@ -1040,7 +1040,7 @@ If a function is only defined on an interval of the form $[a,b)$ it is possible 
 
 ::::::{prf:theorem} Periodic extension
 :label: Thm:PropertiesFunctions:PeriodicExtension
-Let $a<b$, let $f$ be a function that is defined on $[a,b)$ and write $\ell=b-a$. Then the function 
+Let $a<b$, let $f$ be a function that is defined on $[a,b)$ and write $\ell=b-a$. Then the function given by
 
 $$
  f_{\text{ext}}(x+n\ell)=f(x)
@@ -1048,10 +1048,10 @@ $$
 
 for $x$ in $[a,b)$ and an integer $n$ is a periodic function with period $\ell$. It is called the **periodic extension of $f$**.
 
-Equivalently, we can define the period extension of $f$ by writing
+Equivalently, we can define the periodic extension of $f$ by writing
 
 $$
- f_{\text{ext}}(x)=\begin{cases}f(x),\quad&\text{if}\ x\in[a,b)\\ f_{\text{ext}}(x+2),\quad&\text{if}\ x<a,\\ f_{\text{ext}}(x-2),\quad&\text{if}\ x\geq b.\end{cases}
+ f_{\text{ext}}(x)=\begin{cases}f(x),\quad&\text{if}\ x\in[a,b)\\ f_{\text{ext}}(x+\ell),\quad&\text{if}\ x<a,\\ f_{\text{ext}}(x-\ell),\quad&\text{if}\ x\geq b.\end{cases}
 $$
 ::::::
 
