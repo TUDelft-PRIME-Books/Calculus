@@ -50,6 +50,11 @@ sphinx:
         "\\erf": "\\operatorname{erf}"
         "\\ooline": "\\overline{\\overline{#1}}"
         "\\uuline": "\\underline{\\underline{#1}}"
+        "\\dEval": "\\rule[-0.80em]{0.06em}{2.22em}\\,{\\vphantom{\\int}}_{#1}^{#2}"
+        "\\iEval": "\\rule[-0.31em]{0.045em}{1.11em}\\,{\\vphantom{\\int}}_{#1}^{#2}"
+        "\\sEval": "\\rule[-0.22em]{0.04em}{0.80em}\\,{\\vphantom{\\int}}_{#1}^{#2}"
+        "\\ssEval": "\\rule[-0.16em]{0.035em}{0.60em}\\,{\\vphantom{\\int}}_{#1}^{#2}"
+        "\\eval": "\\mathchoice{\\dEval{#1}{#2}}{\\iEval{#1}{#2}}{\\sEval{#1}{#2}}{\\ssEval{#1}{#2}}"
     teachbooks_questions:
       feedbacks:
         multiple-choice:
