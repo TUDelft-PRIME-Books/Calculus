@@ -798,6 +798,40 @@ The even periodic extension $f_{\text{even}}$ is an example of a *triangular wav
 
 ::::::
 
+::::{question}
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: question
+:showanswer:
+:columns: 1 1 1 1
+
+{numref}`Fig:Series:PollingQuestion` shows two periodic extensions, $A$ and $B$, of the same function $f$ defined on $[0,2]$. Both have period $4$. Which statement is correct?
+---
+[x] A is even, so its Fourier series is a cosine series. B is odd, so its Fourier series is a sine series, and the Gibbs phenomenon occurs near its jumps.
+> Correct! A is continuous, so its partial sums converge nicely. B has jump discontinuities, so its partial sums overshoot near them. At a jump, the series of B converges to the average of the values on both sides.
+
+[ ] A is odd, so its Fourier series is a sine series. B is even, so its Fourier series is a cosine series.
+> Not quite. You have swapped them. Check which graph is symmetric about the $y$-axis and which graph is symmetric about the origin.
+
+[ ] A and B are both periodic with period $4$, so both Fourier series contain sine and cosine terms.
+> Not quite. An even function has only cosine terms and an odd function has only sine terms.
+
+[ ] A is even, so its Fourier series is a cosine series. The Gibbs phenomenon occurs for both A and B, because both graphs have sharp points at $x=0$.
+> Not quite. The Gibbs phenomenon only occurs at jump discontinuities. A sharp corner in a continuous function does not cause it.
+---
+Look at where each graph is continuous and what it does at $x=0$.
+:::
+::::
+
+:::{applet}
+:url: calculus/fourier_series/parabolic_wave
+:name: Fig:Series:PollingQuestion
+:class: dark-light
+
+Two periodic extensions $A$ and $B$ (_use the switch_) of the same function $f$ defined on $[0,2]$. Both have period $4$.
+:::
+
 ## Grasple exercises
 
 ::::{grasple}
