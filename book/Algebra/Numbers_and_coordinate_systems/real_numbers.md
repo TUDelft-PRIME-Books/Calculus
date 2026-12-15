@@ -6,8 +6,8 @@ In this section we cover
 
 - Start from natural numbers (includes $0$), integers, rational numbers, and and with real numbers
 - Arithmetic operations (addition, subtraction, multiplication and division)
+- Ceil and floor functions
 - Intervals
-- Set notation (union, intersection, difference)
 - Equations (including quadratic). Includes: completing the square
 - Absolute values
 - Inequalities (including quadratics and absolute values)
