@@ -41,7 +41,7 @@ $$
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:Orthogonality`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 
 Using the product formula $\cos(a)\cos(b)=\frac{1}{2}\left(\cos(a-b)+\cos(a+b)\right)$ (see {prf:ref}`Thm:Trigonometry:ProductFormulas`) we obtain for $m\neq n$
 
@@ -232,17 +232,15 @@ x, & 0 \leq x < 2,
 
 You can see the graph of this function in {numref}`Fig:Series:FourierExample1`. We have also shown the graph of the derivative of this function.
 
-:::{figure} Images/Fig-Series-FourierExample1.png
+:::{applet}
+:url: calculus/fourier_series/ramp_wave
 :name: Fig:Series:FourierExample1
+:class: dark-light
 
 The graph of the function $f$ and it's derivative $f'$ from Equation {eq}`Eq:Series:FourierExample1`.
 :::
 
-:::{todo}
-Replace {numref}`Fig:Series:FourierExample1` with an applet. Note that in the current image the function is incorrect, only the shape is correct.
-:::
-
-The function $f$ is piecewise continuous on $[-2,2]$ and it is periodic with period $4$. The derivative of $f$ is piecewise continuous on $(-2,2)$ and has only one discontinuity at $x=0$. 
+The function $f$ is piecewise continuous on $[-2,2]$ and it is periodic with period $4$. The derivative of $f$ is piecewise continuous on $(-2,2)$, has only one discontinuity at $x=0$ and it is periodic with period $4$. 
 ::::
 
 The following theorem states that both $f$ and $f'$ being piecewise continuous is sufficient for the convergence of the Fourier series to $f$. 
@@ -324,15 +322,12 @@ This means that the Fourier series of $f$ converges to $f$ at all points except 
 
 Similar to how we plotted Taylor polynomials to approximate a Taylor series, this result can also be visualised by plotting partial sums of the Fourier series of $f$ together with the function $f$ itself. The Fourier series is an infinite series, so we cannot plot it directly. However, we can plot the Fourier series truncated at some finite number of terms, which gives us an approximation, which we did in {numref}`Fig:Series:FourierExample2`. You can decrease or increase the number of terms in the series to see how the approximation changes by changing the value of $N$.
 
-:::{figure} Images/Fig-Series-FourierExample2.png
+:::{applet}
+:url: calculus/fourier_series/ramp_wave_and_truncated_Fourier_series
 :name: Fig:Series:FourierExample2
+:class: dark-light
 
 The graph of the function $f$ from {prf:ref}`Ex:Series:FourierExample1` together with the Fourier series of $f$ truncated at $N=5$ (initially).
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:FourierExample2` with an applet, where you can change the value of $N$ to see how the approximation changes.
-
 :::
 
 Note that for larger $N$ the Fourier series of $f$ converges to $f$ at all points except for points of the form $x=2+4k$ for any integer $k$, where it converges to $1$, the average of $0$ and $2$. In particular, near these points you can see that the Fourier series of $f$ oscillates around the value of $f$ with increasing amplitude.
@@ -344,7 +339,7 @@ Note that for larger $N$ the Fourier series of $f$ converges to $f$ at all point
 
 The phenomenon that the truncated Fourier series of a function with a jump discontinuity oscillates around the value of the function near the point of discontinuity producing an overshoot and undershoot of the jump height is called the **Gibbs phenomenon**.
 
-It turns out that this overshoot and undershoot of rougly $9\%$ never disappears as more terms are added.
+It turns out that this overshoot and undershoot of roughly $9\%$ never disappears as more terms are added.
 
 This _Gibbs phenomenon_ is named after the American scientist [Josiah Willard Gibbs (1839-1903)](https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs).
 
@@ -441,17 +436,14 @@ $$
 \frac{1}{2}+\sum_{n=1}^{\infty}\frac{1-(-1)^n}{n\pi}\sin(nx)=\frac{1}{2}+\frac{2}{\pi}\sum_{k=1}^{\infty}\frac{\sin\left((2k-1)x\right)}{2k-1}.
 $$
 
-A plot of some partial sums of this series can be found in {numref}`Fig:Series:SquareWaveFourier`.
+A plot of the partial sums with $N=5$ of this series can be found in {numref}`Fig:Series:SquareWaveFourier`. Change the value of $N$ by dragging the slider. 
 
-:::{figure} Images/fourier1.png
+:::{applet}
+:url: calculus/fourier_series/square_wave_and_truncated_Fourier_series
 :name: Fig:Series:SquareWaveFourier
-:width: 50%
+:class: dark-light
 
-A square wave and a partial sum of its Fourier series.
-:::
-
-:::{todo}
-Replace {numref}`Fig:Series:SquareWaveFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
+A square wave together with the corresponding Fourier series truncated at $N=5$ (initially).
 :::
 
 Notice that around the jump points the _Gibbs phenomenon_ is visible.
@@ -657,17 +649,17 @@ $$
 f(x)=\frac{2}{3}+\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}\cos(n\pi x)\;\text{for all}\;x\in\mathbb{R}.
 $$
 
-As you can see in {numref}`Fig:Series:RectifiedSineFourier`, where we have plotted some partial sums of the Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur.
+As you can see in {numref}`Fig:Series:RectifiedCosineFourier`, where we have plotted some partial sums of the Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur.
 
 :::{figure} Images/fourier3.png
-:name: Fig:Series:RectifiedFourier
+:name: Fig:Series:RectifiedCosineFourier
 :width: 50%
 
 A full-wave rectified wave.
 :::
 
 :::{todo}
-Replace {numref}`Fig:Series:RectifiedFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
+Replace {numref}`Fig:Series:RectifiedCosineFourier` with an applet, where you can change the value of $N$ to see how the approximation changes.
 :::
 
 For $x=0$ {prf:ref}`Fourier's convergence theorem <Thm:Series:FourierConvergence>` implies:
