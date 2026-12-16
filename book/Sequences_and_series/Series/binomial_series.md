@@ -668,6 +668,7 @@ $$
 :admonition:
 :class: question
 :showanswer:
+:columns: 1 1 1 1
 
 For which values of $\alpha$ does the binomial series $\displaystyle\sum_{n=0}^{\infty}\binom{\alpha}{n}x^n$ of $(1+x)^{\alpha}$ consist of only finitely many nonzero terms?
 ---
