@@ -118,29 +118,14 @@ For $n=2$ we have $k=0$, $k=1$ and $k=2$ leading to $\displaystyle\binom{2}{0}=1
 
 Etcetera. Note that $\displaystyle\binom{n}{k}=\binom{n}{n-k}$ for $k=0,1,2,\ldots,n$.
 
-This leads to the following triangular table.
+This leads the triangular table shown in {numref}`Fig:Series:PascalsTriangle`.
 
-:::{figure-start}
+:::{applet}
+:url: calculus/binomial_series/Pascal’s_triangle
 :name: Fig:Series:PascalsTriangle
-:align: center
+:class: dark-light
 
-The first eight rows of Pascal's triangle. The numbers between brackets indicate the value of $n$.
-:::
-
-$$
-\begin{array}{cllccccccccccccccc}
-(0)&&&&&&&&&& 1\\[2.5mm]
-(1)&&&&&&&&& 1 && 1\\[2.5mm]
-(2)&&&&&&&& 1 && 2 && 1\\[2.5mm]
-(3)&&&&&&& 1 && 3 && 3 && 1\\[2.5mm]
-(4)&&&&&& 1 && 4 && 6 && 4 && 1\\[2.5mm]
-(5)&&&&& 1 && 5 && 10 && 10 && 5 && 1\\[2.5mm]
-(6)&&&& 1 && 6 && 15 && 20 && 15 && 6 && 1\\[2.5mm]
-(7)&&&1 && 7 && 21 && 35 && 35 && 21 && 7 && 1
-\end{array}
-$$
-
-:::{figure-end}
+The first $N$ rows of Pascal's triangle. The numbers between brackets on the left indicate the value of $n$. Use the slider to generate more or less rows.
 :::
 
 This triangle is called **Pascal's triangle**, named after the French mathematician [Blaise Pascal (1623-1662)](https://en.wikipedia.org/wiki/Blaise_Pascal).
@@ -182,7 +167,7 @@ We can also give an elegant combinatorial proof of Pascal's identity.
 
 Consider a society with a chair person and $n$ other members. They have decided to hold an election of a committee consisting of $k$ members. Then there are $\displaystyle\binom{n+1}{k}$ possibilities to select those $k$ members out of the $n+1$ members (including the chair person) of the society.
 
-Now we distinguish two cases: the chair person is selected to be part of the committee or not. If the chair person will be a member of the committe, the other $k-1$ members should be elected from the other $n$ members. If the chair person will not be a member of the committee, all $k$ members of the committee should be elected from the other $n$ members. Therefore, the number of possibilites equals $\displaystyle\binom{n}{k-1}+\binom{n}{k}$.
+Now we distinguish two cases: the chair person is selected to be part of the committee or not. If the chair person will be a member of the committee, the other $k-1$ members should be elected from the other $n$ members. If the chair person will not be a member of the committee, all $k$ members of the committee should be elected from the other $n$ members. Therefore, the number of possibilities equals $\displaystyle\binom{n}{k-1}+\binom{n}{k}$.
 
 This proves that $\displaystyle\binom{n+1}{k}=\binom{n}{k-1}+\binom{n}{k}$.
 :::
@@ -266,17 +251,13 @@ $$
 
 The {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>` appear in Pascal's triangle as follows:
 
-:::{figure} Images/fibonacci.png
-:width: 75%
+:::{applet}
+:url: calculus/binomial_series/Pascal’s_triangle_and_the_Fibonacci_numbers
 :name: Fig:Series:FibonacciPascal
-:align: center
+:class: dark-light
+:nonumber:
 
-The Fibonacci numbers appearing in Pascal's triangle.
-:::
-
-:::{todo}
-Replace the image in {numref}`Fig:Series:FibonacciPascal` with a $\LaTeX$ version if possible. Perhaps using `tikz` commands and [Jupyter-TikZ
-](https://jupyter-tikz.readthedocs.io/stable/)
+The Fibonacci numbers appearing in the first $N$ rows of Pascal's triangle. The numbers between brackets on the left indicate the value of $n$. Use the slider to generate more or less rows.
 :::
 
 The finite summations leading to a Fibonacci number can be written as $F_n=\displaystyle\sum_{k=0}^{\lfloor\frac{n-1}{2}\rfloor}\binom{n-k-1}{k}$ for $n=1,2,3,\ldots$. Here $\lfloor{\alpha}\rfloor$ denotes the greatest integer less than or equal to $\alpha$. This is equivalent to
@@ -457,7 +438,7 @@ This Taylor series expansion of $(1+x)^{\alpha}$ around $x=0$ is called a **bino
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:Series:BinomialSeries`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 
 The proof of this theorem is by construction of the Taylor series expansion of $f(x)=(1+x)^{\alpha}$ around $x=0$ as we have done above. Then it remains to show that the radius of convergence of this Taylor series expansion equals $R=1$ and that its sum equals $(1+x)^{\alpha}$.
 
@@ -680,6 +661,27 @@ $$
 $$
 
 ::::::
+
+::::{question}
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: question
+:showanswer:
+
+For which values of $\alpha$ does the binomial series $\displaystyle\sum_{n=0}^{\infty}\binom{\alpha}{n}x^n$ of $(1+x)^{\alpha}$ consist of only finitely many nonzero terms?
+---
+[ ] For every real number $\alpha$.
+> For example, for $\alpha=\frac{1}{2}$ none of the coefficients $\binom{\frac{1}{2}}{n}$ is zero, so the series does not terminate.
+[x] Only for $\alpha=0,1,2,3,\ldots$
+> For a nonnegative integer $\alpha$, the coefficient $\binom{\alpha}{n}$ contains the factor $\alpha-\alpha=0$ as soon as $n>\alpha$, so the series reduces to the polynomial from the binomial theorem.
+[ ] Only for $\alpha>0$.
+> For $\alpha=\frac{1}{2}$ we have $\alpha>0$, but the series still has infinitely many nonzero terms.
+[ ] Only for $\alpha<0$.
+> For negative $\alpha$, such as $\alpha=-1$, we obtain $\sum_{n=0}^{\infty}(-1)^nx^n$, which is an infinite series.
+---
+Take a moment to reflect: why does the binomial series for a non-integer $\alpha$ have radius of convergence $1$?
+::::
 
 ## Grasple exercises
 
