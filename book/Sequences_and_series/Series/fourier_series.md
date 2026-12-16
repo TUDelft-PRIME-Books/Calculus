@@ -137,6 +137,10 @@ $$
 f(x)=\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right).
 $$
 
+:::{note}
+We also assume that the series can be integrated term by term. This is not a trivial assumption. However, just as for power series (see {prf:ref}`Thm:Series:DifferentiationIntegration`) a Fourier series can be integrated term by term. We will not prove this.
+:::
+
 Then integration gives
 
 $$

@@ -20,12 +20,12 @@ Let $A$ and $B$ be sets. Then the **product set** $A\times B$ is the set of all 
 ::::::
 
 
-## Mathematical induction
+## Proofs by induction
 
-Sometimes we will consider a statement $S_n$ in terms of an integer $n$. In order to prove that the statement holds for all $n\in\mathbb{N}$ we often use the **principle of mathematical induction**, which is explained in the following theorem.
+Sometimes we will consider a statement $S_n$ in terms of an integer $n$. In order to prove that the statement holds for all $n\in\mathbb{N}$ we often use **induction**, which is explained in the following theorem.
 
-::::::{prf:theorem} Principle of mathematical induction
-:label: Thm:Algebra:MathematicalInduction
+::::::{prf:theorem} Induction
+:label: Thm:Algebra:Induction
 
 Let $S_n$ be a statement for all integers $n$ larger than or equal to $p$.
 
@@ -44,5 +44,7 @@ then $S_n$ is true for all integers $n\geq p$.
 ::::::{note}
 This procedure describes the *domino effect*. Since $S_p$ is true, the second condition with $k=p$ implies that $S_{p+1}$ is true as well. Then, using the second condition with $k=p+1$ we conclude that $S_{p+2}$ is true. Again, using the second condition with $k=p+2$, we conclude that $S_{p+3}$ is true. This procedure can be followed indefinitely.
 
-More information about the principle of mathematical induction can be found in [Section 3.4. Mathematical Induction of the book Delftse Foundations of Computation](https://interactivetextbooks.tudelft.nl/delftse-foundations-of-computation/content/logic/induction.html).
+Sometimes the procedure is also referred to as *mathematical induction* or the *principle of mathematical induction*. One can even distinguish between different forms of *induction*. However, since these are all equivalent, we do not so in this book.
+
+More information about induction can be found in [Section 3.4. Mathematical Induction of the book Delftse Foundations of Computation](https://interactivetextbooks.tudelft.nl/delftse-foundations-of-computation/content/logic/induction.html).
 ::::::

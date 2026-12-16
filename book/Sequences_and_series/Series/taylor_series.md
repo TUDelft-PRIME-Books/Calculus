@@ -324,7 +324,7 @@ This is called **Lagrange's form of the remainder term**.
 :::{admonition} Proof of {prf:ref}`Thm:Series:TaylorRemainder`
 :class: tudproof, dropdown, full-width-dropdown
 
-We use the principle of mathematical induction.
+We use {prf:ref}`induction <Thm:Algebra:Induction>`.
 
 First consider $n=0$:
 
@@ -362,7 +362,7 @@ $$
 
 This proves the first part of the theorem.
 
-For the second part, we also use the principle of mathematical induction.
+For the second part, we also use {prf:ref}`induction <Thm:Algebra:Induction>`.
 
 For $n=0$ we have: $R_0(x)=f(x)-T_0(x)=f(x)-f(a)$. Now we use the {prf:ref}`mean value theorem <Thm:MinMax:MVT>` to conclude that
 
