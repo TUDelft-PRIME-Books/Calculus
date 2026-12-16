@@ -510,7 +510,7 @@ Then, if the series converges at $x=a+R$, then $\displaystyle\sum_{n=0}^{\infty}
 ::::::{note}
 This is sometimes also called *Abel's continuity theorem*.
 
-We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analyis.
+We skip the proof of this theorem. The proof, which is outside the scope of this book, can be found in books on advanced calculus or analysis.
 ::::::
 
 ::::::{prf:example}
@@ -689,35 +689,40 @@ $$
 
 ::::::
 
-Sometimes, a function might be defined by its power series representation only. Then, properties of the power series representation can be used to find properties of the function.
+:::::{margin}
+::::{figure} Images/Drumhead.png
+:name: Fig:PowerSeries:Drumhead
 
-An example of such a function is the so-called *Bessel function*.
+A drum.
+::::
+:::::
 
-::::::{prf:example} Bessel functions
-:label: Ex:Series:Bessel
+Sometimes, a function might be defined by its power series representation. Then, properties of the power series representation can be used to find properties of the function.
 
-Consider the vibrating drumhead shown in {numref}`Fig:PowerSeries:Bessel`. The shape of the vibrating drumhead can be described by a function in *polar coordinates*. See {numref}`Sec:CoordinateSystems:PolarCoordinates`. The value of the function then describes the (positive or negative) height of the drumhead with respect to its equilibrium position.
+An example of such a function is a so-called _Bessel function_, which can be related to vibrating drumheads, for example.
 
-The motion of the drumhead can be described by a so-called *partial differential equation*. In {numref}`Sec:PartialDerivatives` we will briefly discuss these. However, it turns out that the function of two variables can be expressed as two single-variable functions, one in the radial variable and one in the angular variable, both satisfying an *ordinary differential equation*.
+Consider the drum in {numref}`Fig:PowerSeries:Drumhead`. If we would hit the drum with a drumstick, the membrane that is the drumhead will start vibrating, for example as shown in {numref}`Fig:PowerSeries:VibratingDrumhead`.
 
-The single-variable function in the radial variable is a so-called *Bessel function*. In {numref}`Sec:ODE2:Series` we will see how we can find a series representation for a solution of the differential equation that it satisfies. It turns out that there is no closed-form expression for this function. Therefore, it can only be defined by a power series.
-
-:::{figure} Images/bessel.gif
-:width: 50%
-:name: Fig:PowerSeries:Bessel
-:align: center
+:::{applet}
+:url: calculus/power_series/vibrating_drumhead
+:name: Fig:PowerSeries:VibratingDrumhead
+:class: dark-light
 
 The motion of a vibrating drumhead.
-Source: https://en.wikipedia.org/wiki/Vibrations_of_a_circular_membrane.
 :::
 
-:::{todo}
-Replace {numref}`Fig:PowerSeries:Bessel` by our own applet, or our own animation, or improve the referencing using MetaData.
-:::
+The shape of the vibrating drumhead can be described by a function $u$ of _time_ and position, where *polar coordinates*, see {numref}`Sec:CoordinateSystems:PolarCoordinates`, are most commonly used to denote the position. The value $u(r,\theta,t)$ of the function $u$ then describes the (positive or negative) height of the drumhead with respect to its equilibrium position, i.e. in rest, at a position $(x,y)$ with polar coordinates $(r,\theta)$ and time $t$.
 
-The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) introduced these kind of functions when solving Kepler's equation for describing planetary motion. Later, these Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course, the shape of a vibrating drumhead.
+The motion of the drumhead can be described by a so-called *partial differential equation* for the function $u$. In {numref}`Sec:PartialDerivatives` we will briefly discuss this. However, it turns out that the function of three variables can be expressed as linear combinations of products of three single-variable functions. Each product consists of one function in the radial variable $r$, one in the angular variable $\theta$ and one in the time variable $t$, all satisfying an *ordinary differential equation*.
 
-The **Bessel function** $J_0(x)$ of the first kind of order $0$ is defined by: 
+The single-variable functions in $\theta$ and $t$ are given by homogeneous second-order linear ordinary differential equations with constant coefficients, which are treated in {numref}`Sec:ODE2:Homogeneous`. For now we ignore these functions, and focus on the function in the radial variable $r$.
+
+The single-variable function in the radial variable is a so-called *Bessel function*. In {numref}`Sec:ODE2:Series` we will see how we can find a series representation for a solution of the differential equation that it satisfies. It turns out that there is no closed-form expression for this function. It can, however, be defined by a power series.
+
+::::::{prf:example}
+:label: Ex:Series:Bessel
+
+One of the most commonly used Bessel functions is the **Bessel function** $J_0(x)$ of the first kind of order $0$, which is defined by: 
 
 $$
 J_0(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n}}{2^{2n}(n!)^2}.
@@ -741,24 +746,37 @@ $$
 \begin{align*}
 J_0'(x)&=\sum_{n=1}^{\infty}\frac{(-1)^n(2n)x^{2n-1}}{2^{2n}(n!)^2}\\
 &=\sum_{n=1}^{\infty}\frac{(-1)^nx^{2n-1}}{2^{2n-1}n!(n-1)!}\\
-&=\sum_{n=0}^{\infty}\frac{(-1)^{n+1}x^{2n+1}}{2^{2n+1}(n+1)!n!}\\
-&=-J_1(x),
+&=\sum_{n=0}^{\infty}\frac{(-1)^{n+1}x^{2n+1}}{2^{2n+1}(n+1)!n!}. \\
 \end{align*}
+$$
+
+This last power series is exactly minus the **Bessel function** $J_1(x)$ of the first kind of order $1$, so we have found the relation
+
+$$
+J_0'(x) = -J_1(x),
 $$
 
 where
 
 $$
-J_1(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2^{2n+1}(n+1)!n!}
+J_1(x)=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2^{2n+1}(n+1)!n!}.
 $$
 
-denotes the Bessel function of the first kind of order $1$.
+{numref}`Fig:PowerSeries:BesselHalf` shows the graphs of $J_0(x)$ and $J_1(x)$.
 
-:::{todo}
-Insert an applet showing the graphs of both $J_0(x)$ and $-J_1(x)$.
+:::{applet}
+:url: calculus/power_series/Bessel_functions_0_and_1
+:name: Fig:PowerSeries:BesselHalf
+:class: dark-light
+
+The graphs of the functions $J_0(x)$, the Bessel function of the first kind of order $0$, and $J_1(x)$, the Bessel function of the first kind of order $1$.
 :::
 
 ::::::
+
+::::{note}
+The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) originally introduced these Bessel functions when solving Kepler's equation for describing planetary motion. Later, the Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course, the shape of a vibrating drumhead.
+::::
 
 :::{question}
 :type: short-answer
