@@ -35,7 +35,7 @@ The applet should have a parameter in the url to set the initial number of terms
 As you can see, the terms of the sequence $(a_n)$ seem to keep going up, the terms of the sequence $(b_n)$ seem to keep going down, but are staying above zero, and the terms of the sequence $(c_n)$ seem to switch between two values. These observations can also be described using some terminology, which we will define next:
 
 ::::{prf:definition}
-:label: Def:PropertiesOfSequences:Affirming
+:label: Def:PropertiesOfSequences:IncreasingDecreasing
 
 A sequence $(a_n)_{n=p}^{\infty}$ is called **strictly increasing** or just **increasing** if $a_{n+1} > a_n$ for all $n\geq p$.
 
@@ -50,7 +50,7 @@ A sequence $(a_n)_{n=p}^{\infty}$ is called **ultimately decreasing** if there e
 Moreover, we also have the following definitions.
 
 ::::{prf:definition}
-:label: Def:PropertiesOfSequences:Invalidating
+:label: Def:PropertiesOfSequences:NonIncreasingDecreasing
 
 A sequence $(a_n)_{n=p}^{\infty}$ is called **non-increasing** if $a_{n+1} \leq a_n$ for all $n\geq p$.
 
@@ -98,7 +98,7 @@ $$
 
 for all $n\in\{1,2,3,\ldots\}$.
 
-We conclude that the sequence $(b_n)_{n=1}^{\infty}$ is _strictly decreasing_ hence also _monotonic_.
+We conclude that the sequence $(b_n)_{n=1}^{\infty}$ is _strictly decreasing_, hence also _monotonic_.
 ::::
 
 ::::{prf:example}
@@ -190,7 +190,7 @@ $$
 
 Note that $c_2-c_1=\frac{1}{2}>0$ and $c_3-c_2=\frac{1}{8}>0$. However, $c_4-c_3=-\frac{1}{8}<0$ and $c_5-c_4=-\frac{7}{32}<0$. So this sequence is non-monotonic, but it might be ultimately decreasing.
 
-To investigate this, we consider the ratio between two consecutive terms:
+To investigate this, we consider the ratio of two consecutive terms:
 
 $$
 \begin{align*}
@@ -277,7 +277,7 @@ Let $(a_n)_{n=p}^{\infty}$ be a sequence and $f:\mathbb{R}\rightarrow\mathbb{R}$
 ::::{warning}
 :name: Warn:PropertiesOfSequences:Functions
 
-For the properties of {prf:ref}`Def:PropertiesOfSequences:Invalidating` no such theorem exists.
+For the properties of {prf:ref}`Def:PropertiesOfSequences:NonIncreasingDecreasing` no such theorem exists.
 
 ::::
 
@@ -337,45 +337,76 @@ $$
 which is negative for $x>1$. This implies that $g$ is strictly decreasing on $(1,\infty)$ and so $g(n+1)<g(n)$. Therefore, $(b_n)_{n=1}^{\infty}$ is strictly decreasing.
 ::::::
 
-If a sequence is defined by a recursive formula, it is often somewhat more difficult to show any of the properties. Not always, however, as in the next example:
+Before we give another important example, we will prove Bernoulli's inequality:
 
-::::::{prf:example}
-:label: Ex:PropertiesOfSequences:Fibonacci
+:::::{prf:lemma} Bernoulli's inequality
+:label: Lem:Sequences:Bernoulli
 
-We revisit the Fibonacci sequence from {numref}`Sec:Sequences:Fibonacci`: $\left(F_n\right)_{n=1}^{\infty}$ with $F_1=F_2=1$ and 
+For $x > -1$ and for all $n\in\mathbb{N}$ we have: $(1+x)^n\geq 1+nx$.
+:::::
 
-$$
-F_{n+2}=F_{n+1}+F_n\quad\text{for}\quad n=1,2,3,\ldots.
-$$
+:::{admonition} Proof of {prf:ref}`Lem:Sequences:Bernoulli`
+:class: tudproof, dropdown
 
-The first few terms of the Fibonacci sequence are
+We use {prf:ref}`induction <Thm:Algebra:Induction>`. For $n=0$ and $n=1$ the inequality is trivial and in fact an equality.
 
-$$
-1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, \ldots,
-$$
-
-from which we can see that after the second term it seems to keep increasing. Because we start with two positive numbers, and keep adding these positive numbers, every term in the Fibonacci sequence will be positive. For the difference of two consecutive terms we have
+Let us assume that $(1+x)^k\geq 1+kx$ holds for $x>-1$ and for some value of $k$. Then we have
 
 $$
-F_{n+2} - F_{n+1} =  F_n,
+(1+x)^{k+1}=(1+x)(1+x)^k\geq(1+x)(1+kx)=1+(k+1)x+kx^2\geq1+(k+1)x,
 $$
 
-This implies that $F_{n+2}-F_{n+1}$ is positive for all $n$ for which we are allowed to use the recursive formula.
+since $kx^2$ is positive.
 
-This is the case if $n\geq1$, and indeed we see that $F_3-F_2 = 2 - 1 = 1 > 0$. This results in the conclusion that $F_2<F_3$, $F_3<F_4$ and so on. In conclusion we can say that the Fibonacci sequence is *ultimately increasing*. Because this occurs for $n\geq2$, and $F_1=F_2$, we can also say that the Fibonacci sequence is *non-decreasing*.
+This proves that $(1+x)^n\geq 1+nx$ for $x>-1$ and for all $n=0,1,2,\ldots$.
+:::
 
-::::::
+Now we consider the following example.
 
-In many other situations the {prf:ref}`principle of mathematical induction <Thm:Algebra:MathematicalInduction>` might be helpful:
+:::::{prf:example}
+:label: Ex:Sequences:SequenceExp
+
+Consider the sequence $(a_n)_{n=1}^{\infty}$ with $a_n=\displaystyle\left(1+\frac{1}{n}\right)^n$.
+
+We will use {prf:ref}`Bernoulli's inequality <Lem:Sequences:Bernoulli>` to show that the sequence increases. Note that all terms are positive and consider the ratio of two consecutive terms
+
+$$
+\frac{a_{n+1}}{a_n}=\frac{\left(1+\frac{1}{n+1}\right)^{n+1}}{\left(1+\frac{1}{n}\right)^n}=\left(1+\frac{1}{n+1}\right)\left(\frac{1+\frac{1}{n+1}}{1+\frac{1}{n}}\right)^n.
+$$
+
+Now we have
+
+$$
+\frac{1+\frac{1}{n+1}}{1+\frac{1}{n}}=\frac{\frac{n+2}{n+1}}{\frac{n+1}{n}}=\frac{n(n+2)}{(n+1)^2}=\frac{(n+1)^2-1}{(n+1)^2}=1-\frac{1}{(n+1)^2}.
+$$
+
+Using {prf:ref}`Bernoulli's inequality <Lem:Sequences:Bernoulli>` with $x=-\dfrac{1}{(n+1)^2} > -1$ we obtain for $n\in\{1,2,3,\ldots\}$
+
+$$
+\left(1-\frac{1}{(n+1)^2}\right)^n\geq 1-\frac{n}{(n+1)^2}=\frac{(n+1)^2-n}{(n+1)^2}=\frac{n^2+n+1}{(n+1)^2}.
+$$
+
+Multiplying by $\displaystyle 1+\frac{1}{n+1}=\frac{n+2}{n+1}$ we find that
+
+$$
+\frac{a_{n+1}}{a_n}\geq\frac{n+2}{n+1}\cdot\frac{n^2+n+1}{(n+1)^2}=\frac{n^3+3n^2+3n+2}{(n+1)^3}=\frac{(n+1)^3+1}{(n+1)^3}>1.
+$$
+
+Since $\dfrac{a_{n+1}}{a_n}>1$ and $a_n>0$, we conclude that $a_{n+1}>a_n$ for $n=1,2,3,\ldots$.
+
+This proves that the sequence (strictly) increases.
+:::::
+
+If a sequence is defined by a recursive formula {prf:ref}`induction <Thm:Algebra:Induction>` might be helpful:
 
 ::::::{prf:example}
 :label: Ex:Sequences:RecurrenceExample1
 
 Consider the sequence $(a_n)_{n=1}^{\infty}$ given by $a_1=1$ and $a_{n+1}=\frac{1}{2}(a_n+5)$ for $n=1,2,3,\ldots$. 
 
-We will apply the {prf:ref}`principle of mathematical induction <Thm:Algebra:MathematicalInduction>` to show that the sequence strictly increases.
+We will apply {prf:ref}`induction <Thm:Algebra:Induction>` to show that the sequence strictly increases.
 
-To do that, we first need to reformulate what we want to show. Using {prf:ref}`Def:PropertiesOfSequences:Affirming`, we see that we must show that $a_{n+1} > a_n$ for all $n=1,2,3,\ldots$. So our statement $S_n$ is $a_{n+1} > a_n$.
+To do that, we first need to reformulate what we want to show. Using {prf:ref}`Def:PropertiesOfSequences:IncreasingDecreasing`, we see that we must show that $a_{n+1} > a_n$ for all $n=1,2,3,\ldots$. So our statement $S_n$ is $a_{n+1} > a_n$.
 
 First, consider $n=1$. Then the statement $S_1$ is $a_2>a_1$. Because we have $a_1=1$ and $a_2=3$, so $a_2>a_1$. This means our first statement $S_1$ is true.
 
@@ -397,9 +428,9 @@ Consider the sequence $(b_n)_{n=1}^{\infty}$ given by $b_1=10$ and $b_{n+1}=\sqr
 
 We want to prove that $b_{n+1} < b_n$ for all $n=1,2,3,\ldots$.
 
-We again use the {prf:ref}`principle of mathematical induction <Thm:Algebra:MathematicalInduction>`.
+Again we use {prf:ref}`induction <Thm:Algebra:Induction>`.
 
-For $n=1$ we have $b_2=4<10=b_1$. So the first condition of {prf:ref}`Thm:Algebra:MathematicalInduction` is satisfied.
+For $n=1$ we have $b_2=4<10=b_1$. So the first condition of {prf:ref}`Thm:Algebra:Induction` is satisfied.
 
 Now, suppose that $b_{k+1} < b_k$ for a certain value of $k$, then we have
 
@@ -410,7 +441,7 @@ $$
 This shows that $b_{n+1} < b_n$ for all $n=1,2,3,\ldots$ and so the sequence is *strictly decreasing*.
 ::::::
 
-Even if a sequence is strictly increasing, strictly decreasing, non-increasing or non-decreasing, this does not mean that a sequence will attain a very positive or a very negative value. This concept is called the boundedness of sequences, which we will discuss next. 
+Another important property of sequences is whether it is bounded or not. This concept is called the boundedness of sequences, which we will discuss next. 
 
 ## Bounded sequences
 
@@ -444,21 +475,11 @@ In this figure, you can clearly see that the first sequence keeps on increasing 
 :::{prf:definition}
 :label: Def:Sequences:Bounded
 
-We define the follow affirming terms:
-
 - A sequence $(a_n)_{n=p}^{\infty}$ is called **bounded above** if there exists a number $M$ such that $a_n\leq M$ for all $n\geq p$.
 
 - A sequence $(a_n)_{n=p}^{\infty}$ is called **bounded below** if there exists a number $m$ such that $m\leq a_n$ for all $n\geq p$.
 
 - A sequence is called **bounded** if it is *both bounded above and bounded below*.
-
-We define the follow invalidating terms:
-
-- A sequence is called **unbounded above** if it is *not bounded above*.
-
-- A sequence is called **unbounded below** if it is *not bounded below*.
-
-- A sequence is called **unbounded** if it is *either unbounded below or unbounded below*.
 
 ::::::
 
@@ -476,18 +497,18 @@ For several of the common types of sequences of {numref}`Sec:Sequences:Types` we
 - A *geometric sequence* is neither bounded above nor bounded below if the common ratio $r$ satisfies $|r|>1$.
 ::::
 
-The next example gives some quick examples of sequences and their bounds.
+We give some quick examples of sequences and their bounds.
 
 ::::::{prf:example}
-1) The sequence $1,2,3,4,5,\ldots$ of positive integers is *bounded below* with $m\leq1$ and *unbounded above*, making it also *unbounded*.
+1) The sequence $(1,2,3,4,5,\ldots)$ of positive integers is *bounded below* by $m\leq1$ and *unbounded above*, making it also *unbounded*.
 
-2) The geometric sequence $1,\frac{1}{2},\frac{1}{4},\frac{1}{8},\frac{1}{16},\ldots$ is *bounded above* with $M\geq1$ and *bounded below* with $m=0$, making it *bounded*.
+2) The geometric sequence $(1,\frac{1}{2},\frac{1}{4},\frac{1}{8},\frac{1}{16},\ldots)$ is *bounded above* by $M\geq1$ and *bounded below* by $m=0$, making it *bounded*.
 
-3) The arithmetic sequence $5,3,1,-1,-3,\ldots$ is *bounded above* with $M\geq5$ and *unbounded below*, making it *unbounded* too.
+3) The arithmetic sequence $(5,3,1,-1,-3,\ldots)$ is *bounded above* by $M\geq5$ and *unbounded below*, making it *unbounded*.
 
-4) The arithmetic sequence $1,3,5,7,9,\ldots$ is *bounded below* with $m\leq1$ and *unbounded above*, which makes another *unbounded* sequence.
+4) The arithmetic sequence $(1,3,5,7,9,\ldots)$ is *bounded below* by $m\leq1$ and *unbounded above*, which makes it *unbounded*.
 
-5) The harmonic sequence $1,\frac{1}{2},\frac{1}{3},\frac{1}{4},\frac{1}{5},\ldots$ is *bounded* with $M\geq1$ and $m\leq0$.
+5) The harmonic sequence $(1,\frac{1}{2},\frac{1}{3},\frac{1}{4},\frac{1}{5},\ldots)$ is *bounded above* by $M\geq1$ and *bounded below* by $m\leq0$, which makes it *bounded*.
 ::::::
 
 ::::::{prf:example}
@@ -562,7 +583,7 @@ Consider the sequence $(a_n)_{n=1}^{\infty}$ given by $a_1=1$ and $a_{n+1}=\frac
 
 We show that the sequence is bounded above.
 
-We want to prove that $a_n<M$ for some number $M$ for all $n=1,2,3,\ldots$. Let's take $M=10$ and use the {prf:ref}`principle of mathematical induction <Thm:Algebra:MathematicalInduction>` to show that $a_n<10$ for $n\geq 1$.
+We want to prove that $a_n<M$ for some number $M$ for all $n=1,2,3,\ldots$. Note the value of $M$ does not matter as long as it is large enough. Let's take $M=10$, for instance, and use {prf:ref}`induction <Thm:Algebra:Induction>` to show that $a_n<10$ for $n\geq 1$.
 
 For $n=1$ we have $a_1=1$, which definitely satisfies $a_1<10$.
 
@@ -579,21 +600,23 @@ This shows that $a_n<10$ for all $n=1,2,3,\ldots$.
 ::::::{prf:example}
 :label: Ex:Sequences:BoundedExample4
 
-Consider the sequence $(b_n)_{n=1}^{\infty}$ given by $b_1=10$ and $b_{n+1}=\sqrt{b_n+6}$ for $n=1,2,3,\ldots$. 
+Consider the sequence $(b_n)_{n=1}^{\infty}$ given by $b_1=2$ and $b_{n+1}=\displaystyle\frac{1}{2}\left(b_n+\frac{2}{b_n}\right)$ for $n=1,2,3,\ldots$. 
 
-Now we show that the sequence is bounded below.
+We show that the sequence is bounded below by $1$.
 
-Again we use the {prf:ref}`principle of mathematical induction <Thm:Algebra:MathematicalInduction>` to show that $b_n>0$ for all $n=1,2,3,\ldots$.
+Again we use {prf:ref}`induction <Thm:Algebra:Induction>` to show that $b_n>1$ for all $n=1,2,3,\ldots$.
 
-For $n=1$ we have $b_1=10>0$.
+For $n=1$ we have $b_1=2>1$.
 
-Suppose that $b_k>0$ for certain value of $k$, then we have
+Suppose that $b_k>1$ for certain value of $k$, so $b_k-1>0$, then we have
 
 $$
-b_{k+1}=\sqrt{b_k+6}>\sqrt{0+6}=\sqrt{6}>0.
+b_{k+1}-1=\frac{1}{2}\left(b_k+\frac{2}{b_k}\right)-1=\frac{b_k^2+1-2b_k}{2b_k}=\frac{(b_k-1)^2}{2b_k}.
 $$
 
-This shows that $b_n>0$ for all $n=1,2,3,\ldots$.
+Since $b_k>1>0$, we conclude that $(b_k-1)^2>0$ and $2b_k>0$ and therefore $b_{k+1}-1>0$ or $b_{k+1}>1$.
+
+This shows that $b_n>1$ for all $n=1,2,3,\ldots$.
 ::::::
 
 ## Grasple exercises
@@ -631,5 +654,14 @@ This shows that $b_n>0$ for all $n=1,2,3,\ldots$.
 :label: Grasple:134247
 :dropdown:
 :description: Show that the sequence is bounded above.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/88600522-502e-4aa2-b52a-c1efc1c13fa4?id=141566
+:label: Grasple:141566
+:dropdown:
+:description: Show that the sequence decreases.
 
 ::::

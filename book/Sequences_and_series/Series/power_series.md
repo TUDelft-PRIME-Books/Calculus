@@ -121,7 +121,7 @@ $$
 
 This implies that the series absolutely converges if $|x|<2$ and diverges if $|x|>2$.
 
-For $x=2$ the series becomes $\displaystyle\sum_{n=1}^{\infty}\left(\frac{2n}{2n+1}\right)^n$, which diverges by the test for divergence since
+For $x=2$ the series becomes $\displaystyle\sum_{n=1}^{\infty}\left(\frac{2n}{2n+1}\right)^n$, which diverges by the test for divergence since (compare with {prf:ref}`Thm:Sequences:LimitExp`)
 
 $$
 \lim_{n\to\infty}\left(\frac{2n}{2n+1}\right)^n=\lim_{n\to\infty}\left(1-\frac{1}{2n+1}\right)^n=e^{-\frac{1}{2}}=\frac{1}{\sqrt{e}}\neq0.

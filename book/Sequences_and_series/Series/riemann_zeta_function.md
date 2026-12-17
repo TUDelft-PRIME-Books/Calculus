@@ -6,9 +6,9 @@
 
 For many series it is quite difficult to find their sum even though we know that they are (absolutely) convergent. When these series often appear in applications it might useful to give these series a name and work with that.
 
-In this and the next section we cover two examples. In this section we deal with the Riemann zeta function, which can be defined for complex values of its variable. However, we will only deal with real values of this variable.
+In this and the next section we cover two examples. In this section we deal with the *Riemann zeta function*, which can be defined for complex values of its variable. However, we will only deal with real values of this variable.
 
-This Riemann zeta function appears in various branches of mathematics and its applications. Therefore, it is useful to study some of its properties.
+This *Riemann zeta function* appears in various branches of mathematics and its applications. Therefore, it is useful to study some of its properties.
 
 ## Definition and properties
 
@@ -42,6 +42,7 @@ Note that
 
 :::{math}
 :label: Eq:Series:RiemannZetaFunction1
+
 \sum_{n=0}^{\infty}\frac{1}{(2n+1)^s}=\sum_{n=1}^{\infty}\frac{1}{n^s}-\sum_{n=1}^{\infty}\frac{1}{(2n)^s}=\left(1-\frac{1}{2^s}\right)\zeta(s)
 :::
 
@@ -78,6 +79,31 @@ Both results were also obtained in the previous section on Fourier series. Compa
 
 (Sec:Series:RiemannZetFunctionApplications)=
 ## Application to certain integrals
+
+In {numref}`Sec:Series:PowerSeries` we have seen that a convergent power series can be differentiated and integrated term by term. In {numref}`Sec:Series:FourierSeries` we have mentioned that the same holds for a convergent Fourier series. It is not within the scope of this book to give proofs of these statements.
+
+In this and the next section we will consider even more general situations. We will not give the most general conditions under which interchanging (the order) of summation and integration is aloud. However, the following theorem will suffice.
+
+:::{prf:theorem}
+:label: Thm:Series:SummationIntegration
+
+If $f_n(x)\geq0$ for all $x$ and $n=1,2,3,\ldots$, then we have
+
+$$
+\int\sum_{n=1}^{\infty}f_n(x)\,dx=\sum_{n=1}^{\infty}\int f_n(x)\,dx.
+$$
+
+Otherwise, it also holds if either
+
+$$
+\sum_{n=1}^{\infty}\int|f_n(x)|\,dx<\infty\quad\text{or}\quad\int\sum_{n=1}^{\infty}|f_n(x)|\,dx<\infty.
+$$
+
+:::
+
+:::{note}
+We will not give a proof of {prf:ref}`Thm:Series:SummationIntegration`. However, it is good to realise that the interchanging of (the order) of summation and integration is not obvious.
+:::
 
 Using integration by parts we find that
 
