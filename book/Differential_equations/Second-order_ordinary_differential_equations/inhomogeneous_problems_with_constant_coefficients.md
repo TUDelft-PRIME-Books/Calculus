@@ -12,24 +12,67 @@ In this section we cover:
 - Include IVPs and BVPs examples.
 - Include examples that show when method of undetermined coefficients cannot be used and not always work (e.g. $\ldots=\sqrt{t}$).
 
+## Introduction
+
 We consider inhomogeneous second-order differential equations with *constant coefficients*
 
+:::{math}
+:label: Eq:ODE2:InhomDE
+
+ay''+by'+cy=G(x),
+:::
+
+where $a,b,c\in\mathbb{R}$, $a\neq0$ and $G(x)$ is a non-zero continuous function.
+
+The general solution $y_h(x)$ of the corresponding homogeneous differential equation can be found using the method explained in the previous section. Now, we only need an arbitrary *particular solution* $y_p(x)$ of the inhomogeneous equation to find the general solution $y(x)=y_p(x)+y_h(x)$:
+
+:::::{prf:theorem} Superposition principle
+:label: Thm:ODE2:GeneralSolution
+
+The general solution of the inhomogeneous differential equation {eq}`Eq:ODE2:InhomDE` can be written as
+
 $$
-ay''+by'+cy=G(x),\quad a,b,c\in\mathbb{R},\quad a\neq0,\quad G(x)\not\equiv0.
+y(x)=y_p(x)+y_h(x),
 $$
 
-The general solution $y_h(x)$ of the corresponding homogeneous differential equation can be found using the method explained in the previous section. So, we only need an arbitrary particular solution $y_p(x)$ of the inhomogeneous equation to find the general solution $y(x)=y_p(x)+y_h(x)$.
+where $y_p$ is a **particular solution** of Equation {eq}`Eq:ODE2:InhomDE` and $y_h$ is the general solution of the corresponding homogeneous equation or **complementary equation**
 
-**The method of undetermined coefficients**
+$$
+ay''+by'+cy=0.
+$$
 
-In some cases we will be able to find such a particular solution by guessing its form, with one or more coefficients, and then deduce the values of these coefficients by substitution. This is called the **method of undetermined coefficients**.
+:::::
+
+:::{admonition} Proof of {prf:ref}`Thm:ODE2:GeneralSolution`
+:class: tudproof, dropdown
+
+Let $y$ be any solution of Equation {eq}`Eq:ODE2:InhomDE`, then $y-y_p$ satisfies
+
+$$
+\begin{align*}
+a(y-y_p)''+b(y-y_p)'+c(y-y_p)&=ay''-ay_p''+by'-by_p'+cy-cy_p\\
+&=(ay''+by'+cy)-(ay_p''+by_p'+cy_p)\\
+&=G(x)-G(x)\\
+&=0.
+\end{align*}
+$$
+
+Hence, $y-y_p$ is a solution of the complementary solution. This proves the theorem.
+:::
+
+So, we only need to find a *particular solution* $y_p$, which is just any solution that satisfies the inhomogeneous differential equation {eq}`Eq:ODE2:InhomDE`.
+
+ ## The method of undetermined coefficients
+
+In some cases we will be able to find such a *particular solution* by guessing its form, with one or more coefficient(s), and then deduce the values of these coefficients by substitution. This is called the **method of undetermined coefficients**.
 
 This method can be applied when the right-hand side $G(x)$ is an exponential function, a polynomial, a sine, a cosine or a combination of these functions.
 
 We start with the situation that the right-hand side $G(x)$ is an exponential function. If this exponential function is not a solution of the corresponding homogeneous differential equation, we might just take a constant times the exponential equation as a 'guess' for a particular solution.
 
 ::::::{prf:example}
-:label: Ex:ODE2:InhomogeneousProblem
+:label: Ex:ODE2:InhomogeneousProblem1
+
 If $y''-2y'-8y=e^{3x}$, then $y_h(x)=c_1e^{-2x}+c_2e^{4x}$. Now take $y_p(x)=Ae^{3x}$, then we have $y_p'(x)=3Ae^{3x}$ and $y_p''(x)=9Ae^{3x}$. Substitution then gives
 
 $$
@@ -118,8 +161,8 @@ If $y''-2y'-8y=12xe^{4x}$, then $y_h(x)=c_1e^{-2x}+c_2e^{4x}$. Now take $y_p(x)=
 
 $$
 \begin{align*}
-&(16Ax^2+16Ax+16Bx+8B-8Ax^2-4Ax-8Bx-2B)e^{4x}\\
-&\quad{}(-8Ax^2-8Bx)e^{4x}=12xe^{4x}\\
+&\left(16Ax^2+16Ax+16Bx+8B-8Ax^2-4Ax-8Bx-2B\right.\\
+&\quad\quad\quad\left.{}-8Ax^2-8Bx\right)e^{4x}=12xe^{4x}\\
 &\quad\Longleftrightarrow\quad(12Ax+2A+6B)e^{4x}=12xe^{4x}\\
 &\quad\Longleftrightarrow\quad 12A=12\;\text{and}\;2A+6B=0\quad\Longleftrightarrow\quad A=1\;\text{and}\;B=-\tfrac{1}{3}.
 \end{align*}
@@ -232,9 +275,28 @@ $$
 Hence: $y_p(x)=-x\cos(3x)$ is a particular solution. Then the general solution is: $y(x)=-x\cos(3x)+c_1\cos(3x)+c_2\sin(3x)$ with $c_1,c_2\in\mathbb{R}$.
 ::::::
 
-**The method of variation of parameters**
+## The method of variation of parameters
 
 The method of variation of parameters, which can also be applied in cases were the method of undetermined coefficients will not work, can be found in books about differential equations.
+
+## Initial-value and boundary-value problems
+
+Solving initial-value and boundary-value problems is similar to the case of homogeneous, second-order, linear differential equations.
+
+:::{prf:example}
+:label: Ex:ODE2:IVP1
+
+Consider the initial-value problem $\begin{cases}y''-2y'-8y=e^{3x}\\[2.5mm]y(0)=a,\quad y'(0)=b.\end{cases}$
+
+In {prf:ref}`Ex:ODE2:InhomogeneousProblem1` we have seen that the general solution of the differential equation is $y(x)=-\frac{1}{5}e^{3x}+c_1e^{-2x}+c_2e^{4x}$ with $c_1,c_2\in\mathbb{R}$. This implies that $y'(x)=-\frac{3}{5}e^{3x}-2c_1e^{-2x}+4c_2e^{4x}$.
+
+Then the initial values imply that
+
+$$
+\begin{cases}y(0)=a\\[2.5mm]y'(0)=b\end{cases}\quad\Longleftrightarrow\quad\begin{cases}-\frac{1}{5}+c_1+c_2=a\\[2.5mm]-\frac{3}{5}-2c_1+4c_2=b\end{cases}\quad\Longleftrightarrow\quad\begin{cases}c_1+c_2=\\[2.5mm]-2c_1+4c_2=.\end{cases}
+$$
+
+:::
 
 ## (Grasple) exercises
 
