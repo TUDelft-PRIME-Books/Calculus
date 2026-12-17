@@ -679,9 +679,8 @@ For which values of $\alpha$ does the binomial series $\displaystyle\sum_{n=0}^{
 [ ] Only for $\alpha>0$.
 > For $\alpha=\frac{1}{2}$ we have $\alpha>0$, but the series still has infinitely many nonzero terms.
 [ ] Only for $\alpha<0$.
-> For negative $\alpha$, such as $\alpha=-1$, we obtain $\sum_{n=0}^{\infty}(-1)^nx^n$, which is an infinite series.
+> For negative $\alpha$, such as $\alpha=-1$, we obtain $\displaystyle\sum_{n=0}^{\infty}(-1)^nx^n$, which is an infinite series.
 ---
-Take a moment to reflect: why does the binomial series for a non-integer $\alpha$ have radius of convergence $1$?
 ::::
 
 ## Grasple exercises
