@@ -127,6 +127,14 @@ A series of the form
 :::
 
 with $L>0$ is called a **Fourier series**.
+
+The partial sum of a Fourier series, given by
+
+$$
+\frac{a_0}{2}+\sum_{n=1}^{N}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right).
+$$
+
+is called a **truncated Fourier series**.
 ::::::
 
 Fourier series are named after the French mathematician [Jean-Baptiste Joseph Fourier (1768-1830)](https://en.wikipedia.org/wiki/Joseph_Fourier), who introduced this type of series in his work on the theory of heat flow.
@@ -244,7 +252,7 @@ You can see the graph of this function in {numref}`Fig:Series:FourierExample1`. 
 The graph of the function $f$ and it's derivative $f'$ from Equation {eq}`Eq:Series:FourierExample1`.
 :::
 
-The function $f$ is piecewise continuous on $[-2,2]$ and it is periodic with period $4$. The derivative of $f$ is piecewise continuous on $(-2,2)$, has only one discontinuity at $x=0$ and it is periodic with period $4$. 
+The function $f$ is piecewise continuous on $[-2,2]$ and periodic with period $4$. The derivative of $f$ is piecewise continuous on $(-2,2)$, has only one discontinuity at $x=0$ and is periodic with period $4$. 
 ::::
 
 The following theorem states that both $f$ and $f'$ being piecewise continuous is sufficient for the convergence of the Fourier series to $f$. 
@@ -324,17 +332,17 @@ $$
 
 This means that the Fourier series of $f$ converges to $f$ at all points except for points of the form $x=2+4k$ for any integer $k$, where it converges to $1$, the average of $0$ and $2$.
 
-Similar to how we plotted Taylor polynomials to approximate a Taylor series, this result can also be visualised by plotting partial sums of the Fourier series of $f$ together with the function $f$ itself. The Fourier series is an infinite series, so we cannot plot it directly. However, we can plot the Fourier series truncated at some finite number of terms, which gives us an approximation, which we did in {numref}`Fig:Series:FourierExample2`. You can decrease or increase the number of terms in the series to see how the approximation changes by changing the value of $N$.
+Similar to how we plotted Taylor polynomials to approximate a Taylor series, this result can also be visualised by plotting the truncated Fourier series of $f$ together with the function $f$ itself, which gives us an approximation, which we used in {numref}`Fig:Series:FourierExample2`. You can decrease or increase the number of terms in the truncated Fourier series to see how the approximation changes by changing the value of $N$.
 
 :::{applet}
 :url: calculus/fourier_series/ramp_wave_and_truncated_Fourier_series
 :name: Fig:Series:FourierExample2
 :class: dark-light
 
-The graph of the function $f$ from {prf:ref}`Ex:Series:FourierExample1` together with the Fourier series of $f$ truncated at $N=5$ (initially).
+The graph of the function $f$ from {prf:ref}`Ex:Series:FourierExample1` together with the truncated Fourier series of $f$ with $N=5$ (initially).
 :::
 
-Note that for larger $N$ the Fourier series of $f$ converges to $f$ at all points except for points of the form $x=2+4k$ for any integer $k$, where it converges to $1$, the average of $0$ and $2$. In particular, near these points you can see that the Fourier series of $f$ oscillates around the value of $f$ with increasing amplitude.
+Note that for larger $N$ the truncated Fourier series of $f$ converges to $f$ at all points except for points of the form $x=2+4k$ for any integer $k$, where it converges to $1$, the average of $0$ and $2$. In particular, near these points you can see that the truncated Fourier series of $f$ oscillates around the value of $f$ with increasing amplitude.
 
 ::::
 
@@ -440,14 +448,14 @@ $$
 \frac{1}{2}+\sum_{n=1}^{\infty}\frac{1-(-1)^n}{n\pi}\sin(nx)=\frac{1}{2}+\frac{2}{\pi}\sum_{k=1}^{\infty}\frac{\sin\left((2k-1)x\right)}{2k-1}.
 $$
 
-A plot of the partial sums with $N=5$ of this series can be found in {numref}`Fig:Series:SquareWaveFourier`. Change the value of $N$ by dragging the slider. 
+A plot of the truncated Fourier series with $N=5$ can be found in {numref}`Fig:Series:SquareWaveFourier`. Change the value of $N$ by dragging the slider. 
 
 :::{applet}
 :url: calculus/fourier_series/square_wave_and_truncated_Fourier_series
 :name: Fig:Series:SquareWaveFourier
 :class: dark-light
 
-A square wave together with the corresponding Fourier series truncated at $N=5$ (initially).
+A square wave together with the corresponding truncated Fourier series with $N=5$ (initially).
 :::
 
 Notice that around the jump points the _Gibbs phenomenon_ is visible.
@@ -579,7 +587,7 @@ Hence the Fourier series of $f$ is given by
 \frac{4}{\pi}\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(n\pi x).
 :::
 
-In {numref}`Fig:Series:SawToothFourier` you can see a plot of some partial sums of this Fourier series together with the function $f$ itself. You can change the value of $N$ to see how the approximation changes.
+In {numref}`Fig:Series:SawToothFourier` you can see a plot of the truncated Fourier series together with the function $f$ itself. You can change the value of $N$ to see how the approximation changes.
 
 The function $f$ is an example of a *sawtooth wave*, which is a function that changes linearly and then jumps down or up.
 
@@ -588,7 +596,7 @@ The function $f$ is an example of a *sawtooth wave*, which is a function that ch
 :name: Fig:Series:SawToothFourier
 :class: dark-light
 
-A sawtooth wave together with the corresponding Fourier series truncated at $N=5$ (initially).
+A sawtooth wave together with the corresponding truncated Fourier series with $N=5$ (initially).
 :::
 
 Around the jump points the Gibbs phenomenon is visible.
@@ -650,14 +658,14 @@ $$
 f(x)=\frac{2}{3}+\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{(-1)^{n-1}}{n^2}\cos(n\pi x)\;\text{for all}\;x\in\mathbb{R}.
 $$
 
-As you can see in {numref}`Fig:Series:RectifiedCosineFourier`, where we have plotted a partial sum of the Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur when increasing $N$ in the figure.
+As you can see in {numref}`Fig:Series:RectifiedCosineFourier`, where we have plotted the truncated Fourier series of $f$ together with the function $f$ itself, the function $f$ is continuous and the Gibbs phenomenon does not occur when increasing $N$ in the figure.
 
 :::{applet}
 :url: calculus/fourier_series/full-wave_rectified_wave_and_truncated_Fourier_series
 :name: Fig:Series:RectifiedCosineFourier
 :class: dark-light
 
-A full-wave rectified wave together with the corresponding Fourier series truncated at $N=5$ (initially).
+A full-wave rectified wave together with the truncated Fourier series with $N=1$ (initially).
 :::
 
 For $x=0$ {prf:ref}`Fourier's convergence theorem <Thm:Series:FourierConvergence>` implies:
@@ -740,7 +748,7 @@ f(x), & 0 < x \leq 1, \\
 \end{align*}
 $$
 
-The function $f_{\text{odd}}$ turns out to be exactly the function $f$ defined in {prf:ref}`Ex:Series:FourierExample2`, which was a *sawtooth wave*. The Fourier sine series of $f_{\text{odd}}$ is given by Equation {eq}`Eq:Series:SawToothFourier` and a visualisation of the Fourier sine series of $f_{\text{odd}}$ can be found in {numref}`Fig:Series:SawToothFourier`.
+The function $f_{\text{odd}}$ turns out to be exactly the function $f$ defined in {prf:ref}`Ex:Series:FourierExample4`, which was a *sawtooth wave*. The Fourier sine series of $f_{\text{odd}}$ is given by Equation {eq}`Eq:Series:SawToothFourier` and a visualisation of the Fourier sine series of $f_{\text{odd}}$ can be found in {numref}`Fig:Series:SawToothFourier`.
 
 If we define $f_{\text{even}}$ as the even periodic extension of $f$ to $\mathbb{R}$ with period $2L=2$, we find that $f_{\text{even}}$ is given by
 
@@ -787,15 +795,15 @@ $$
 f_{\text{even}}(x)=1+\frac{4}{\pi^2}\sum_{n=1}^{\infty}\frac{(-1)^n-1}{n^2}\cos(n\pi x)\;\text{for all}\;x\in\mathbb{R}.
 $$
 
-{numref}`Fig:Series:TriangularWave` shows a plot of the partial sums of the Fourier cosine series of $f_{\text{even}}$ together with the function $f_{\text{even}}$ itself. We also included the partial sums of the Fourier sine series of $f_{\text{odd}}$ in the plot to show the difference between the two extensions.
-You can change the value of $N$ to see how the approximation changes.
+{numref}`Fig:Series:TriangularWave` shows a plot of the truncated Fourier cosine series of $f_{\text{even}}$ together with the function $f_{\text{even}}$ itself. We also included the truncated Fourier sine series of $f_{\text{odd}}$ in the plot to show the difference between the two extensions.
+You can change the value of $N$ to see how the approximations change.
 
 :::{applet}
 :url: calculus/fourier_series/triangular_wave_and_truncated_Fourier_series
 :name: Fig:Series:TriangularWave
 :class: dark-light
 
-The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ with the corresponding Fourier series truncated at $N=5$ (initially).
+The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ together with the truncated Fourier series with $N=1$ (initially).
 :::
 
 The even periodic extension $f_{\text{even}}$ is an example of a *triangular wave*.

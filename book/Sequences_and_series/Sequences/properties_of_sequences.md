@@ -9,27 +9,24 @@ In the previous section, we have defined sequences and have seen some examples, 
 
 Consider the following sequences:
 
-$$
+:::{math}
+:label: Eq:PropertiesOfSequences:Introduction
+
 \begin{array}{rcl}
 (a_n)_{n=1}^{\infty} & \text{with} & a_n=\dfrac{n}{2}, \\[2.5mm]
 (b_n)_{n=1}^{\infty} & \text{with} & b_n=\dfrac{5}{n^2}, \\[2.5mm]
 (c_n)_{n=1}^{\infty} & \text{with} & c_n=\dfrac{5}{2}+\cos(n\pi).
 \end{array}
-$$
+:::
 
-Although these sequences are all infinite, we can graph several of their terms to get a better understanding of their behaviour.
+Although these sequences are all infinite, we can graph several of their terms to get a better understanding of their behaviour, see {numref}`Fig:PropertiesOfSequences:Introduction`.
 
-```{figure} Images/Fig-PropertiesOfSequences-Introduction.png
+:::{applet}
+:url: calculus/properties_of_sequences/three_sequences
 :name: Fig:PropertiesOfSequences:Introduction
 :class: dark-light
 
-The first $10$ terms of the sequences $(a_n)$, $(b_n)$ and $(c_n)$ are plotted in the graph above.
-```
-
-:::{todo}
-Make an applet from {numref}`Fig:PropertiesOfSequences:Introduction` that allows the user to change the number of terms plotted and to zoom in and out.
-
-The applet should have a parameter in the url to set the initial number of terms shown.
+The first $N$ terms of the sequences $(a_n)$, $(b_n)$ and $(c_n)$ from Equation {eq}`Eq:PropertiesOfSequences:Introduction` are plotted in the graph above, with $N=10$ initially.
 :::
 
 As you can see, the terms of the sequence $(a_n)$ seem to keep going up, the terms of the sequence $(b_n)$ seem to keep going down, but are staying above zero, and the terms of the sequence $(c_n)$ seem to switch between two values. These observations can also be described using some terminology, which we will define next:
@@ -157,7 +154,7 @@ The last inequality reduces to $1 > 0$, which definitely is true. This shows tha
 ::::::
 
 ::::::{prf:example}
-:label: Ex:Sequences:DereasingExample
+:label: Ex:Sequences:DecreasingExample
 
 Consider the sequence $(b_n)_{n=1}^{\infty}$ with $b_n=\dfrac{2n}{n^2+1}$.
 
@@ -240,17 +237,12 @@ h(n) & = & \dfrac{5}{2}+\cos(n\pi).
 \end{array}
 $$
 
-```{figure} Images/Fig-PropertiesOfSequences-Functions.png
+:::{applet}
+:url: calculus/properties_of_sequences/three_sequences_and_their_associated_functions
 :name: Fig:PropertiesOfSequences:Functions
 :class: dark-light
 
-The first $10$ terms of the sequences $(a_n)$, $(b_n)$ and $(c_n)$ are plotted in the graph above, including the three functions $f$, $g$ and $h$ associated with these sequences.
-```
-
-:::{todo}
-Make an applet from {numref}`Fig:PropertiesOfSequences:Functions` that allows the user to change the number of terms plotted and to zoom in and out.
-
-The applet should have a parameter in the url to set the initial number of terms shown.
+The first $N$ terms of the sequences $(a_n)$, $(b_n)$ and $(c_n)$ from Equation {eq}`Eq:PropertiesOfSequences:Introduction` are plotted in the graph above, including the three functions $f$, $g$ and $h$ associated with these sequences on $[1,N]$, with $N=10$ initially.
 :::
 
 As you can see, the function $f$, just like the sequence $(a_n)$, is strictly increasing. Even better, the function $g$ is strictly decreasing, similar to how the sequence $(b_n)$ is strictly decreasing. Finally, the non-monotonic nature of the sequence $(c_n)$ is also reflected in the function $h$.
@@ -286,17 +278,12 @@ For the properties of {prf:ref}`Def:PropertiesOfSequences:NonIncreasingDecreasin
 
 We show that the sequence $(a_n)_{n=1}^{\infty}$ with $a_n=\dfrac{n}{n+1}$ is increasing by looking at an appropriate function:
 
-```{figure} Images/sequence1.png
----
-width: 50%
-name: Fig:Sequences:IncreasingExample1Function
-align: center
----
-The terms of the sequence $(a_n)$ lie on the graph of $f(x)=\dfrac{x}{x+1}$.
-```
+:::{applet}
+:url: calculus/properties_of_sequences/sequence_an_with_f
+:name: Fig:Sequences:IncreasingExample1Function
+:class: dark-light
 
-:::{todo}
-Replace {numref}`Fig:Sequences:IncreasingExample1Function` by an applet.
+The terms of the sequence $(a_n)$ lie on the graph of $f(x)=\dfrac{x}{x+1}$. The sequence is shown up to term $N$ and the function is shown in the interval $[1,N]$, where $N=10$ initially.
 :::
 
 Note that $a_n=f(n)$ if we (simply) choose $f(x)=\dfrac{x}{x+1}$. Now we have
@@ -313,18 +300,12 @@ This implies that $f$ is strictly increasing and therefore that the sequence str
 
 We show that the sequence $(b_n)_{n=1}^{\infty}$ with $b_n=\dfrac{2n}{n^2+1}$ is decreasing.
 
-```{figure} Images/sequence2.png
----
-width: 50%
-name: Fig:Sequences:IncreasingExample2Function
-align: center
-class: dark-light
----
-The terms of the sequence $(b_n)$ lie on the graph of $g(x)=\dfrac{2x}{x^2+1}$.
-```
+:::{applet}
+:url: calculus/properties_of_sequences/sequence_bn_with_g
+:name: Fig:Sequences:IncreasingExample2Function
+:class: dark-light
 
-:::{todo}
-Replace {numref}`Fig:Sequences:IncreasingExample2Function` by an applet.
+The terms of the sequence $(b_n)$ lie on the graph of $g(x)=\dfrac{2x}{x^2+1}$. The sequence is shown up to term $N$ and the function is shown in the interval $[1,N]$, where $N=10$ initially.
 :::
 
 
@@ -346,7 +327,7 @@ For $x > -1$ and for all $n\in\mathbb{N}$ we have: $(1+x)^n\geq 1+nx$.
 :::::
 
 :::{admonition} Proof of {prf:ref}`Lem:Sequences:Bernoulli`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 
 We use {prf:ref}`induction <Thm:Algebra:Induction>`. For $n=0$ and $n=1$ the inequality is trivial and in fact an equality.
 
@@ -457,17 +438,12 @@ $$
 
 {numref}`Fig:PropertiesOfSequences:Bounds` shows these sequences again, but now the first 50 terms:
 
-```{figure} Images/Fig-PropertiesOfSequences-Bounds.png
+:::{applet}
+:url: calculus/properties_of_sequences/three_sequences_with_many_terms_shown
 :name: Fig:PropertiesOfSequences:Bounds
 :class: dark-light
 
-The first $50$ terms of the sequences $(a_n)$, $(b_n)$ and $(c_n)$ are plotted in the graph above.
-```
-
-:::{todo}
-Make an applet from {numref}`Fig:PropertiesOfSequences:Bounds` that allows the user to change the number of terms plotted and to zoom in and out.
-
-The applet should have a parameter in the url to set the initial number of terms shown.
+The first $N$ terms of the sequences $(a_n)$, $(b_n)$ and $(c_n)$ from Equation {eq}`Eq:PropertiesOfSequences:Introduction` are plotted in the graph above, with $N=50$ initially.
 :::
 
 In this figure, you can clearly see that the first sequence keeps on increasing and does not seem to stop. The other two sequences do stay within some bounds. Let us formalise these observations:
@@ -516,18 +492,12 @@ We give some quick examples of sequences and their bounds.
 
 We investigate whether the sequence $(a_n)_{n=1}^{\infty}$ with $a_n=\dfrac{n}{n+1}$ has bounds.
 
-```{figure} Images/sequence1.png
----
-width: 50%
-name: Fig:Sequences:BoundedExample1
-align: center
-class: dark-light
----
-The terms of the sequence $(a_n)$ lie on the graph of $f(x)=\dfrac{x}{x+1}$.
-```
+:::{applet}
+:url: calculus/properties_of_sequences/sequence_an_with_f_and_bounds
+:name: Fig:Sequences:BoundedExample1
+:class: dark-light
 
-:::{todo}
-Replace {numref}`Fig:Sequences:BoundedExample1` by an applet.
+The terms of the sequence $(a_n)$ lie on the graph of $f(x)=\dfrac{x}{x+1}$. The sequence is shown up to term $N$ and the function is shown in the interval $[1,N]$, where $N=10$ initially. Included are two draggable horizontal lines depicting a lower and an upper bound for the sequence. Do the allowed heights match with the conclusions below?
 :::
 
 Note that $a_n=f(n)$ with $f(x)=\dfrac{x}{x+1}$. Now we have
@@ -549,18 +519,12 @@ This implies that the sequence is bounded with $M\geq1$ and $m\leq\frac{1}{2}$.
 
 Now consider the sequence $(b_n)_{n=1}^{\infty}$ with $b_n=\dfrac{2n}{n^2+1}$ and its bounds.
 
-```{figure} Images/sequence2.png
----
-width: 50%
-name: Fig:Sequences:BoundedExample2
-align: center
-class: dark-light
----
-The terms of the sequence $(b_n)$ lie on the graph of $g(x)=\dfrac{2x}{x^2+1}$.
-```
+:::{applet}
+:url: calculus/properties_of_sequences/sequence_bn_with_g_and_bounds
+:name: Fig:Sequences:BoundedExample2
+:class: dark-light
 
-:::{todo}
-Replace {numref}`Fig:Sequences:BoundedExample2` by an applet.
+The terms of the sequence $(b_n)$ lie on the graph of $g(x)=\dfrac{2x}{x^2+1}$. The sequence is shown up to term $N$ and the function is shown in the interval $[1,N]$, where $N=10$ initially. Included are two draggable horizontal lines depicting a lower and an upper bound for the sequence. Do the allowed heights match with the conclusions below?
 :::
 
 Again we turn to a function. In this case we choose $g(x)=\dfrac{2x}{x^2+1}$ so that $b_n=g(n)$ as required. Then we have
@@ -618,6 +582,37 @@ Since $b_k>1>0$, we conclude that $(b_k-1)^2>0$ and $2b_k>0$ and therefore $b_{k
 
 This shows that $b_n>1$ for all $n=1,2,3,\ldots$.
 ::::::
+
+:::{question}
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: question
+:showanswer:
+:columns: 1 1 1 1
+
+A student wants to know whether the sequence $(a_n)_{n=1}^{\infty}$ with $a_n=n+\sin(2\pi n)$ is strictly increasing. They reason as follows:
+
+```{epigraph}
+I choose $f(x)=x+\sin(2\pi x)$, so that $a_n=f(n)$. Then $f'(x)=1+2\pi\cos(2\pi x)$, which takes both positive and negative values on every interval of length $1$. So $f$ is not increasing, not even ultimately. Therefore, $(a_n)_{n=1}^{\infty}$ is not strictly increasing, not even ultimately.
+```
+
+What is the best feedback to give this student?
+
+---
+[ ] The reasoning is correct, because a sequence and an associated function always have the same monotonicity behaviour.
+> Look again at the direction of the implications in {prf:ref}`Thm:PropertiesOfSequences:Functions`. And what are the values of $a_1$, $a_2$ and $a_3$?
+
+[x] The reasoning is incorrect: a strictly increasing function gives a strictly increasing sequence, but a function that is not increasing tells us nothing about the sequence.
+> Correct! {prf:ref}`Thm:PropertiesOfSequences:Functions` only works in one direction. The sequence only "sees" $f$ at the integers, and since $\sin(2\pi n)=0$ we have $a_n=n$, which is strictly increasing, even though $f$ keeps going up and down between the integers.
+
+[ ] The conclusion is not justified here, but it would have been if $f'$ had been negative only on a single bounded interval.
+> It is true that the conclusion is not justified, but the second part fails. A function can decrease somewhere between $n$ and $n+1$ and still satisfy $f(n+1)>f(n)$. Whether this happens once or infinitely often is not the issue.
+
+[ ] The reasoning is incorrect, because derivatives can never be used to study a sequence, as $n$ only takes integer values.
+> The reasoning is indeed incorrect, but not for this reason. Look back at {prf:ref}`Ex:Sequences:IncreasingExample1Function`, where a derivative is used successfully to show that a sequence is strictly increasing. What is different here?
+---
+:::
 
 ## Grasple exercises
 
