@@ -80,7 +80,7 @@ Both results were also obtained in the previous section on Fourier series. Compa
 (Sec:Series:RiemannZetFunctionApplications)=
 ## Application to certain integrals
 
-In {numref}`Sec:Series:PowerSeries` we have seen that a convergent power series can be differentiated and integrated term by term. In {numref}`Sec:Series:FourierSeries` we have mentioned that the same holds for a convergent Fourier series. It is not within the scope of this book to give proofs of these statements.
+In {numref}`Sec:Series:PowerSeries` we have seen that a convergent power series can be differentiated and integrated term by term. In {numref}`Sec:Series:Fourier` we have mentioned that the same holds for a convergent Fourier series. It is not within the scope of this book to give proofs of these statements.
 
 In this and the next section we will consider even more general situations. We will not give the most general conditions under which interchanging (the order) of summation and integration is aloud. However, the following theorem will suffice.
 
