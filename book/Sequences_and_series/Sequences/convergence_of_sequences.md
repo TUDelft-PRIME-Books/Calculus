@@ -185,31 +185,7 @@ The sequence $(b_n)$ with $b_n=2^n$ diverges to $\infty$, because $2>1$ and it i
 The sequence $(c_n)$ with $c_n=(-1)^n$ is divergent. It does not diverge to $\infty$ or $-\infty$.
 ::::::
 
-## The usage of continuity
-
-Because of the close relation between limits of functions and the continuity of functions, we can also reuse the tools that we have developed in {numref}`Section:Continuity` to determine whether a sequence converges or diverges and to find the limit of a convergent sequence. Especially, the sequence version of {prf:ref}`Theorem:Continuity:SubstitutionInf` is worth stating explicitly:
-
-::::::{prf:theorem}
-:label: Thm:Sequences:Continuity
-
-If $\lim\limits_{n\to\infty}a_n=L$ and the function $f$ is continuous at $L$, then $\lim\limits_{n\to\infty}f(a_n)=f(L)$.
-::::::
-
-::::::{admonition} Proof of {prf:ref}`Thm:Sequences:Continuity`
-:class: tudproof, dropdown
-
-This is an immediate consequence of {prf:ref}`Theorem:Continuity:SubstitutionInf` and {prf:ref}`Thm:Sequences:LimitFunctionSequence`.
-::::::
-
-::::::{prf:example}
-1) The sequence $(a_n)$ with $a_n=\sin\left(\dfrac{1}{n}\right)$ is convergent and $\lim\limits_{n\to\infty}a_n=\sin(0)=0$.
-
-2) The sequence $(b_n)$ with $b_n=\cos\left(\dfrac{n\pi}{n+1}\right)$ is convergent and $\lim\limits_{n\to\infty}b_n=\cos(\pi)=-1$.
-
-3) The sequence $(c_n)$ with $c_n=\arctan\left(\dfrac{n+1}{n+2}\right)$ is convergent and $\lim\limits_{n\to\infty}c_n=\arctan(1)=\frac{1}{4}\pi$.
-::::::
-
-## Connecting monotonicity, boundedness and convergence
+## Monotonicity, boundedness and convergence
 
 Let us revisit {prf:ref}`Ex:Sequences:IncreasingExample1Function` and {prf:ref}`Ex:Sequences:IncreasingExample2Function` to determine whether the sequences $(a_n)$ with $a_n=\dfrac{n}{n+1}$ and $(b_n)$ with $b_n=\dfrac{2n}{n^2+1}$ are convergent or divergent and to find the limit in case they are convergent.
 
@@ -261,6 +237,7 @@ As you may expect this is not a coincidence, and in fact we have the following i
 
 ::::::{prf:theorem} Monotone convergence theorem
 :label: Thm:Sequences:MonotonicBounded
+
 Every *non-decreasing* sequence that is *bounded above* is convergent and every *non-increasing* sequence that is *bounded below* is convergent.
 ::::::
 
@@ -324,7 +301,7 @@ Consider the sequence $(b_n)_{n=1}^{\infty}$ given by $b_1=10$ and $b_{n+1}=\sqr
 
 We will show that the sequence converges and find its limit.
 
-In {prf:ref}`Ex:Sequences:RecurrenceExample2` and {prf:ref}`Ex:Sequences:BoundedExample4` we have seen that the sequence strictly decreases and is bounded below by $0$. This implies that the sequence converges. So, the limit $\lim\limits_{n\to\infty}b_n$ exists.
+In {prf:ref}`Ex:Sequences:RecurrenceExample2` we have seen that the sequence strictly decreases. Moreover, it is trivially bounded below by $0$. This implies that the sequence converges. So, the limit $\lim\limits_{n\to\infty}b_n$ exists.
 
 Let $L=\lim\limits_{n\to\infty}b_n$, then we also have $\lim\limits_{n\to\infty}b_{n+1}=L$ and
 
@@ -368,16 +345,125 @@ $$
 
 A sequence $(a_n)$ is known to be _convergent_. Which of the following statements must be true?
 ---
-[x] If $f$ is continuous and $L=\lim_{n\rightarrow\infty}a_n$, then $\lim_{n\rightarrow\infty}f(a_n)=f(L)$.
+[x] If $f$ is continuous and $L=\lim\limits_{n\rightarrow\infty}a_n$, then $\lim\limits_{n\rightarrow\infty}f(a_n)=f(L)$.
 > This is a direct application of {prf:ref}`Theorem:Continuity:SubstitutionInf`.
 [ ] If $(a_n)$ is bounded, it must be convergent.
 > Remember: boundedness alone is not enough to guarantee convergence.
 [x] $(a_n)$ is bounded.
 > Convergence guarantees that the terms eventually stay near the limit and remain bounded.
-[x] If $\lim_{n\rightarrow\infty}|a_n|=0$, then $\lim_{n\rightarrow\infty}a_n=0$.
+[x] If $\lim\limits_{n\rightarrow\infty}|a_n|=0$, then $\lim\limits_{n\rightarrow\infty}a_n=0$.
 > A sequence can only have absolute value tending to 0 if its terms tend to 0.
 ---
 ::::
+
+## The usage of continuity
+
+Because of the close relation between limits of functions and the continuity of functions, we can also reuse the tools that we have developed in {numref}`Section:Continuity` to determine whether a sequence converges or diverges and to find the limit of a convergent sequence. Especially, the sequence version of {prf:ref}`Theorem:Continuity:SubstitutionInf` is worth stating explicitly:
+
+::::::{prf:theorem}
+:label: Thm:Sequences:Continuity
+
+If $\lim\limits_{n\to\infty}a_n=L$ and the function $f$ is continuous at $L$, then $\lim\limits_{n\to\infty}f(a_n)=f(L)$.
+::::::
+
+::::::{admonition} Proof of {prf:ref}`Thm:Sequences:Continuity`
+:class: tudproof, dropdown
+
+This is an immediate consequence of {prf:ref}`Theorem:Continuity:SubstitutionInf` and {prf:ref}`Thm:Sequences:LimitFunctionSequence`.
+::::::
+
+::::::{prf:example}
+1) The sequence $(a_n)$ with $a_n=\sin\left(\dfrac{1}{n}\right)$ is convergent and $\lim\limits_{n\to\infty}a_n=\sin(0)=0$.
+
+2) The sequence $(b_n)$ with $b_n=\cos\left(\dfrac{n\pi}{n+1}\right)$ is convergent and $\lim\limits_{n\to\infty}b_n=\cos(\pi)=-1$.
+
+3) The sequence $(c_n)$ with $c_n=\arctan\left(\dfrac{n+1}{n+2}\right)$ is convergent and $\lim\limits_{n\to\infty}c_n=\arctan(1)=\frac{1}{4}\pi$.
+::::::
+
+In {prf:ref}`Ex:Sequences:SequenceExp` we have seen that the sequence $(a_n)_{n=1}^{\infty}$ with $a_n=\displaystyle\left(1+\frac{1}{n}\right)^n$ (strictly) increases. Furthermore, in {numref}`Grasple:141566` we have seen that the sequence $(b_n)_{n=1}^{\infty}$ with $b_n=\displaystyle\left(1+\frac{1}{n}\right)^{n+1}$ (strictly) decreases.
+
+Now we have for $n=1,2,3,\ldots$
+
+$$
+2=a_1\leq a_n<b_n\leq b_1=4.
+$$
+
+This implies that the sequence $(a_n)_{n=1}^{\infty}$ is bounded above by $4$ and that the sequence $(b_n)_{n=1}^{\infty}$ is bounded below by $2$.
+
+Hence, by {prf:ref}`Thm:Sequences:MonotonicBounded` both sequences converge.
+
+In order to find the limits, we apply {prf:ref}`l'Hospital's rule <Thm:lHospital:lHospitalinf>`.
+
+Note that $a_n=f(n)$ with $f(x)=\displaystyle\left(1+\frac{1}{x}\right)^x$ and that $b_n=g(n)$ with $g(x)=\displaystyle\left(1+\frac{1}{x}\right)^{x+1}$. Now we have by continuity of the exponential function
+
+$$
+\lim_{n\to\infty}a_n=\lim_{x\to\infty}f(x)=\lim_{x\to\infty}\left(1+\frac{1}{x}\right)^x=\lim_{x\to\infty}e^{x\ln\left(1+\frac{1}{x}\right)}=e^{\lim\limits_{x\to\infty}x\ln\left(1+\frac{1}{x}\right)}.
+$$
+
+Now we use {prf:ref}`l'Hospital's rule <Thm:lHospital:lHospitalinf>` to find that
+
+$$
+\lim_{x\to\infty}x\ln\left(1+\tfrac{1}{x}\right)=\lim_{x\to\infty}\frac{\ln\left(1+\frac{1}{x}\right)}{\frac{1}{x}}=\lim_{x\to\infty}\frac{\frac{1}{1+\frac{1}{x}}\cdot\left(-\frac{1}{x^2}\right)}{-\frac{1}{x^2}}=\lim_{x\to\infty}\frac{x}{x+1}=1.
+$$
+
+Similarly, we have
+
+$$
+\lim_{n\to\infty}b_n=\lim_{x\to\infty}g(x)=\lim_{x\to\infty}\left(1+\frac{1}{x}\right)^{x+1}=e^{\lim\limits_{x\to\infty}(x+1)\ln\left(1+\frac{1}{x}\right)}
+$$
+
+and
+
+$$
+\lim_{x\to\infty}(x+1)\ln\left(1+\tfrac{1}{x}\right)=\lim_{x\to\infty}\frac{\ln\left(\frac{x+1}{x}\right)}{\frac{1}{x+1}}=\lim_{x\to\infty}\frac{\frac{x}{x+1}\cdot\left(-\frac{1}{(x+1)^2}\right)}{-\frac{1}{(x+1)^2}}=1.
+$$
+
+We conclude that both sequences have the same limit:
+
+$$
+\lim_{n\to\infty}a_n=\lim_{n\to\infty}b_n=e^1=e.
+$$
+
+This result can be generalised:
+
+:::::{prf:theorem}
+:label: Thm:Sequences:LimitExp
+
+For every $\alpha\in\mathbb{R}$ we have
+
+$$
+\lim_{x\to\infty}\left(1+\frac{\alpha}{x}\right)^x=e^{\alpha}.
+$$
+
+:::::
+
+::::::{admonition} Proof of {prf:ref}`Thm:Sequences:LimitExp`
+:class: tudproof, dropdown
+
+Note that, by continuity of the exponential function, we have
+
+$$
+\lim_{x\to\infty}\left(1+\frac{\alpha}{x}\right)^x=\lim_{x\to\infty}e^{x\ln\left(1+\frac{\alpha}{x}\right)}=e^{\lim\limits_{x\to\infty}x\ln\left(1+\frac{\alpha}{x}\right)}.
+$$
+
+Now we use {prf:ref}`l'Hospital's rule <Thm:lHospital:lHospitalinf>` to find that
+
+$$
+\begin{align*}
+\lim_{x\to\infty}x\ln\left(1+\frac{\alpha}{x}\right)&=\lim_{x\to\infty}\frac{\ln\left(1+\frac{\alpha}{x}\right)}{\frac{1}{x}}\\
+&=\lim_{x\to\infty}\frac{\frac{1}{1+\frac{\alpha}{x}}\cdot\left(-\frac{\alpha}{x^2}\right)}{-\frac{1}{x^2}}\\
+&=\lim_{x\to\infty}\frac{x}{x+\alpha}\cdot\alpha\\
+&=\alpha.
+\end{align*}
+$$
+
+We conclude that
+
+$$
+\lim_{x\to\infty}\left(1+\frac{\alpha}{x}\right)^x=e^{\alpha}.
+$$
+
+::::::
 
 ## A final squeeze
 
@@ -519,6 +605,15 @@ The sequence $(b_n)$ with $b_n=\dfrac{\cos(n)}{\sqrt{n}}$ is convergent and $\li
 :iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/0c3b5f48-fcfd-4041-a8c9-dcd052ef7a58?id=134282
 :label: Grasple:134282
+:dropdown:
+:description: Show that the sequence converges and find its limit.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/3231c72e-0c2c-400f-af80-d90366532f9d?id=141572
+:label: Grasple:141572
 :dropdown:
 :description: Show that the sequence converges and find its limit.
 

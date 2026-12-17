@@ -205,7 +205,7 @@ $$
 :::{admonition} Proof of {prf:ref}`Thm:Series:BinomialTheorem`
 :class: tudproof, dropdown
 
-We use the principle of mathematical induction.
+We use {prf:ref}`induction <Thm:Algebra:Induction>`.
 
 For $n=0$ the formula reads $(a+b)^0=1=\displaystyle\binom{0}{0}a^0b^0$ which is true by definition. 
 
@@ -269,7 +269,7 @@ F_{2n-1}=\sum_{k=0}^{n-1}\binom{2n-k-2}{k}\quad\text{and}\quad F_{2n}=\sum_{k=0}
 
 :::
 
-for $n=1,2,3,\ldots$. The proof is by mathematical induction. For $n=1$ we have 
+for $n=1,2,3,\ldots$. The proof is by {prf:ref}`induction <Thm:Algebra:Induction>`. For $n=1$ we have 
 
 $$
 F_1=\displaystyle\binom{0}{0}=1\quad\text{and}\quad F_2=\displaystyle\sum_{k=0}^1\binom{1-k}{k}=\binom{1}{0}+\binom{0}{1}=1.
@@ -312,7 +312,7 @@ F_{m+2n}=\sum_{k=0}^n\binom{n}{k}F_{m+k},\quad n=1,2,3,\ldots.
 
 :::
 
-Again we use mathematical induction. For $n=1$ we have: $F_{m+2}=\displaystyle\sum_{k=0}^1\binom{1}{k}F_{m+k}=F_m+F_{m+1}$ which is true. Now we assume that Equation {eq}`Eq:Series:FibonacciPascal2` holds for a certain value of $n$ and each $m\in\mathbb{N}$. Then we have
+Again we use {prf:ref}`induction <Thm:Algebra:Induction>`. For $n=1$ we have: $F_{m+2}=\displaystyle\sum_{k=0}^1\binom{1}{k}F_{m+k}=F_m+F_{m+1}$ which is true. Now we assume that Equation {eq}`Eq:Series:FibonacciPascal2` holds for a certain value of $n$ and each $m\in\mathbb{N}$. Then we have
 
 $$
 \begin{align*}
