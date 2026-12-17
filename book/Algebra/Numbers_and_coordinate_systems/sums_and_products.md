@@ -303,7 +303,7 @@ for all $n\in\{1,2,3,\ldots\}$.
 
 ::::
 
-This theorem can also be proved using the {prf:ref}`principle of mathematical induction <Thm:Algebra:MathematicalInduction>`:
+This theorem can also be proved using the {prf:ref}`principle of mathematical induction <Thm:Algebra:Induction>`:
 
 ::::{admonition} Proof of {prf:ref}`Thm:SumsAndProducts:SumOfIntegers` (mathematical induction)
 :class: tudproof, dropdown
@@ -535,7 +535,7 @@ $$
 :::{admonition} Proof of {prf:ref}`Thm:SumsAndProducts:MagicRule`
 :class: tudproof, dropdown
 
-We prove the theorem by induction on $n$. See: {prf:ref}`Thm:Algebra:MathematicalInduction`.
+We prove the theorem by induction on $n$. See: {prf:ref}`Thm:Algebra:Induction`.
 
 For $n=1$ we have on the left-hand side
 
