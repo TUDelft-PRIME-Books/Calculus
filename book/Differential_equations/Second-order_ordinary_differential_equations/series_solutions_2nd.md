@@ -12,6 +12,8 @@ In this section we cover:
 Restrict to second-order differential equations.
 :::
 
+## Introduction
+
 A homogeneous second-order linear differential equation has the form
 
 :::{math}
@@ -46,7 +48,7 @@ This implies that
 
 $$
 \begin{align*}
-&\sum_{n=0}^{\infty}\left[(n+2)(n+1)c_{n+2}+c_n\right]x^n=0\\
+&\sum_{n=0}^{\infty}\left((n+2)(n+1)c_{n+2}+c_n\right)x^n=0\\
 &{}\quad\Longrightarrow\quad(n+2)(n+1)c_{n+2}+c_n=0,\quad n=0,1,2,\ldots
 \end{align*}
 $$
@@ -100,7 +102,7 @@ $$
 \begin{align*}
 &\sum_{n=2}^{\infty}n(n-1)c_nx^{n-1}+\sum_{n=1}^{\infty}nc_nx^{n-1}+\sum_{n=2}^{\infty}c_{n-2}x^{n-1}=0\\
 &\quad\Longrightarrow\quad
-c_1=0\;\;\text{and}\;\;\sum_{n=2}^{\infty}\left[n(n-1)c_n+nc_n+c_{n-2}\right]x^{n-1}=0.
+c_1=0\;\;\text{and}\;\;\sum_{n=2}^{\infty}\left(n(n-1)c_n+nc_n+c_{n-2}\right)x^{n-1}=0.
 \end{align*}
 $$
 
@@ -132,6 +134,7 @@ Sometimes it is even impossible to find power series solutions. As an example we
 
 :::::{admonition} The Bessel differential equation of order $\pm\frac{1}{2}$
 :class: bonus, dropdown
+
 The Bessel differential equation of order $\pm\frac{1}{2}$ reads
 
 :::{math}
@@ -189,6 +192,8 @@ The Bessel functions of the first kind of order $\pm\frac{1}{2}$.
 In cases like this we need so-called generalised power series to find the general solution. This method, named after the German mathematician [Ferdinand Georg Frobenius (1849-1917)](https://en.wikipedia.org/wiki/Ferdinand_Georg_Frobenius), does not fit in the scope of this book. We refer to more advanced text on differential equation for this.
 
 ::::::{prf:definition} Ordinary and singular points (1)
+:label:Def:ODE2:OrdinarySingularPoint1
+
 A point $x_0$ is called an **ordinary point** or **regular point** of the differential equation {eq}`Eq:ODE2:Hom` if $P(x_0)\neq0$. Otherwise, so if $P(x_0)=0$, it is called a **singular point**.
 ::::::
 
@@ -202,11 +207,14 @@ y''(x)+p(x)y'(x)+q(x)y(x)=0,
 where $p(x)=\displaystyle\frac{Q(x)}{P(x)}$ and $q(x)=\displaystyle\frac{R(x)}{P(x)}$ are continuous functions on $I$. Hence, the existence and uniqueness theorem implies that there exists a unique solution of the differential equation in the interval $I$ that also satisfies the initial conditions $y(x_0)=x_0$ and $y'(x_0)=y_0'$ for arbitrary values of $y_0$ and $y_0'$. In that case the general solution of the differential equation can be written as a power series of the form $y(x)=\displaystyle\sum_{n=0}^{\infty}c_n(x-x_0)^n$ with a positive radius of convergence.
 
 ::::::{prf:definition} Ordinary and singular points (2)
+:label:Def:ODE2:OrdinarySingularPoint2
+
 A point $x_0$ is called an **ordinary point** or **regular point** of the differential equation {eq}`Eq:ODE2:HomStandard` if both $p(x)$ and $q(x)$ are analytic for $x=x_0$. Otherwise, $x=x_0$ is called a **singular point** of the differential equation.
 ::::::
 
 ::::::{prf:theorem}
 :label: Thm:ODE2:OrdinaryPoint
+
 If $x_0$ is an ordinary point of the differential equation
 
 $$
@@ -270,12 +278,13 @@ and so on. This implies that $c_{2n}=0$ for $n=2,3,4,\ldots$ and therefore we ha
 
 $$
 \begin{align*}
-y&=\sum_{n=0}^{\infty}c_nx^n=\sum_{n=0}^{\infty}c_{2n}x^{2n}+\sum_{n=0}^{\infty}c_{2n+1}x^{2n+1}\\
-&=c_0\left(1-2x^2\right)+c_1\left(x-\frac{1}{3}x^3-\frac{1}{30}x^5-\frac{1}{210}x^7-\cdots\right),\quad c_0,c_1\in\mathbb{R}.
+y&=\sum_{n=0}^{\infty}c_nx^n\\
+&=\sum_{n=0}^{\infty}c_{2n}x^{2n}+\sum_{n=0}^{\infty}c_{2n+1}x^{2n+1}\\
+&=c_0\left(1-2x^2\right)+c_1\left(x-\frac{1}{3}x^3-\frac{1}{30}x^5-\frac{1}{210}x^7-\cdots\right)
 \end{align*}
 $$
 
-Note that $p(x)=1-2x^2$ is a polynomial solution. This is easily checked, since: $p'(x)=-4x$ and $p''(x)=-4$. This implies that
+with $c_0,c_1\in\mathbb{R}$. Note that $p(x)=1-2x^2$ is a polynomial solution. This is easily checked, since: $p'(x)=-4x$ and $p''(x)=-4$. This implies that
 
 $$
 p''(x)-2xp'(x)+4p(x)=-4+8x^2+4(1-2x^2)=0.
@@ -287,95 +296,13 @@ $$
 \begin{align*}
 c_{2n+1}&=\frac{2(2n-3)}{2n(2n+1)}c_{2n-1}\\
 &=\frac{2n-3}{n(2n+1)}\cdot\frac{2n-5}{(n-1)(2n-1)}\cdots\frac{1}{2\cdot5}\cdot\frac{-1}{1\cdot3}c_1\\
-&=\frac{(-1)\cdot1}{n!(2n-1)(2n+1)}c_1=-\frac{1}{(4n^2-1)n!}c_1,\quad n=1,2,3,\ldots
+&=\frac{(-1)\cdot1}{n!(2n-1)(2n+1)}c_1\\
+&=-\frac{1}{(4n^2-1)n!}c_1,\quad n=1,2,3,\ldots
 \end{align*}
 $$
 
 This implies that the second solution is $y=x-\displaystyle\sum_{n=1}^{\infty}\frac{x^{2n+1}}{(4n^2-1)n!}$.
 ::::::
-
-::::{exercise}
-:label: Exc:ODE2:HermiteExercise1
-Use power series to find a polynomial solution of $y''-2xy'+6y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:HermiteExercise1`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-2x\sum_{n=1}^{\infty}nc_nx^{n-1}+6\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-2\sum_{n=0}^{\infty}nc_nx^n+6\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(2n-6)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{2(n-3)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_3=-\frac{2}{3}c_1$ and $c_5=0$, which implies that $c_{2n+1}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n+1}x^{2n+1}=c_1\left(x-\tfrac{2}{3}x^3\right),\quad c_1\in\mathbb{R}.
-$$
-
-Hence, $p(x)=x-\frac{2}{3}x^3$ is a polynomial solution. To check this, note that $p'(x)=1-2x^2$ and $p''(x)=-4x$. This implies that
-
-$$
-p''(x)-2xp'(x)+6p(x)=-4x-2x+4x^3+6(x-\tfrac{2}{3}x^3)=0.
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:HermiteExercise2
-Use power series to find a polynomial solution of $y''-2xy'+8y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:HermiteExercise2`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-2x\sum_{n=1}^{\infty}nc_nx^{n-1}+8\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-2\sum_{n=0}^{\infty}nc_nx^n+8\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(2n-8)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{2(n-4)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_2=-4c_0$, $c_4=-\frac{1}{3}c_2=\frac{4}{3}c_0$ and $c_6=0$, which implies that $c_{2n}=0$ for $n=3,4,5,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n}x^{2n}=c_0\left(1-4x^2+\tfrac{4}{3}x^4\right),\quad c_0\in\mathbb{R}.
-$$
-
-Hence, $p(x)=1-4x^2+\frac{4}{3}x^4$ is a polynomial solution. To check this. note that $p'(x)=-8x+\frac{16}{3}x^3$ and $p''(x)=-8+16x^2$. This implies that
-
-$$
-\begin{align*}
-&p''(x)-2xp'(x)+8p(x)\\
-&{}=-8+16x^2-2x(-8x+\tfrac{16}{3}x^3)+8(1-4x^2+\tfrac{4}{3}x^4)=0.
-\end{align*}
-$$
-
-:::
 
 ::::::{prf:example}
 Use power series to solve $(1-x^2)y''-4xy'-2y=0$.
@@ -386,7 +313,7 @@ $$
 \begin{align*}
 &(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-4x\sum_{n=1}^{\infty}nc_nx^{n-1}-2\sum_{n=0}^{\infty}c_nx^n=0\\\
 &{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}\left[n(n-1)+4n+2\right]x^n=0.
+\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}\left(n(n-1)+4n+2\right)x^n=0.
 \end{align*}
 $$
 
@@ -408,560 +335,141 @@ Direct substitution shows that these solutions $p(x)=\displaystyle\frac{1}{1-x^2
 Note that $p'(x)=\displaystyle\frac{2x}{(1-x^2)^2}$ and $p''(x)=\displaystyle\frac{2+6x^2}{(1-x^2)^3}$, which implies that
 
 $$
-(1-x^2)p''(x)-4xp'(x)-2p(x)=\frac{2+6x^2}{(1-x^2)^2}-\frac{8x^2}{(1-x^2)^2}-\frac{2}{1-x^2}=0.
+\begin{align*}
+(1-x^2)p''(x)-4xp'(x)-2p(x)&=\frac{2+6x^2}{(1-x^2)^2}-\frac{8x^2}{(1-x^2)^2}-\frac{2}{1-x^2}\\
+&=0.
+\end{align*}
 $$
 
 Similarly, we have $q'(x)=\displaystyle\frac{1+x^2}{(1-x^2)^2}$ and $q''(x)=\displaystyle\frac{6x+2x^3}{(1-x^2)^3}$ and therefore
 
 $$
-(1-x^2)q''(x)-4xq'(x)-2q(x)=\frac{6x+2x^3}{(1-x^2)^2}-\frac{4x+4x^3}{(1-x^2)^2}-\frac{2x}{1-x^2}=0.
+\begin{align*}
+(1-x^2)q''(x)-4xq'(x)-2q(x)&=\frac{6x+2x^3}{(1-x^2)^2}-\frac{4x+4x^3}{(1-x^2)^2}-\frac{2x}{1-x^2}\\
+&=0.
+\end{align*}
 $$
 
 ::::::
 
-::::{exercise}
-:label: Exc:ODE2:SpecialExercise
-Use power series to solve $(1-x^2)y''-6xy'-6y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:SpecialExercise`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-6x\sum_{n=1}^{\infty}nc_nx^{n-1}-6\sum_{n=0}^{\infty}c_nx^n=0\\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}\left[n(n-1)+6n+6\right]x^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2+5n+6)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+2)(n+3)}{(n+1)(n+2)}c_n=\frac{n+3}{n+1}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
-
-Now we have
-
-$$
-c_{2n}=\frac{2n+1}{2n-1}c_{2n-2}=\frac{2n+1}{2n-1}\cdot\frac{2n-1}{2n-3}\cdot\frac{2n-3}{2n-5}\cdots\frac{3}{1}c_0=(2n+1)c_0.
-$$
-
-Hence we have a solution $\displaystyle\sum_{n=0}^{\infty}(2n+1)x^{2n}$ of the differential equation. Note that
-
-$$
-\begin{align*}
-&\sum_{n=0}^{\infty}x^{2n+1}=\frac{x}{1-x^2},\quad|x|<1\\
-&{}\quad\Longrightarrow\quad\sum_{n=0}^{\infty}(2n+1)x^{2n}=\frac{d}{dx}\left(\frac{x}{1-x^2}\right),\quad|x|<1.
-\end{align*}
-$$
-
-Now we have
-
-$$
-p(x)=\sum_{n=0}^{\infty}(2n+1)x^{2n}=\frac{d}{dx}\left(\frac{x}{1-x^2}\right)=\frac{1-x^2+2x^2}{(1-x^2)^2}=\frac{1+x^2}{(1-x^2)^2}
-$$
-
-is a solution of the differential equation.
-
-Similarly we have
-
-$$
-c_{2n+1}=\frac{2n+2}{2n}c_{2n-1}=\frac{2n+2}{2n}\cdot\frac{2n}{2n-2}\cdot\frac{2n-2}{2n-4}\cdots\frac{4}{2}c_1=(n+1)c_1.
-$$
-
-Hence we have a solution $\displaystyle\sum_{n=0}^{\infty}(n+1)x^{2n+1}$ of the differential equation. Note that
-
-$$
-\begin{align*}
-&\sum_{n=0}^{\infty}x^{2n+2}=\frac{x^2}{1-x^2},\quad|x|<1\\
-&{}\quad\Longrightarrow\quad\sum_{n=0}^{\infty}(2n+2)x^{2n+1}=\frac{d}{dx}\left(\frac{x^2}{1-x^2}\right),\quad|x|<1.
-\end{align*}
-$$
-
-Now we have
-
-$$
-\begin{align*}
-q(x)&=\frac{1}{2}\sum_{n=0}^{\infty}(2n+2)x^{2n+1}=\frac{1}{2}\frac{d}{dx}\left(\frac{x^2}{1-x^2}\right)=\frac{1}{2}\frac{2x(1-x^2)+2x^3}{(1-x^2)^2}\\
-&=\frac{x}{(1-x^2)^2}
-\end{align*}
-$$
-
-is a solution of the differential equation.
-
-Again, direct substitution shows that these solutions $p(x)=\displaystyle\frac{1+x^2}{(1-x^2)^2}$ and $q(x)=\displaystyle\frac{x}{(1-x^2)^2}$are also valid for $|x|>1$.
-
-Note that we have $p'(x)=\displaystyle\frac{6x+2x^3}{(1-x^2)^3}$ and $p''(x)=\displaystyle\frac{6+36x^2+6x^4}{(1-x^2)^4}$, which implies that
-
-$$
-\begin{align*}
-&(1-x^2)p''(x)-6xp'(x)-6p(x)\\
-&{}=\frac{6+36x^2+6x^4}{(1-x^2)^3}-\frac{36x^2+12x^4}{(1-x^2)^3}-\frac{6+6x^2}{(1-x^2)^2}=0.
-\end{align*}
-$$
-
-Similarly, we have $q'(x)=\displaystyle\frac{1+3x^2}{(1-x^2)^3}$ and $q''(x)=\displaystyle\frac{12x+12x^3}{(1-x^2)^4}$, which implies that
-
-$$
-\begin{align*}
-&(1-x^2)q''(x)-6xq'(x)-6q(x)\\
-&{}=\frac{12x+12x^3}{(1-x^2)^3}-\frac{6x+18x^3}{(1-x^2)^3}-\frac{6x}{(1-x^2)^2}=0.
-\end{align*}
-$$
-
-:::
-
 ## (Grasple) exercises
 
-::::{exercise}
-:label: Exc:ODE2:LegendreExercise1
-Use power series to find a polynomial solution of $(1-x^2)y''-2xy'+6y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:LegendreExercise1`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-2x\sum_{n=1}^{\infty}nc_nx^{n-1}+6\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}n(n-1)c_nx^n\\
-&{}\hspace{25mm}{}-2\sum_{n=0}^{\infty}nc_nx^n+6\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2+n-6)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+3)(n-2)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_2=-3c_0$ and $c_4=0$, which implies that $c_{2n}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n}x^{2n}=c_0\left(1-3x^2\right),\quad c_0\in\mathbb{R}.
-$$
-
-Hence, $p(x)=1-3x^2$ is a polynomial solution. To check this, note that $p'(x)=-6x$ and $p''(x)=-6$. This implies that
-
-$$
-(1-x^2)p''(x)-2xp'(x)+6p(x)=-6(1-x^2)+12x^2+6(1-3x^2)=0.
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:LegendreExercise2
-Use power series to find a polynomial solution of $(1-x^2)y''-2xy'+12y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:LegendreExercise2`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-2x\sum_{n=1}^{\infty}nc_nx^{n-1}+12\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}n(n-1)c_nx^n\\
-&{}\hspace{25mm}{}-2\sum_{n=0}^{\infty}nc_nx^n+12\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2+n-12)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+4)(n-3)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_3=-\frac{5}{3}c_1$ and $c_5=0$, which implies that $c_{2n+1}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n+1}x^{2n+1}=c_1\left(x-\tfrac{5}{3}x^3\right),\quad c_1\in\mathbb{R}.
-$$
-
-Hence, $p(x)=x-\frac{5}{3}x^3$ is a polynomial solution. To check this, note that $p'(x)=1-5x^2$ and $p''(x)=-10x$. This implies that
-
-$$
-\begin{align*}
-&(1-x^2)p''(x)-2xp'(x)+12p(x)\\
-&{}=-10x(1-x^2)-2x(1-5x^2)+12(x-\tfrac{5}{3}x^3)=0.
-\end{align*}
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:ChebyshevExercise1
-Use power series to find a polynomial solution of $(1-x^2)y''-xy'+4y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:ChebyshevExercise1`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-x\sum_{n=1}^{\infty}nc_nx^{n-1}+4\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}n(n-1)c_nx^n\\
-&{}\hspace{25mm}{}-\sum_{n=0}^{\infty}nc_nx^n+4\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2-4)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+2)(n-2)}{(n+1)(n+2)}c_n=\frac{n-2}{n+1}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_2=-2c_0$ and $c_4=0$, which implies that $c_{2n}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n}x^{2n}=c_0\left(1-2x^2\right),\quad c_0\in\mathbb{R}.
-$$
-
-Hence, $p(x)=1-2x^2$ is a polynomial solution. To check this, note that $p'(x)=-4x$ and $p''(x)=-4$. This implies that
-
-$$
-(1-x^2)p''(x)-xp'(x)+4p(x)=-4(1-x^2)+4x^2+4(1-2x^2)=0.
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:ChebyshevExercise2
-Use power series to find a polynomial solution of $(1-x^2)y''-xy'+9y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:ChebyshevExercise2`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-x\sum_{n=1}^{\infty}nc_nx^{n-1}+9\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}n(n-1)c_nx^n\\
-&{}\hspace{25mm}{}-\sum_{n=0}^{\infty}nc_nx^n+9\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2-9)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+3)(n-3)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_3=-\frac{4}{3}c_1$ and $c_5=0$, which implies that $c_{2n+1}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n+1}x^{2n+1}=c_1\left(x-\tfrac{4}{3}x^3\right),\quad c_1\in\mathbb{R}.
-$$
-
-Hence, $p(x)=x-\frac{4}{3}x^3$ is a polynomial solution. To check this, note that $p'(x)=1-4x^2$ and $p''(x)=-8x$. This implies that
-
-$$
-\begin{align*}
-&(1-x^2)p''(x)-xp'(x)+9p(x)\\
-&{}=-8x(1-x^2)-x(1-4x^2)+9(x-\tfrac{4}{3}x^3)=0.
-\end{align*}
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:ChebyshevExercise3
-Use power series to find a polynomial solution of $(1-x^2)y''-3xy'+8y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:ChebyshevExercise3`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-3x\sum_{n=1}^{\infty}nc_nx^{n-1}+8\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}n(n-1)c_nx^n\\
-&{}\hspace{25mm}{}-3\sum_{n=0}^{\infty}nc_nx^n+8\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2+2n-8)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+4)(n-2)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_2=-4c_0$ and $c_4=0$, which implies that $c_{2n}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n}x^{2n}=c_0\left(1-4x^2\right),\quad c_0\in\mathbb{R}.
-$$
-
-Hence, $p(x)=1-4x^2$ is a polynomial solution. To check this, note that $p'(x)=-8x$ and $p''(x)=-8$. This implies that
-
-$$
-(1-x^2)p''(x)-3xp'(x)8p(x)=-8(1-x^2)+24x^2+8(1-4x^2)=0.
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:ChebyshevExercise4
-Use power series to find a polynomial solution of $(1-x^2)y''-3xy'+15y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:ChebyshevExercise4`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1-x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-3x\sum_{n=1}^{\infty}nc_nx^{n-1}+15\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n-\sum_{n=0}^{\infty}n(n-1)c_nx^n\\
-&{}\hspace{25mm}{}-3\sum_{n=0}^{\infty}nc_nx^n+15\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+2)(n+1)c_{n+2}-(n^2+2n-15)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=\frac{(n+5)(n-3)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_3=-2c_1$ and $c_5=0$, which implies that $c_{2n+1}=0$ for $n=2,3,4,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_{2n+1}x^{2n+1}=c_1\left(x-2x^3\right),\quad c_1\in\mathbb{R}.
-$$
-
-Hence, $p(x)=x-2x^3$ is a polynomial solution. To check this, note that $p'(x)=1-6x^2$ and $p''(x)=-12x$. This implies that
-
-$$
-\begin{align*}
-&(1-x^2)p''(x)-3xp'(x)+15p(x)\\
-&{}=-12x(1-x^2)-3x(1-6x^2)+15(x-2x^3)=0.
-\end{align*}
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:LaguerreExercise1
-Use power series to find a polynomial solution of $xy''+(1-x)y'+2y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:LaguerreExercise1`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&x\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}+(1-x)\sum_{n=1}^{\infty}nc_nx^{n-1}+2\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+1)nc_{n+1}x^n+\sum_{n=0}^{\infty}(n+1)c_{n+1}x^n\\
-&{}\hspace{25mm}{}-\sum_{n=0}^{\infty}nc_nx^n+2\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+1)(n+1)c_{n+1}-(n-2)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+1}=\frac{n-2}{(n+1)^2}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_1=-2c_0$, $c_2=-\frac{1}{4}c_1=\frac{1}{2}c_0$ and $c_3=0$, which implies that $c_n=0$ for $n=3,4,5,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_nx^n=c_0\left(1-2x+\tfrac{1}{2}x^2\right),\quad c_0\in\mathbb{R}.
-$$
-
-Hence, $p(x)=1-2x+\frac{1}{2}x^2$ is a polynomial solution. To check this, note that $p'(x)=-2+x$ and $p''(x)=1$. This implies that
-
-$$
-\begin{align*}
-&xp''(x)+(1-x)p'(x)+2p(x)\\
-&{}=x+(1-x)(-2+x)+2(1-2x+\tfrac{1}{2}x^2)=0.
-\end{align*}
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:LaguerreExercise2
-Use power series to find a polynomial solution of $xy''+(1-x)y'+3y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:LaguerreExercise2`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&x\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}+(1-x)\sum_{n=1}^{\infty}nc_nx^{n-1}+3\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+1)nc_{n+1}x^n+\sum_{n=0}^{\infty}(n+1)c_{n+1}x^n\\
-&{}\hspace{25mm}{}-\sum_{n=0}^{\infty}nc_nx^n+3\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recursion relation
-
-$$
-\begin{align*}
-&(n+1)(n+1)c_{n+1}-(n-3)c_n=0,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+1}=\frac{n-3}{(n+1)^2}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
- 
-Note that $c_1=-3c_0$, $c_2=-\frac{1}{2}c_1=\frac{3}{2}c_0$, $c_3=-\frac{1}{9}c_2=-\frac{1}{6}c_0$ and $c_4=0$, which implies that $c_n=0$ for $n=4,5,6,\ldots$ and therefore we have:
-
-$$
-\sum_{n=0}^{\infty}c_nx^n=c_0\left(1-3x+\tfrac{3}{2}x^2-\tfrac{1}{6}x^3\right),\quad c_0\in\mathbb{R}.
-$$
-
-Hence, $p(x)=1-3x+\frac{3}{2}x^2-\frac{1}{6}x^3$ is a polynomial solution. To check this, note that $p'(x)=-3+3x-\frac{1}{2}x^2$ and $p''(x)=3-x$. This implies that
-
-$$
-\begin{align*}
-&xp''(x)+(1-x)p'(x)+3p(x)\\
-&{}=x(3-x)+(1-x)(-3+3x-\tfrac{1}{2}x^2)+3(1-3x+\tfrac{3}{2}x^2-\tfrac{1}{6}x^3)=0.
-\end{align*}
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:PolynomialExercise1
-Use power series to find the general solution of $(1+x^2)y''-2xy'+2y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:PolynomialExercise1`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1+x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-2x\sum_{n=1}^{\infty}nc_nx^{n-1}+2\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n\\
-&{}\hspace{25mm}{}+\sum_{n=0}^{\infty}n(n-1)c_nx^n-2\sum_{n=0}^{\infty}nc_nx^n+2\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recurrence relation
-
-$$
-\begin{align*}
-&(n+1)(n+2)c_{n+2}+\left\{n(n-1)-2n+2\right\}c_n,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=-\frac{(n-1)(n-2)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
-
-Note that $c_2=-c_0$, $c_3=0$, $c_4=0$, which implies that $c_n=0$ for $n=3,4,5,\ldots$. Hence we have
-
-$$
-y(x)=c_0(1-x^2)+c_1x,\quad c_0,c_1\in\mathbb{R}.
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:PolynomialExercise2
-Use power series to find the general solution of $(1+x^2)y''-4xy'+6y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:PolynomialExercise2`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1+x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-4x\sum_{n=1}^{\infty}nc_nx^{n-1}+6\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n\\
-&{}\hspace{25mm}{}+\sum_{n=0}^{\infty}n(n-1)c_nx^n-4\sum_{n=0}^{\infty}nc_nx^n+6\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recurrence relation
-
-$$
-\begin{align*}
-&(n+1)(n+2)c_{n+2}+\left\{n(n-1)-4n+6\right\}c_n,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=-\frac{(n-2)(n-3)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
-
-Note that $c_2=-3c_0$, $c_3=-\frac{1}{3}c_1$, $c_4=0$, $c_5=0$, which implies that $c_n=0$ for $n=4,5,6,\ldots$. Hence we have
-
-$$
-y(x)=c_0(1-3x^2)+c_1(x-\tfrac{1}{3}x^3),\quad c_0,c_1\in\mathbb{R}.
-$$
-
-:::
-
-::::{exercise}
-:label: Exc:ODE2:PolynomialExercise3
-Use power series to find the general solution of $(1+x^2)y''-6xy'+12y=0$.
-::::
-
-:::{admonition} Solution of {numref}`Exc:ODE2:PolynomialExercise3`
-:class: solution, dropdown
-Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
-
-$$
-\begin{align*}
-&(1+x^2)\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}-6x\sum_{n=1}^{\infty}nc_nx^{n-1}+12\sum_{n=0}^{\infty}c_nx^n=0\\
-&{}\quad\Longleftrightarrow\quad
-\sum_{n=0}^{\infty}(n+2)(n+1)c_{n+2}x^n\\
-&{}\hspace{25mm}{}+\sum_{n=0}^{\infty}n(n-1)c_nx^n-6\sum_{n=0}^{\infty}nc_nx^n+12\sum_{n=0}^{\infty}c_nx^n=0.
-\end{align*}
-$$
-
-This leads to the recurrence relation
-
-$$
-\begin{align*}
-&(n+1)(n+2)c_{n+2}+\left\{n(n-1)-6n+12\right\}c_n,\quad n=0,1,2,\ldots\\
-&{}\quad\Longrightarrow\quad c_{n+2}=-\frac{(n-3)(n-4)}{(n+1)(n+2)}c_n,\quad n=0,1,2,\ldots
-\end{align*}
-$$
-
-Note that $c_2=-6c_0$, $c_3=-c_1$, $c_4=-\frac{1}{6}c_2=c_0$, $c_5=0$, $c_6=0$, which implies that $c_n=0$ for $n=5,6,7,\ldots$. Hence we have
-
-$$
-y(x)=c_0(1-6x^2+x^4)+c_1(x-x^3),\quad c_0,c_1\in\mathbb{R}.
-$$
-
-:::
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/94abe91a-2cef-40cf-ad6f-08e2d355fbcd?id=40779
+:label: Grasple:40779
+:dropdown:
+:description: Find a recursion relation for the coefficients.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/06ef4eee-eb1a-4f70-87a4-3684aac93a0c?id=40782
+:label: Grasple:40782
+:dropdown:
+:description: Find a recursion relation for the coefficients.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7e6893df-be40-4220-933a-0975e154db0e?id=40784
+:label: Grasple:40784
+:dropdown:
+:description: Find a recursion relation for the coefficients.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/49a64c80-d113-4a80-bf01-7c0267224226?id=40787
+:label: Grasple:40787
+:dropdown:
+:description: Find a recursion relation for the coefficients.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/5d1d5cca-ae27-41c7-9b76-6180a0f32885?id=40789
+:label: Grasple:40789
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/2dd15764-67f1-4ecd-b09d-58dffa0251dd?id=41063
+:label: Grasple:41063
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/34a4bf53-16c2-4c0a-9533-836b3c9872ae?id=40800
+:label: Grasple:40800
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8e8da6ef-5b10-448d-b50b-0b62f0198a34?id=40804
+:label: Grasple:40804
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7e83b5db-9013-4dc4-9893-68b275b9dd6b?id=40807
+:label: Grasple:40807
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7e91fdcf-0099-4bda-9454-a86a0cc251f6?id=40810
+:label: Grasple:40810
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/a88caf17-658b-45d3-a64b-4fa71d492c31?id=40847
+:label: Grasple:40847
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/dbc5d735-aa6c-4005-9b02-6e771b48df17?id=40872
+:label: Grasple:40872
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/abf363e8-007f-40f4-9efa-e36e3ca9c1f8?id=41041
+:label: Grasple:41041
+:dropdown:
+:description: Find a recursion relation for the coefficients and find a polynomial solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8c200ca4-1a79-419b-a05a-43162d5e3d56?id=129267
+:label: Grasple:129267
+:dropdown:
+:description: Use power series to find the general solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/2a6a054d-c0b5-4d9e-88dd-5b322464e19c?id=129333
+:label: Grasple:129333
+:dropdown:
+:description: Use power series to find the general solution.
+::::::
