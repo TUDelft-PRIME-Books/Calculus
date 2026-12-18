@@ -122,7 +122,7 @@ A series of the form
 :::{math}
 :label: Eq:Series:Fourier
 
-\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right).
+\frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right)
 
 :::
 
@@ -131,7 +131,7 @@ with $L>0$ is called a **Fourier series**.
 The partial sum of a Fourier series, given by
 
 $$
-\frac{a_0}{2}+\sum_{n=1}^{N}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right).
+\frac{a_0}{2}+\sum_{n=1}^{N}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right)
 $$
 
 is called a **truncated Fourier series**.
@@ -798,15 +798,15 @@ $$
 {numref}`Fig:Series:TriangularWave` shows a plot of the truncated Fourier cosine series of $f_{\text{even}}$ together with the function $f_{\text{even}}$ itself. We also included the truncated Fourier sine series of $f_{\text{odd}}$ in the plot to show the difference between the two extensions.
 You can change the value of $N$ to see how the approximations change.
 
+The even periodic extension $f_{\text{even}}$ is an example of a *triangular wave*.
+
 :::{applet}
 :url: calculus/fourier_series/triangular_wave_and_truncated_Fourier_series
 :name: Fig:Series:TriangularWave
 :class: dark-light
 
-The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ together with the truncated Fourier series with $N=1$ (initially).
+The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ together with the truncated Fourier series with $N=1$ (initially). Additionally the truncated Fourier series of the odd extension $f_{\text{odd}}$ is shown.
 :::
-
-The even periodic extension $f_{\text{even}}$ is an example of a *triangular wave*.
 
 ::::::
 
