@@ -508,7 +508,7 @@ We conclude that $g(x)=1$ for $|x| < 1$, which implies that $\dfrac{f(x)}{(1+x)^
 :::{prf:remark}
 :label: Rmk:Series:BinomialSeries
 
-Note that if $\alpha$ is a nonnegative integer, the series equals the polynomial $(1+x)^{\alpha}$ and converges for all $x\in\mathhb{R}$. In that case the radius of convergence is $R=\infty$.
+Note that if $\alpha$ is a nonnegative integer, the series equals the polynomial $(1+x)^{\alpha}$ and converges for all $x\in\mathbb{R}$. In that case the radius of convergence is $R=\infty$.
 
 For other values of $\alpha$ the series absolutely converges for $|x|<1$.
 
