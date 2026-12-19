@@ -25,7 +25,7 @@ Catalan's constant surprisingly appears in various branches of mathematics, such
 There are several alternative (integral) representations for this constant. Since 
 
 $$
-\arctan(x)=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}x^{2n+1}\quad\text{for}\quad |x|<1
+\arctan(x)=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}x^{2n+1}\quad\text{for}\quad |x|<1,
 $$ 
 
 we have
@@ -33,7 +33,7 @@ we have
 $$
 \begin{align*}
 \int_0^1\frac{\arctan(x)}{x}\,dx&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}\int_0^1x^{2n}\,dx\\
-&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}\cdot\frac{x^{2n+1}}{2n+1}\Big|_0^1\\
+&=\sum_{n=0}^{\infty}\frac{(-1)^n}{2n+1}\cdot\frac{x^{2n+1}}{2n+1}\eval{0}{1}\\
 &=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)^2}\\
 &=G.
 \end{align*}
@@ -61,10 +61,10 @@ Using integration by parts we obtain
 
 $$
 \begin{align*}
-\int_0^1x^n\ln(x)\,dx&=\frac{1}{n+1}x^{n+1}\ln(x)\Big|_0^1-\frac{1}{n+1}\int_0^1x^{n+1}\cdot\frac{1}{x}\,dx\\
+\int_0^1x^n\ln(x)\,dx&=\frac{1}{n+1}x^{n+1}\ln(x)\eval{0}{1}-\frac{1}{n+1}\int_0^1x^{n+1}\cdot\frac{1}{x}\,dx\\
 &=0-\frac{1}{n+1}\int_0^1x^n\,dx\\
-&=-\frac{1}{(n+1)^2}x^{n+1}\Big|_0^1\\
-&=-\frac{1}{(n+1)^2},\quad n=0,1,2,\ldots
+&=-\frac{1}{(n+1)^2}x^{n+1}\eval{0}{1}\\
+&=-\frac{1}{(n+1)^2},\quad n=0,1,2,\ldots.
 \end{align*}
 $$
 
@@ -106,7 +106,12 @@ $$
 Setting $\ln(t)=x$ or $t=e^x$ and using {prf:ref}`Def:PropertiesFunctions:Hyperbolic` we obtain
 
 $$
-G=\int_1^{\infty}\frac{\ln(t)}{1+t^2}\,dt=\int_0^{\infty}\frac{x}{1+e^{2x}}e^x\,dx=\int_0^{\infty}\frac{x}{e^{-x}+e^x}\,dx=\frac{1}{2}\int_0^{\infty}\frac{x}{\cosh(x)}\,dx.
+\begin{align*}
+G&=\int_1^{\infty}\frac{\ln(t)}{1+t^2}\,dt\\
+&=\int_0^{\infty}\frac{x}{1+e^{2x}}e^x\,dx\\
+&=\int_0^{\infty}\frac{x}{e^{-x}+e^x}\,dx\\
+&=\frac{1}{2}\int_0^{\infty}\frac{x}{\cosh(x)}\,dx.
+\end{align*}
 $$
 
 The relation
@@ -164,13 +169,14 @@ $$
 &=\frac{1}{2}\int_0^{\frac{1}{2}\pi}\ln(\sin(t))\,dt+\frac{1}{2}\int_{\frac{1}{2}\pi}^{\pi}\ln(\sin(t))\,dt.
 \end{align*}
 $$
+
 Then we apply the substitution $t=\pi-x$ to the latter integral to find that
 
 $$ 
 \int_{\frac{1}{2}\pi}^{\pi}\ln(\sin(t))\,dt=-\int_{\frac{1}{2}\pi}^0\ln(\sin(\pi-x))\,dx=\int_0^{\frac{1}{2}\pi}\ln(\sin(x))\,dx.
 $$ 
  
-Hence we have $\displaystyle\int_0^{\frac{1}{2}\pi}\ln(\sin(2x))\,dx=\int_0^{\frac{1}{2}\pi}\ln(\sin(x))\,dx$. 
+Hence, we have $\displaystyle\int_0^{\frac{1}{2}\pi}\ln(\sin(2x))\,dx=\int_0^{\frac{1}{2}\pi}\ln(\sin(x))\,dx$. 
  
 Finally, we derive for $I=\displaystyle\int_0^{\frac{1}{2}\pi}\ln(\sin(x))\,dx=\int_0^{\frac{1}{2}\pi}\ln(\cos(x))\,dx$ that 
 
@@ -197,7 +203,7 @@ $$
 \int_{\frac{1}{4}\pi}^{\frac{1}{2}\pi}\ln(\cos(x))\,dx=-\int_{\frac{1}{4}\pi}^0\ln(\cos(\tfrac{1}{2}\pi-t)\,dt=\int_0^{\frac{1}{4}\pi}\ln(\sin(t))\,dt.
 $$
 
-Hence we have
+Hence, we have
 
 $$
 \begin{align*}
@@ -233,9 +239,9 @@ $$
 
 ## The Dirichlet beta function
 
-The **Dirichlet beta function** $\beta(s)$ is defined as $\displaystyle\beta(s)=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)^s}$ for $\operatorname{Re}(s)>0$. This function is closely related to the *Riemann zeta* (see: {numref}`Sec:Series:RiemannZetaFunction`).
+The **Dirichlet beta function** $\beta(s)$ is defined as $\displaystyle\beta(s)=\sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)^s}$ for $\operatorname{Re}(s)>0$. This function is closely related to the *Riemann zeta function*. See: {numref}`Sec:Series:RiemannZetaFunction`.
 
-This function is named after the German mathematician [Johann Peter Gustav Lejeune Dirichlet (1805-1859)](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet).
+The *Dirichlet beta function* is named after the German mathematician [Johann Peter Gustav Lejeune Dirichlet (1805-1859)](https://en.wikipedia.org/wiki/Peter_Gustav_Lejeune_Dirichlet).
 
 We will only consider real values of $s$; in that case we know that the series is absolutely convergent if $s>1$. Furthermore, for $0<s\leq1$ it is conditionally convergent because of the alternating series test. However, in general it is not very easy to find its sum.
 
@@ -247,7 +253,7 @@ $$
 
 Furthermore, the definition of Catalan's constant implies that $\beta(2)=G$.
 
-Finally, the value of $\beta(3)$ can be obtained from the Fourier sine series of the function $x(\pi-x)$ (see: {numref}`Grasple:133624`):
+Finally, the value of $\beta(3)$ can be obtained from the Fourier sine series of the function $x(\pi-x)$ for $0\leq x\leq\pi$ (see: {numref}`Grasple:133624`):
 
 $$
 x(\pi-x)=\frac{4}{\pi}\sum_{n=1}^{\infty}\frac{1-(-1)^n}{n^3}\sin(nx)=\frac{8}{\pi}\sum_{k=0}^{\infty}\frac{\sin(2k+1)x}{(2k+1)^3}.

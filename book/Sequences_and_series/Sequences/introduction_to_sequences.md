@@ -635,7 +635,7 @@ Amongst many others, the French mathematician [Jacques Philippe Marie Binet](htt
 An explicit formula for the $n$th Fibonacci number is given by
 
 $$
-F_n = \frac{\varphi^n-(1-\varphi)^n}{\sqrt{5}}\quad\text{for}\quad n=0,1,2,\ldots
+F_n = \frac{\varphi^n-(1-\varphi)^n}{\sqrt{5}}\quad\text{for}\quad n=0,1,2,\ldots,
 $$
 
 where
