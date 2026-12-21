@@ -131,7 +131,7 @@ with $L>0$ is called a **Fourier series**.
 The partial sum of a Fourier series, given by
 
 $$
-\frac{a_0}{2}+\sum_{n=1}^{N}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right)
+\frac{a_0}{2}+\sum_{n=1}^{N}\left(a_n\cos\left(\frac{n\pi x}{L}\right)+b_n\sin\left(\frac{n\pi x}{L}\right)\right),
 $$
 
 is called a **truncated Fourier series**.
@@ -805,7 +805,7 @@ The even periodic extension $f_{\text{even}}$ is an example of a *triangular wav
 :name: Fig:Series:TriangularWave
 :class: dark-light
 
-The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ together with the truncated Fourier series with $N=1$ (initially). Additionally the truncated Fourier series of the odd extension $f_{\text{odd}}$ is shown.
+The even extension $f_{\text{even}}$ of $f(x)=2x$ on $[0,1]$ together with the truncated Fourier series with $N=1$ (initially). Additionally, the truncated Fourier series of the odd extension $f_{\text{odd}}$ is shown.
 :::
 
 ::::::
