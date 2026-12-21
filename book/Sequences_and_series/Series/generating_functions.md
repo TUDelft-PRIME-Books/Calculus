@@ -81,7 +81,7 @@ $$
 :name: Fig:Series:ChangeOfOrder
 :align: center
 
-$\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$
+$\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$.
 
 :::
 
