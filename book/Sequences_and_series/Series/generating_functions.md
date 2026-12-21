@@ -8,7 +8,7 @@ For every sequence we may define a corresponding power series for which the coef
 ::::::{prf:definition} Generating function
 :label: Def:Series:GeneratingFunction
 
-If $\{a_n\}_{n=p}^{\infty}$ denotes a sequence, then a series of the form $\displaystyle\sum_{n=p}^{\infty}a_nx^n$ is called a **generating series** for the sequence. If the series converges for $x\in I$ for some nonempty interval $I$ with sum $f(x)$, then
+If $(a_n)_{n=p}^{\infty}$ denotes a sequence, then a series of the form $\displaystyle\sum_{n=p}^{\infty}a_nx^n$ is called a **generating series** for the sequence. If the series converges for $x\in I$ for some nonempty interval $I$ with sum $f(x)$, then
 
 $$
 f(x)=\sum_{n=p}^{\infty}a_nx^n
@@ -17,7 +17,7 @@ $$
 is called a **generating function** for the sequence.
 ::::::
 
-Note that the series $\displaystyle\sum_{n=p}^{\infty}$ is a power series in $x$. Using the ratio test, for instance, we might be able to find the radius of convergence and therefore the interval of convergence $I$. For $x\in I$ the value of $f(x)$ might give rise to interesting properties of the corresponding sequence.
+Note that the series $\displaystyle\sum_{n=p}^{\infty}a_nx^n$ is a power series in $x$. Using the ratio test, for instance, we might be able to find the radius of convergence and therefore the interval of convergence $I$. For $x\in I$ the value of $f(x)$ might give rise to interesting properties of the corresponding sequence.
 
 :::{prf:example}
 :label: Ex:Series:GeneratingFunctionsExample
@@ -25,7 +25,7 @@ Note that the series $\displaystyle\sum_{n=p}^{\infty}$ is a power series in $x$
 1) The sequence $(1,1,1,\ldots)$ has the generating series $\displaystyle\sum_{n=0}^{\infty}x^n$ which converges for $|x|<1$ with sum $\dfrac{1}{1-x}$. We have
 
 $$
-\frac{1}{1-x}=\sum_{n=0}^{\infty}=1+x+x^2+\cdots,\quad |x|<1.
+\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n=1+x+x^2+\cdots,\quad |x|<1.
 $$
 
 2) A generating series for the natural numbers $(n)_{n=0}^{\infty}$ is $\displaystyle\sum_{n=0}^{\infty}nx^n$. Applying the ratio test,
@@ -34,7 +34,7 @@ $$
 \lim\limits_{n\to\infty}\left|\frac{n+1}{n}\right|=1,
 $$
 
-we conclude that the series absolutely converges for $|x|<1$. Note that $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}$ for $|x|<1$. Differentiating we obtain that $\displaystyle\frac{1}{(1-x)^2}=\sum_{n=1}^{\infty}nx^{n-1}$ for $|x|<1$. We conclude that for $|x|<1$
+we conclude that the series absolutely converges for $|x|<1$. Note that $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$ for $|x|<1$. Differentiating (see {prf:ref}`Thm:Series:DifferentiationIntegration`) we obtain that $\displaystyle\frac{1}{(1-x)^2}=\sum_{n=1}^{\infty}nx^{n-1}$ for $|x|<1$. We conclude that for $|x|<1$
 
 $$
 \frac{x}{(1-x)^2}=\sum_{n=0}^{\infty}nx^n=0+x+2x^2+3x^3+\cdots
@@ -50,11 +50,11 @@ $$
 
 :::
 
-Later in this section we will study the sequence of {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>`, but we will start with the sequence of so-called *harmonic numbers*.
+Later in this section we will study the sequence of {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>`, but we will start with the sequence of the so-called *harmonic numbers*.
 
 ## The harmonic numbers
 
-We have seen the {prf:ref}`harmonic series <Ex:Series:HarmonicSeries>` $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$ as an example of a divergent series although the general term tends to zero. The partial sums,
+In {prf:ref}`Ex:Series:HarmonicSeries` we have seen the *harmonic series* $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n}$ as an example of a divergent series although the general term tends to zero. The partial sums,
 
 $$
 H_n=\sum_{k=1}^n\frac{1}{k},\quad n=1,2,3,\ldots,
@@ -73,22 +73,56 @@ $$
 Note that
 
 $$
+\sum_{n=1}^{\infty}\frac{H_n}{n^2}=\sum_{n=1}^{\infty}\frac{1}{n^2}\sum_{k=1}^n\frac{1}{k}=\sum_{n=1}^{\infty}\sum_{k=1}^n\frac{1}{kn^2}.
+$$
+
+:::{figure} Images/change_of_order.png
+:width: 50%
+:name: Fig:Series:ChangeOfOrder
+:align: center
+
+$\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$
+
+:::
+
+Now we change the order of summation to obtain, using the shift $n\to n+k$,
+
+$$
 \begin{align*}
-\sum_{n=1}^{\infty}\frac{H_n}{n^2}&=\sum_{n=1}^{\infty}\frac{1}{n^2}\sum_{k=1}^n\frac{1}{k}\\
-&=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}\frac{1}{kn^2}\\
+\sum_{n=1}^{\infty}\frac{H_n}{n^2}&=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}\frac{1}{kn^2}\\
 &=\sum_{k=1}^{\infty}\sum_{n=0}^{\infty}\frac{1}{k(n+k)^2}\\
 &=\sum_{k=1}^{\infty}\frac{1}{k^3}+\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{k(n+k)^2}.
 \end{align*}
 $$
 
-Now we have
+Now we use the symmetry
+
+$$
+\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{k(n+k)^2}=\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{n(k+n)^2}
+$$
+
+to obtain that
 
 $$
 \begin{align*}
 \sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{k(n+k)^2}
 &=\frac{1}{2}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\left(\frac{1}{k(n+k)^2}+\frac{1}{n(k+n)^2}\right)\\
-&=\frac{1}{2}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{k+n}{kn(k+n)^2}\\
-&=\frac{1}{2}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{kn(k+n)}\\
+&=\frac{1}{2}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{n+k}{kn(k+n)^2}\\
+&=\frac{1}{2}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{kn(k+n)}.
+\end{align*}
+$$
+
+Now we use the partial fraction decomposition
+
+$$
+\frac{1}{k(k+n)}=\frac{1}{n}\left(\frac{1}{k}-\frac{1}{k+n}\right)
+$$
+
+to find that
+
+$$
+\begin{align*}
+\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{k(n+k)^2}
 &=\frac{1}{2}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty}\frac{1}{n^2}\left(\frac{1}{k}-\frac{1}{k+n}\right)\\
 &=\frac{1}{2}\sum_{n=1}^{\infty}\frac{1}{n^2}\sum_{k=1}^{\infty}\left(\frac{1}{k}-\frac{1}{k+n}\right)\\
 &=\frac{1}{2}\sum_{n=1}^{\infty}\frac{1}{n^2}\sum_{k=1}^n\frac{1}{k}\\
@@ -102,70 +136,61 @@ $$
 \displaystyle\sum_{n=1}^{\infty}\frac{H_n}{n^2}=2\sum_{k=1}^{\infty}\frac{1}{k^3}=2\zeta(3).
 $$
 
-Here $\zeta(s)$ denotes the *Riemann zeta function* (see: {numref}`Sec:Series:RiemannZetaFunction`), named after the German mathematician [Georg Friedrich Bernhard Riemann (1826-1866)](https://en.wikipedia.org/wiki/Bernhard_Riemann). The value of $\zeta(3)\approx1.202057$ is also known as *Apéry's constant*, named after the Greek-French mathematician [Roger Apéry (1916-1994)](https://en.wikipedia.org/wiki/Roger_Ap%C3%A9ry).
+Here $\zeta(s)$ denotes the *Riemann zeta function* (see: {numref}`Sec:Series:RiemannZetaFunction`), named after the German mathematician [Georg Friedrich Bernhard Riemann (1826-1866)](https://en.wikipedia.org/wiki/Bernhard_Riemann). The value of $\zeta(3)\approx1.20206$ is also known as *Apéry's constant*, named after the Greek-French mathematician [Roger Apéry (1916-1994)](https://en.wikipedia.org/wiki/Roger_Ap%C3%A9ry), who proved its irrationality.
 
-The harmonic numbers satisfy the recurrence relation
+The harmonic numbers satisfy the recurrence relation $H_1=1$ and 
 
-$$
-H_{n+1}=H_n+\frac{1}{n+1},\quad n=1,2,3,\ldots\quad\text{with}\quad H_1=1.
-$$
+:::{math}
+:label: Eq:Series:Harmonic1
+
+H_{n+1}=H_n+\frac{1}{n+1},\quad n=1,2,3,\ldots.
+:::
 
 If we multiply by $x^{n+1}$ and sum over $n=1,2,3,\ldots$ we obtain
 
-$$
+:::{math}
+:label: Eq:Series:Harmonic2
+
 \sum_{n=1}^{\infty}H_{n+1}x^{n+1}=\sum_{n=1}^{\infty}H_nx^{n+1}+\sum_{n=1}^{\infty}\frac{x^{n+1}}{n+1}.
+:::
+
+Let $g(x)=\displaystyle\sum_{n=1}^{\infty}H_nx^n$ be a *generating function* for the harmonic numbers, then we have
+
+$$
+\sum_{n=1}^{\infty}H_{n+1}x^{n+1}=\sum_{n=2}^{\infty}H_nx^n=g(x)-H_1x=g(x)-x.
 $$
 
-Let $G(x)=\displaystyle\sum_{n=1}^{\infty}H_nx^n$, which is called a *generating function* for the harmonic numbers, then we have
-
-$$
-\sum_{n=1}^{\infty}H_{n+1}x^{n+1}=\sum_{n=2}^{\infty}H_nx^n=G(x)-H_1x=G(x)-x.
-$$
-
-Further we have by integration of $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$ for $|x|<1$ that
+Furthermore, we have by integration of $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$ for $|x|<1$ that
 
 $$
 -\ln(1-x)=C+\sum_{n=0}^{\infty}\frac{x^{n+1}}{n+1},\quad|x|<1.
 $$
 
-For $x=0$ this reads $0=-\ln(1)=C+0$ which implies that $C=0$. Hence we have
+For $x=0$ this reads $0=-\ln(1)=C+0$ which implies that $C=0$. Hence, we have
 
 $$
 \sum_{n=1}^{\infty}\frac{x^{n+1}}{n+1}=\sum_{n=0}^{\infty}\frac{x^{n+1}}{n+1}-x=-\ln(1-x)-x.
 $$
 
-Finally, we have
+Finally, Equation {eq}`Eq:Series:Harmonic2` leads to
 
 $$
-G(x)-x=xG(x)-\ln(1-x)-x\quad\Longleftrightarrow\quad (1-x)G(x)=-\ln(1-x).
+g(x)-x=xg(x)-\ln(1-x)-x\quad\Longleftrightarrow\quad (1-x)g(x)=-\ln(1-x).
 $$
 
-This implies that $G(x)=\displaystyle-\frac{\ln(1-x)}{1-x}$. Applying the ratio test
+This implies that $g(x)=\displaystyle-\frac{\ln(1-x)}{1-x}$. Using Equation {eq}`Eq:Series:Harmonic1` and the fact that $H_n\geq1$, we obtain
 
 $$
-\lim_{n\to\infty}\left|\frac{H_{n+1}x^{n+1}}{H_nx^n}\right|=\lim_{n\to\infty}\frac{H_{n+1}}{H_n}|x|=\lim_{n\to\infty}\left(1+\frac{1}{(n+1)H_n}\right)|x|=|x|,
+\lim_{n\to\infty}\left|\frac{H_{n+1}x^{n+1}}{H_nx^n}\right|=\lim_{n\to\infty}\frac{H_{n+1}}{H_n}|x|=\lim_{n\to\infty}\left(1+\frac{1}{(n+1)H_n}\right)|x|=|x|.
 $$
 
-we conclude that the radius of convergence is $R=1$. For instance, this implies that
+So, the ratio test implies that the radius of convergence is $R=1$. For instance, this implies that
 
 $$
-\sum_{n=1}^{\infty}\frac{H_n}{2^n}=G(\tfrac{1}{2})=-\frac{\ln\left(1-\frac{1}{2}\right)}{1-\frac{1}{2}}=-2\ln(\tfrac{1}{2})=2\ln(2).
+\sum_{n=1}^{\infty}\frac{H_n}{2^n}=g(\tfrac{1}{2})=-\frac{\ln\left(1-\frac{1}{2}\right)}{1-\frac{1}{2}}=-2\ln(\tfrac{1}{2})=2\ln(2).
 $$
 
-Since $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$ and $-\ln(1-x)=\displaystyle\sum_{k=1}^{\infty}\frac{x^k}{k}$, the Cauchy product implies that
-
-$$
-\begin{align*}
--\frac{\ln(1-x)}{1-x}&=\sum_{n=0}^{\infty}x^n\sum_{k=1}^{\infty}\frac{x^k}{k}\\
-&=\sum_{n=0}^{\infty}\sum_{k=1}^{\infty}\frac{x^{n+k}}{k}\\
-&=\sum_{k=1}^{\infty}\sum_{n=0}^{\infty}\frac{x^{n+k}}{k}\\
-&=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}\frac{x^n}{k}\\
-&=\sum_{n=1}^{\infty}\left(\sum_{k=1}^n\frac{1}{k}\right)x^n\\
-&=\sum_{n=1}^{\infty}H_nx^n,\quad |x| < 1.
-\end{align*}
-$$
-
-Differentiation leads to
+Differentiation of $\displaystyle\sum_{n=1}^{\infty}H_nx^n=g(x)=-\frac{\ln(1-x)}{1-x}$ for $|x|<1$ leads to
 
 $$
 \sum_{n=1}^{\infty}nH_nx^{n-1}=\frac{1}{(1-x)^2}-\frac{\ln(1-x)}{(1-x)^2}=\frac{1-\ln(1-x)}{(1-x)^2},\quad|x| < 1.
@@ -173,7 +198,7 @@ $$
 
 For instance, this implies that $\displaystyle\sum_{n=1}^{\infty}\frac{nH_n}{2^n}=\frac{1}{2}\cdot\frac{1-\ln(\frac{1}{2})}{(\frac{1}{2})^2}=2+2\ln(2)$.
 
-Differentiation once more gives
+Differentiating once more, we obtain
 
 $$
 \begin{align*}
@@ -195,60 +220,59 @@ $$
 
 is defined by $F_{n+2}=F_n+F_{n+1}$ for $n=1,2,3,\ldots$ with $F_1=F_2=1$.
 
-For computational reasons we use $F_{n+2}=F_n+F_{n+1}$ for $n=0,1,2,\ldots$ with $F_0=0$ and $F_1=1$ instead.
+For computational reasons we also define $F_0=0$.
 
-Now we consider the *generating function* $G(x)=\displaystyle\sum_{n=1}^{\infty}F_nx^n=\sum_{n=0}^{\infty}F_nx^n$, then we have
+Now we consider the *generating function* $f(x)=\displaystyle\sum_{n=1}^{\infty}F_nx^n=\sum_{n=0}^{\infty}F_nx^n$, then we have, using the definition,
 
 $$
 \begin{align*}
-x^2G(x)&=\sum_{n=0}^{\infty}F_nx^{n+2}\\
+x^2f(x)&=\sum_{n=0}^{\infty}F_nx^{n+2}\\
 &=\sum_{n=0}^{\infty}F_{n+2}x^{n+2}-\sum_{n=0}^{\infty}F_{n+1}x^{n+2}\\
 &=\sum_{n=1}^{\infty}F_nx^n-F_1x-x\sum_{n=1}^{\infty}F_nx^n\\
-&=G(x)-x-xG(x). 
+&=f(x)-x-xf(x). 
 \end{align*}
 $$
 
 This implies that
 
 $$
-(1-x-x^2)G(x)=x\quad\Longrightarrow\quad G(x)=\frac{x}{1-x-x^2}.
+(1-x-x^2)f(x)=x\quad\Longrightarrow\quad f(x)=\frac{x}{1-x-x^2}.
 $$
  
-In order to find the radius of convergence we apply the ratio test: for $x\neq0$ let $a_n=F_nx^n$, then we have:
+In order to find the radius of convergence we apply the ratio test: for $x\neq0$, let $a_n=F_nx^n$, then we have using {prf:ref}`Thm:Sequences:FibonacciSpiral`
 
 $$ 
-\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\lim\limits_{n\to\infty}\left|\frac{F_{n+1}x^{n+1}}{F_nx^n}\right|
-=\lim\limits_{n\to\infty}\frac{F_{n+1}}{F_n}|x|=\varphi|x|, 
+\lim\limits_{n\to\infty}\left|\frac{a_{n+1}}{a_n}\right|=\lim\limits_{n\to\infty}\left|\frac{F_{n+1}x^{n+1}}{F_nx^n}\right|=\lim\limits_{n\to\infty}\frac{F_{n+1}}{F_n}|x|=\varphi|x|, 
 $$ 
  
 where $\displaystyle\lim\limits_{n\to\infty}\frac{F_{n+1}}{F_n}=\varphi=\frac{1+\sqrt{5}}{2}\approx1.618$ denotes the *golden ratio*.
 
 Now the ratio test implies that the generating series is absolutely convergent if $|x| < \displaystyle\frac{1}{\varphi}=\varphi-1\approx0.618$.
 
-For instance, this implies that $\displaystyle\sum_{n=1}^{\infty}\frac{F_n}{2^n}=G(\tfrac{1}{2})=\frac{\frac{1}{2}}{1-\frac{1}{2}-\frac{1}{4}}=2$.
+For instance, this implies that $\displaystyle\sum_{n=1}^{\infty}\frac{F_n}{2^n}=f(\tfrac{1}{2})=\frac{\frac{1}{2}}{1-\frac{1}{2}-\frac{1}{4}}=2$.
 
 Differentiation leads to
 
 $$
-\sum_{n=1}^{\infty}nF_nx^{n-1}=G'(x)=\frac{1-x-x^2+x+2x^2}{(1-x-x^2)^2}=\frac{1+x^2}{(1-x-x^2)^2}.
+\sum_{n=1}^{\infty}nF_nx^{n-1}=f'(x)=\frac{1-x-x^2+x+2x^2}{(1-x-x^2)^2}=\frac{1+x^2}{(1-x-x^2)^2}.
 $$
 
 For instance, this implies that $\displaystyle\sum_{n=1}^{\infty}\frac{nF_n}{2^n}=\tfrac{1}{2}G'(\tfrac{1}{2})=\frac{1+\frac{1}{4}}{2\left(1-\frac{1}{2}-\frac{1}{4}\right)^2}=10$.
 
-Differentiating once more we obtain
+Differentiating once more, we obtain
 
 $$
 \begin{align*}
-\sum_{n=2}^{\infty}n(n-1)F_nx^{n-2}&=G''(x)\\
+\sum_{n=2}^{\infty}n(n-1)F_nx^{n-2}&=f''(x)\\
 &=\frac{2x(1-x-x^2)^2-2(1-x-x^2)(-1-2x)(1+x^2)}{(1-x-x^2)^4}\\
 &=\frac{2(x-x^2-x^3+1+x^2+2x+2x^3)}{(1-x-x^2)^3}\\
 &=\frac{2(1+3x+x^3)}{(1-x-x^2)^3}.
 \end{align*}
 $$
 
-For instance, this implies that $\displaystyle\sum_{n=2}^{\infty}\frac{n(n-1)F_n}{2^n}=\tfrac{1}{4}G''(\tfrac{1}{2})=\frac{2\left(1+\frac{3}{2}+\frac{1}{8}\right)}{4\left(1-\frac{1}{2}-\frac{1}{4}\right)^3}=84$.
+For instance, this implies that $\displaystyle\sum_{n=2}^{\infty}\frac{n(n-1)F_n}{2^n}=\tfrac{1}{4}f''(\tfrac{1}{2})=\frac{2\left(1+\frac{3}{2}+\frac{1}{8}\right)}{4\left(1-\frac{1}{2}-\frac{1}{4}\right)^3}=84$.
 
-Finally, let's try to solve $G(x)=1$ with $\displaystyle|x|<\frac{1}{\varphi}=\varphi-1\approx0.618$:
+Finally, let's try to solve $f(x)=1$ with $\displaystyle|x|<\frac{1}{\varphi}=\varphi-1\approx0.618$:
 
 $$
 \begin{align*}
@@ -259,11 +283,21 @@ $$
 $$
 Since $\sqrt{2}-1\approx0.414$ this leads to the remarkable result that $\displaystyle\sum_{n=1}^{\infty}\left(\sqrt{2}-1\right)^nF_n=1$.
 
-## Grasple exercises
+:::{question}
+:type: short-answer
+:variant: blocks
+:admonition:
+:class: question
+:showanswer:
 
-:::{todo}
-Select exercises from Grasple and add them in {numref}`Sec:Series:GeneratingFunctions`.
+---
+M[-\frac{1}{3}] What is the value of $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n$?
+= Note that $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$. Substitution of $1-\sqrt{2}\approx-0.414$ we obtain that $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n=\frac{1-\sqrt{2}}{1-(1-\sqrt{2})-(1-\sqrt{2})^2}=-\frac{1}{3}$.
+> Use the generating function $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$.
+---
 :::
+
+## Grasple exercises
 
 ::::{grasple}
 :iframeclass: dark-light
@@ -313,13 +347,7 @@ $$
 L_{n+2}=L_n+L_{n+1}\quad\text{for}\quad n=1,2,3,\ldots
 $$ 
 
-with $L_1=1$ and $L_2=3$. For computational reasons we use 
-
-$$
-L_{n+2}=L_n+L_{n+1}\quad\text{for}\quad n=0,1,2,\ldots
-$$ 
-
-with $L_0=2$ and $L_1=1$ instead.
+with $L_1=1$ and $L_2=3$. For computational reasons we also define $L_0=2$.
 
 ::::{grasple}
 :iframeclass: dark-light
