@@ -286,7 +286,7 @@ The method of variation of parameters, which can also be applied in cases were t
 Solving initial-value and boundary-value problems is similar to the case of homogeneous second-order linear differential equations.
 
 :::{prf:example}
-:label: Ex:ODE2:IVP
+:label: Ex:ODE2:InhomogeneousIVP
 
 Consider the initial-value problem $\begin{cases}y''-2y'-8y=e^{3x}\\[2.5mm]y(0)=1,\quad y'(0)=3.\end{cases}$
 
@@ -306,11 +306,11 @@ We emphasise that the initial values should be applied to the general solution o
 
 A common mistake is that the initial values are applied to the general solution of the corresponding *homogeneous* differential equation before finding a particular solution.
 
-In {prf:ref}`Ex:ODE2:IVP` this would give $\begin{cases}c_1+c_2=1\\3c_1+4c_2=3\end{cases}$ and therefore $c_1=1$ and $c_2=0$. It is not difficult to check that $y(x)=-\frac{1}{5}e^{3x}+e^{-2x}$ is not a solution of the initial-value problem. For instance, $y(0)=\frac{4}{5}\neq1$.
+In {prf:ref}`Ex:ODE2:InhomogeneousIVP` this would give $\begin{cases}c_1+c_2=1\\3c_1+4c_2=3\end{cases}$ and therefore $c_1=1$ and $c_2=0$. It is not difficult to check that $y(x)=-\frac{1}{5}e^{3x}+e^{-2x}$ is not a solution of the initial-value problem. For instance, $y(0)=\frac{4}{5}\neq1$.
 ::::
 
 :::{prf:example}
-:label: Ex:ODE2:BVP
+:label: Ex:ODE2:InhomogeneousBVP
 
 Consider the boundary-value problem $\begin{cases}y''+9y=6\sin(3x)\\[2.5mm]y(0)=a,\quad y(\pi)=b.\end{cases}$
 
@@ -322,7 +322,7 @@ $$
 \begin{cases}y(0)=a\\[2.5mm]y(\pi)=b\end{cases}\quad\Longleftrightarrow\quad\begin{cases}c_1=a\\[2.5mm]\pi-c_1=b.\end{cases}
 $$
 
-This implies that the bounary-value problem only has a solution if $a+b=\pi$. In that case the solution is $y(x)=-x\cos(3x)+a\cos(3x)+c_2\sin(3x)$ with $c_2\in\mathbb{R}$.
+This implies that the boundary-value problem only has a solution if $a+b=\pi$. In that case the solution is $y(x)=-x\cos(3x)+a\cos(3x)+c_2\sin(3x)$ with $c_2\in\mathbb{R}$.
 :::
 
 ## Grasple exercises
