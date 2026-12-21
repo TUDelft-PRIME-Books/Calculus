@@ -14,6 +14,8 @@ Restrict to second-order differential equations.
 
 ## Introduction
 
+In this section we will use the variable $x$ instead of $t$, which is used in the previous sections.
+
 A homogeneous second-order linear differential equation has the form
 
 :::{math}
@@ -32,9 +34,11 @@ $$
 In the case of linear differential equations it is sometimes possible to find solutions in terms of power series. The method is to substitute such a power series into the differential equation and try to determine the values of the coefficients. We first illustrate the method by solving the differential equation $y''+y=0$ for which we already know the general solution: $y(x)=c_0\cos(x)+c_1\sin(x)$ with $c_0,c_1\in\mathbb{R}$.
 
 ::::::{prf:example}
-Use power series to solve the differential equation $y''+y=0$.
+:label: Ex:ODE2:SinCos
 
-Solution. We assume that there is a solution of the form $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$. Then we have: $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$. Substitution leads to
+We use power series to solve the differential equation $y''+y=0$.
+
+We assume that there is a solution of the form $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$. Then we have: $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$. Substitution leads to
 
 $$
 \begin{align*}
@@ -81,12 +85,16 @@ $$
 
 :::::: 
 
+## Bessel functions
+
 It is not always possible to find all solutions or the general solution:
 
 ::::::{prf:example}
-Find a solution of $xy''+y'+xy=0$.
+:label: Ex:ODE2:Bessel
 
-Solution. Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
+We look for a solution of $xy''+y'+xy=0$.
+
+Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
 
 $$
 \begin{align*}
@@ -128,7 +136,7 @@ The Bessel function of the first kind of order $0$.
 
 ::::::
 
-Here $x=0$ is a so-called *singular point* of the differential equation. In this case a second linear independent solution cannot be written as a power series. We refer to more advanced texts on differential equations for the second solution $Y_0(x)$, which is called the Bessel function of the second kind of order $0$.
+Here $x=0$ is a so-called *singular point* of the differential equation. See {numref}`Sec:ODE2:OrdinarySingular`. In this case a second linear independent solution cannot be written as a power series. We refer to more advanced texts on differential equations for the second solution $Y_0(x)$, which is called the Bessel function of the second kind of order $0$.
 
 Sometimes it is even impossible to find power series solutions. As an example we mention the Bessel differential equation of order $\pm\frac{1}{2}$.
 
@@ -139,6 +147,7 @@ The Bessel differential equation of order $\pm\frac{1}{2}$ reads
 
 :::{math}
 :label: Eq:ODE2:BesselOrderHalf
+
 x^2y''+xy'+\left(x^2-\frac{1}{4}\right)y=0,\quad x>0.
 :::
 
@@ -191,6 +200,12 @@ The Bessel functions of the first kind of order $\pm\frac{1}{2}$.
 
 In cases like this we need so-called generalised power series to find the general solution. This method, named after the German mathematician [Ferdinand Georg Frobenius (1849-1917)](https://en.wikipedia.org/wiki/Ferdinand_Georg_Frobenius), does not fit in the scope of this book. We refer to more advanced text on differential equation for this.
 
+(Sec:ODE2:OrdinarySingular)=
+
+## Ordinary and singular points
+
+We already mentioned that $x=0$ is a so-called *singuler point* of the Bessel differential equation in {prf:ref}`Ex:ODE2:Bessel`. Now we come to the definition.
+
 ::::::{prf:definition} Ordinary and singular points (1)
 :label:Def:ODE2:OrdinarySingularPoint1
 
@@ -201,6 +216,7 @@ Suppose that $x_0$ is an ordinary point of the differential equation. Since $P(x
 
 :::{math}
 :label: Eq:ODE2:HomStandard
+
 y''(x)+p(x)y'(x)+q(x)y(x)=0,
 :::
 
@@ -243,9 +259,11 @@ Moreover $c_0=y(x_0)$ and $c_1=y'(x_0)$ can be chosen arbitrarily and we have th
 ::::::
  
 ::::::{prf:example}
-Use power series to find a polynomial solution of $y''-2xy'+4y=0$.
+:label:Ex:ODE2:Hermite
 
-Solution. Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
+We use power series to find a polynomial solution of $y''-2xy'+4y=0$.
+
+Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
 
 $$
 \begin{align*}
@@ -305,9 +323,11 @@ This implies that the second solution is $y=x-\displaystyle\sum_{n=1}^{\infty}\f
 ::::::
 
 ::::::{prf:example}
-Use power series to solve $(1-x^2)y''-4xy'-2y=0$.
+:label: Ex:ODE2:Special
 
-Solution. Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
+We use power series to solve $(1-x^2)y''-4xy'-2y=0$.
+
+Substitution of $y=\displaystyle\sum_{n=0}^{\infty}c_nx^n$, $y'=\displaystyle\sum_{n=1}^{\infty}nc_nx^{n-1}$ and $y''=\displaystyle\sum_{n=2}^{\infty}n(n-1)c_nx^{n-2}$ leads to
 
 $$
 \begin{align*}
@@ -352,7 +372,7 @@ $$
 
 ::::::
 
-## (Grasple) exercises
+## Grasple exercises
 
 ::::::{grasple}
 :iframeclass: dark-light

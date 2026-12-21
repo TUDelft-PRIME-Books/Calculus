@@ -689,6 +689,33 @@ $$
 
 ::::::
 
+:::{question}
+:type: short-answer
+:variant: blocks
+:admonition:
+:class: question
+:showanswer:
+
+Consider the function $f$ defined by
+
+$$
+f(x)=\sum_{n=1}^{\infty}\frac{(x-3)^n}{n^2\,2^n}.
+$$
+---
+M[\lbrack 1,5\rbrack] What is the interval of convergence of the power series for $f$?
+= The radius of convergence is $R=2$ and the series converges at both endpoints, so the interval of convergence is $[1,5]$.
+> First find the radius of convergence, for instance with the Ratio Test. Then check separately whether the series converges at each of the two endpoints.
+M[2] Now consider the power series for $f'$, obtained by term-by-term differentiation. What is its radius of convergence?
+= Term-by-term differentiation does not change the radius of convergence, so it is still $R=2$.
+> Have another look at {prf:ref}`Thm:Series:DifferentiationIntegration`. What does it say about the radius of convergence of the differentiated series?
+M[5] At which endpoint does the series for $f$ converge, while the series for $f'$ diverges? Give the value of $x$.
+= At $x=5$ the series for $f'$ becomes $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2n}$, which is a multiple of the harmonic series and therefore diverges. At $x=1$ it becomes an alternating series that still converges.
+> Write down the series for $f'$ and substitute each endpoint of the interval of convergence of $f$. Which tests can you use for the resulting series?
+---
+:::
+
+## Bessel functions
+
 :::::{margin}
 ::::{figure} Images/Drumhead.png
 :name: Fig:PowerSeries:Drumhead
@@ -710,6 +737,8 @@ Consider the drum in {numref}`Fig:PowerSeries:Drumhead`. If we would hit the dru
 
 The motion of a vibrating drumhead.
 :::
+
+In 1966 the Polish-American mathematician [Marc Kac (1914-1984)](https://en.wikipedia.org/wiki/Mark_Kac) published an article entitled ["Can one hear the shape of a drum?"](https://en.wikipedia.org/wiki/Hearing_the_shape_of_a_drum) in the American Mathematical Monthly, which became famous and was awarded the Lester R. Ford Award in 1967 and the Chauvenet Prize in 1968.
 
 The shape of the vibrating drumhead can be described by a function $u$ of _time_ and position, where *polar coordinates*, see {numref}`Sec:CoordinateSystems:PolarCoordinates`, are most commonly used to denote the position. The value $u(r,\theta,t)$ of the function $u$ then describes the (positive or negative) height of the drumhead with respect to its equilibrium position, i.e. in rest, at a position $(x,y)$ with polar coordinates $(r,\theta)$ and time $t$.
 
@@ -778,30 +807,28 @@ The graphs of the functions $J_0(x)$, the Bessel function of the first kind of o
 The German mathematician [Friedrich Wilhelm Bessel (1784-1846)](https://en.wikipedia.org/wiki/Friedrich_Wilhelm_Bessel) originally introduced these Bessel functions when solving Kepler's equation for describing planetary motion. Later, the Bessel functions have been applied in many different physical situations, including the temperature distribution in a circular plate and, of course, the shape of a vibrating drumhead.
 ::::
 
-:::{question}
-:type: short-answer
-:variant: blocks
+::::{question} Multiple-choice Single-select
+:type: multiple-choice
+:variant: single-select
 :admonition:
 :class: question
 :showanswer:
 
-Consider the function $f$ defined by
+Simplify $\displaystyle\frac{d}{dx}\left(xJ_1(x)\right)$.
 
-$$
-f(x)=\sum_{n=1}^{\infty}\frac{(x-3)^n}{n^2\,2^n}.
-$$
+Select the correct answer.
 ---
-M[\lbrack 1,5\rbrack] What is the interval of convergence of the power series for $f$?
-= The radius of convergence is $R=2$ and the series converges at both endpoints, so the interval of convergence is $[1,5]$.
-> First find the radius of convergence, for instance with the Ratio Test. Then check separately whether the series converges at each of the two endpoints.
-M[2] Now consider the power series for $f'$, obtained by term-by-term differentiation. What is its radius of convergence?
-= Term-by-term differentiation does not change the radius of convergence, so it is still $R=2$.
-> Have another look at {prf:ref}`Thm:Series:DifferentiationIntegration`. What does it say about the radius of convergence of the differentiated series?
-M[5] At which endpoint does the series for $f$ converge, while the series for $f'$ diverges? Give the value of $x$.
-= At $x=5$ the series for $f'$ becomes $\displaystyle\sum_{n=1}^{\infty}\frac{1}{2n}$, which is a multiple of the harmonic series and therefore diverges. At $x=1$ it becomes an alternating series that still converges.
-> Write down the series for $f'$ and substitute each endpoint of the interval of convergence of $f$. Which tests can you use for the resulting series?
+[ ] $J_0(x)$.
+> Note that the power series for $xJ_1(x)$ has the form $\displaystyle\sum_{n=0}^{\infty}c_nx^{2n+2}$ and the derivative of $x^{2n+2}$ equals $(2n+2)x^{2n+1}$.
+[ ] $J_1(x)$.
+> Note that the power series for $xJ_1(x)$ has the form $\displaystyle\sum_{n=0}^{\infty}c_nx^{2n+2}$ and the derivative of $x^{2n+2}$ equals $(2n+2)x^{2n+1}$.
+[x] $xJ_0(x)$.
+> $xJ_1(x)=\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+2}}{2^{2n+1}(n+1)!n!}$ which has derivative $\displaystyle\sum_{n=0}^{\infty}\frac{(-1)^n(2n+2)x^{2n+1}}{2^{2n+1}(n+1)!n!}=\sum_{n=0}^{\infty}\frac{(-1)^nx^{2n+1}}{2^{2n}(n!)^2}=xJ_0(x)$. This can also be written as $\displaystyle\int xJ_0(x)\,dx=xJ_1(x)+C$.
+[ ] $xJ_1(x)$.
+> Note that the power series for $xJ_1(x)$ has the form $\displaystyle\sum_{n=0}^{\infty}c_nx^{2n+2}$ and the derivative of $x^{2n+2}$ equals $(2n+2)x^{2n+1}$.
 ---
-:::
+
+::::
 
 ## Grasple exercises
 
