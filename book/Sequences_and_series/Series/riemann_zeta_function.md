@@ -32,7 +32,7 @@ The value of $\zeta(3)\approx1.20206$ is also known as **Apéry's constant**, na
 The Swiss mathematician [Leonhard Euler (1707-1783)](https://en.wikipedia.org/wiki/Leonhard_Euler) showed that
 
 $$
-\zeta(s)=\sum_{n=1}^{\infty}=\frac{1}{n^s}=\prod_{\text{$p$ prime}}\frac{1}{1-p^{-s}}.
+\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}=\prod_{\text{$p$ prime}}\frac{1}{1-p^{-s}}.
 $$
 
 Here the *infinite product* on the right extends over all *prime numbers* $p$, which shows a connection between calculus and number theory.
@@ -75,7 +75,7 @@ $$
 
 :::::
 
-Both results were also obtained in the previous section on Fourier series. Compare with {prf:ref}`Ex:Series:FourierExample1` and {prf:ref}`Ex:Series:FourierExample3` respectively.
+Both results were also obtained in the previous section on Fourier series. Compare with {prf:ref}`Ex:Series:FourierExample1` and {prf:ref}`Ex:Series:FourierExample3`, respectively.
 
 (Sec:Series:RiemannZetFunctionApplications)=
 ## Application to certain integrals
@@ -84,16 +84,16 @@ In {numref}`Sec:Series:PowerSeries` we have seen that a convergent power series 
 
 In this and the next section we will consider even more general situations. We will not give the most general conditions under which interchanging (the order) of summation and integration is aloud. However, the following theorem will suffice.
 
-:::{prf:theorem}
+:::{prf:theorem} Fubini-Tonelli
 :label: Thm:Series:SummationIntegration
 
-If $f_n(x)\geq0$ for all $x$ and $n=1,2,3,\ldots$, then we have
+Tonelli: If $f_n(x)\geq0$ for all $x$ and $n=1,2,3,\ldots$, then we have
 
 $$
 \int\sum_{n=1}^{\infty}f_n(x)\,dx=\sum_{n=1}^{\infty}\int f_n(x)\,dx.
 $$
 
-Otherwise, it also holds if either
+Fubini: Otherwise, it also holds if either
 
 $$
 \sum_{n=1}^{\infty}\int|f_n(x)|\,dx<\infty\quad\text{or}\quad\int\sum_{n=1}^{\infty}|f_n(x)|\,dx<\infty.
@@ -101,17 +101,68 @@ $$
 
 :::
 
+This theorem is named after the Italian mathematician [Guido Fubini (1879-1943)](https://en.wikipedia.org/wiki/Guido_Fubini) and the Italian mathematician [Leonida Tonelli (1885-1946)](https://en.wikipedia.org/wiki/Leonida_Tonelli).
+
 :::{note}
-We will not give a proof of {prf:ref}`Thm:Series:SummationIntegration`. However, it is good to realise that the interchanging of (the order) of summation and integration is not obvious.
+We will not give a proof of {prf:ref}`Thm:Series:SummationIntegration`. However, it is good to realise that interchanging (the order of) summation and integration is not obvious.
+
+For instance, consider the functions $f_n(x)=nx^n-(n+1)x^{n+1}$ for $n=1,2,3,\ldots$. Then we have
+
+$$
+\int_0^1f_n(x)\,dx=\int_0^1\left(nx^n-(n+1)x^{n+1}\right)\,dx=\Big[x^n-x^{n+1}\Big]_0^1=0.
+$$
+
+Hence, we have $\displaystyle\sum_{n=1}^{\infty}\int_0^1f_n(x)\,dx=0$. However, for each $x\in[0,1)$ we have
+
+$$
+\sum_{n=1}^{\infty}f_n(x)=\sum_{n=1}^{\infty}\left(nx^n-(n+1)x^{n+1}\right)=x,
+$$
+
+by its telescoping property. Then we have $\displaystyle\int_0^1\sum_{n=1}^{\infty}f_n(x)\,dx=\int_0^1x\,dx=\frac{1}{2}$.
+
+So, $\displaystyle\int_0^1\sum_{n=1}^{\infty}f_n(x)\,dx\neq\sum_{n=1}^{\infty}\int_0^1f_n(x)\,dx$.
+
+What went wrong?
+
+On $[0,1]$ the functions $f_n(x)$ are positive for $0\leq x<\frac{n}{n+1}$ and negative for $\frac{n}{n+1}<x\leq1$. Hence, we have
+
+$$
+\begin{align*}
+\int_0^1|f_n(x)|\,dx&=\int_0^{\frac{n}{n+1}}\left(nx^n-(n+1)x^{n+1}\right)\,dx\\
+&{}\hspace{25mm}{}-\int_{\frac{n}{n+1}}^1\left(nx^n-(n+1)x^{n+1}\right)\,dx\\
+&=\Big[x^n-x^{n+1}\Big]_0^{\frac{n}{n+1}}-\Big[x^n-x^{n+1}\Big]_{\frac{n}{n+1}}^1\\
+&=\left(\frac{n}{n+1}\right)^n-\left(\frac{n}{n+1}\right)^{n+1}-0\\
+&{}\hspace{25mm}{}-\left(0-\left(\frac{n}{n+1}\right)^n+\left(\frac{n}{n+1}\right)^{n+1}\right)\\
+&=2\left(\left(\frac{n}{n+1}\right)^n-\left(\frac{n}{n+1}\right)^{n+1}\right)\\
+&=2\left(\frac{n}{n+1}\right)^n\left(1-\frac{n}{n+1}\right)\\
+&=2\left(\frac{n}{n+1}\right)^n\cdot\frac{1}{n+1}.
+\end{align*}
+$$
+
+This implies that
+
+$$
+\sum_{n=1}^{\infty}\int_0^1|f_n(x)|\,dx=\sum_{n=1}^{\infty}\frac{2}{n+1}\left(\frac{n}{n+1}\right)^n.
+$$
+
+If we set $a_n=\dfrac{2}{n+1}\left(\dfrac{n}{n+1}\right)^n$ and compare with $b_n=\dfrac{1}{n}$, we find that
+
+$$
+\lim_{n\to\infty}\frac{a_n}{b_n}=\lim_{n\to\infty}\frac{2n}{n+1}\left(\frac{n}{n+1}\right)^n=\lim_{n\to\infty}2\left(\frac{n}{n+1}\right)^{n+1}=\frac{2}{e}.
+$$
+
+Since the harmonic series $\displaystyle\sum_{n=1}^{\infty}a_n$ diverges, the limit comparison test implies that the series $\displaystyle\sum_{n=1}^{\infty}a_n$ diverges too.
 :::
+
+In the integrals below, the {prf:ref}`Thm:Series:SummationIntegration` is satisfied.
 
 Using integration by parts we find that
 
 $$
 \begin{align*}
-\int_0^1x^n\ln(x)\,dx&=\frac{1}{n+1}x^{n+1}\ln(x)\Big|_0^1-\frac{1}{n+1}\int_0^1x^{n+1}\cdot\frac{1}{x}\,dx\\
+\int_0^1x^n\ln(x)\,dx&=\frac{1}{n+1}x^{n+1}\ln(x)\eval{0}{1}-\frac{1}{n+1}\int_0^1x^{n+1}\cdot\frac{1}{x}\,dx\\
 &=0-\frac{1}{n+1}\int_0^1x^n\,dx\\
-&=-\frac{1}{(n+1)^2}x^{n+1}\Big|_0^1\\
+&=-\frac{1}{(n+1)^2}x^{n+1}\eval{0}{1}\\
 &=-\frac{1}{(n+1)^2},\quad n=0,1,2,\ldots
 \end{align*}
 $$
@@ -128,11 +179,11 @@ $$
 \end{align*}
 $$
 
-Furthermore using integration by parts we find that
+Furthermore, using integration by parts we find that
 
 $$
 \begin{align*}
-\int_0^1x^n\left(\ln(x)\right)^2\,dx&=\frac{1}{n+1}x^{n+1}\left(\ln(x)\right)^2\Big|_0^1-\frac{2}{n+1}\int_0^1x^{n+1}\ln(x)\cdot\frac{1}{x}\,dx\\
+\int_0^1x^n\left(\ln(x)\right)^2\,dx&=\frac{1}{n+1}x^{n+1}\left(\ln(x)\right)^2\eval{0}{1}-\frac{2}{n+1}\int_0^1x^{n+1}\ln(x)\cdot\frac{1}{x}\,dx\\
 &=0-\frac{2}{n+1}\int_0^1x^n\ln(x)\,dx\\
 &=\frac{2}{(n+1)^3},\quad n=0,1,2,\ldots
 \end{align*}
@@ -141,8 +192,12 @@ $$
 Again we use the series representation $\displaystyle\frac{1}{1-x}=\sum_{n=0}^{\infty}x^n$ for $|x|<1$ to find that
 
 $$
-\int_0^1\frac{\left(\ln(x)\right)^2}{1-x}\,dx=\sum_{n=0}^{\infty}\int_0^1x^n\left(\ln(x)\right)^2\,dx=2\sum_{n=0}^{\infty}\frac{1}{(n+1)^3}
-=2\sum_{n=1}^{\infty}\frac{1}{n^3}=2\zeta(3).
+\begin{align*}
+\int_0^1\frac{\left(\ln(x)\right)^2}{1-x}\,dx&=\sum_{n=0}^{\infty}\int_0^1x^n\left(\ln(x)\right)^2\,dx\\
+&=2\sum_{n=0}^{\infty}\frac{1}{(n+1)^3}\\
+&=2\sum_{n=1}^{\infty}\frac{1}{n^3}\\
+&=2\zeta(3).
+\end{align*}
 $$
 
 Similarly, we have
@@ -172,22 +227,10 @@ Using the Taylor series $\displaystyle\ln(1-x)=-\sum_{n=1}^{\infty}\frac{x^n}{n}
 $$
 \begin{align*}
 \int_0^1\frac{\ln(1-x)}{x}\,dx&=-\sum_{n=1}^{\infty}\frac{1}{n}\int_0^1x^{n-1}\,dx\\
-&=-\sum_{n=1}^{\infty}\frac{1}{n}\cdot\frac{1}{n}x^n\Big|_0^1\\
+&=-\sum_{n=1}^{\infty}\frac{1}{n}\cdot\frac{1}{n}x^n\eval{0}{1}\\
 &=-\sum_{n=1}^{\infty}\frac{1}{n^2}\\
 &=-\zeta(2)\\
-&=-\frac{1}{6}\pi^2,
-\end{align*}
-$$
-
-$$
-\begin{align*}
-\int_0^1\ln(x)\ln(1-x)\,dx&=-\sum_{n=1}^{\infty}\frac{1}{n}\int_0^1x^n\ln(x)\,dx\\
-&=\sum_{n=1}^{\infty}\frac{1}{n}\cdot\frac{1}{(n+1)^2}\\
-&=\sum_{n=1}^{\infty}\left(\frac{1}{n}-\frac{1}{n+1}-\frac{1}{(n+1)^2}\right)\\
-&=1-\sum_{n=1}^{\infty}\frac{1}{(n+1)^2}\\
-&=2-\sum_{n=1}^{\infty}\frac{1}{n^2}\\
-&=2-\zeta(2)\\
-&=2-\frac{1}{6}\pi^2
+&=-\frac{1}{6}\pi^2
 \end{align*}
 $$
 
@@ -202,29 +245,55 @@ $$
 \end{align*}
 $$
 
+Furthermore, we have
+
+$$
+\int_0^1\ln(x)\ln(1-x)\,dx=-\sum_{n=1}^{\infty}\frac{1}{n}\int_0^1x^n\ln(x)\,dx=\sum_{n=1}^{\infty}\frac{1}{n}\cdot\frac{1}{(n+1)^2}.
+$$
+
+Now we use the partial fraction decomposition
+
+$$
+\frac{1}{n}\cdot\frac{1}{(n+1)^2}=\frac{1}{n}-\frac{1}{n+1}-\frac{1}{(n+1)^2}
+$$
+
+to find that
+
+$$
+\int_0^1\ln(x)\ln(1-x)\,dx=\sum_{n=1}^{\infty}\left(\frac{1}{n}-\frac{1}{n+1}-\frac{1}{(n+1)^2}\right).
+$$
+
+Then we use the telescoping property of $\displaystyle\sum_{n=1}^{\infty}\left(\frac{1}{n}-\frac{1}{n+1}\right)$ to find that
+
+$$
+\begin{align*}
+\int_0^1\ln(x)\ln(1-x)\,dx&=1-\sum_{n=1}^{\infty}\frac{1}{(n+1)^2}\\
+&=2-\sum_{n=1}^{\infty}\frac{1}{n^2}\\
+&=2-\zeta(2)\\
+&=2-\frac{1}{6}\pi^2.
+\end{align*}
+$$
+
 By symmetry (or a substitution) we also have $\displaystyle\int_0^1\frac{\ln(x)\ln(1-x)}{1-x}\,dx=\zeta(3)$ and therefore
 
 $$
-\int_0^1\frac{\ln(x)\ln(1-x)}{x(1-x)}\,dx=\int_0^1\frac{\ln(x)\ln(1-x)}{x}\,dx+\int_0^1\frac{\ln(x)\ln(1-x)}{1-x}\,dx=2\zeta(3).
+\begin{align*}
+\int_0^1\frac{\ln(x)\ln(1-x)}{x(1-x)}\,dx&=\int_0^1\frac{\ln(x)\ln(1-x)}{x}\,dx+\int_0^1\frac{\ln(x)\ln(1-x)}{1-x}\,dx\\
+&=2\zeta(3).
+\end{align*}
 $$
 
 Similarly, using $\displaystyle\ln(1+x)=\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}x^{n+1}$ for $|x|<1$ we have
 
 $$
-\int_0^1\frac{\ln(1+x)}{x}\,dx=\sum_{n=0}^{\infty}\int_0^1\frac{(-1)^n}{n+1}x^n\,dx=\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+1)^2}=\left(1-\frac{1}{2}\right)\zeta(2)=\frac{1}{12}\pi^2,
-$$
-
-$$
 \begin{align*}
-\int_0^1\ln(x)\ln(1+x)\,dx&=\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}\int_0^1x^{n+1}\ln(x)\,dx\\
-&=-\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}\cdot\frac{1}{(n+2)^2}\\
-&=\sum_{n=0}^{\infty}\left(\frac{(-1)^n}{n+2}-\frac{(-1)^n}{n+1}+\frac{(-1)^n}{(n+2)^2}\right)\\
-&=1-2\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}+\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+2)^2}\\
-&=1-2\ln(2)+1-\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+1)^2}\\
-&=2-2\ln(2)-\left(1-\frac{1}{2}\right)\zeta(2)\\
-&=2-2\ln(2)-\frac{1}{12}\pi^2
+\int_0^1\frac{\ln(1+x)}{x}\,dx&=\sum_{n=0}^{\infty}\int_0^1\frac{(-1)^n}{n+1}x^n\,dx\\
+&=\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+1)^2}\\
+&=\left(1-\frac{1}{2}\right)\zeta(2)\\
+&=\frac{1}{12}\pi^2
 \end{align*}
 $$
+
 and
 
 $$
@@ -234,6 +303,33 @@ $$
 &=-\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+1)^3}\\
 &=-\left(1-\frac{1}{4}\right)\zeta(3)\\
 &=-\frac{3}{4}\zeta(3).
+\end{align*}
+$$
+
+Furthermore, we have
+
+$$
+\begin{align*}
+\int_0^1\ln(x)\ln(1+x)\,dx&=\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}\int_0^1x^{n+1}\ln(x)\,dx\\
+&=-\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}\cdot\frac{1}{(n+2)^2}.
+\end{align*}
+$$
+
+Now we use the partial fraction decomposition
+
+$$
+\frac{1}{n+1}\cdot\frac{1}{(n+2)^2}=\frac{1}{n+2}-\frac{1}{n+1}+\frac{1}{(n+2)^2}
+$$
+
+to find that 
+
+$$
+\begin{align*}
+\int_0^1\ln(x)\ln(1+x)\,dx&=\sum_{n=0}^{\infty}\left(\frac{(-1)^n}{n+2}-\frac{(-1)^n}{n+1}+\frac{(-1)^n}{(n+2)^2}\right)\\
+&=1-2\sum_{n=0}^{\infty}\frac{(-1)^n}{n+1}+\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+2)^2}\\
+&=1-2\ln(2)+1-\sum_{n=0}^{\infty}\frac{(-1)^n}{(n+1)^2}\\
+&=2-2\ln(2)-\left(1-\frac{1}{2}\right)\zeta(2)\\
+&=2-2\ln(2)-\frac{1}{12}\pi^2.
 \end{align*}
 $$
 

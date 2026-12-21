@@ -68,6 +68,8 @@ In some cases we will be able to find such a *particular solution* by guessing i
 
 This method can be applied when the right-hand side $G(x)$ is an exponential function, a polynomial, a sine, a cosine or a combination of these functions.
 
+Instead of giving a general theory, which would be unreadable, we will treat the method by means of examples. We will consider several different situations.
+
 We start with the situation that the right-hand side $G(x)$ is an exponential function. If this exponential function is not a solution of the corresponding homogeneous differential equation, we might just take a constant times the exponential equation as a 'guess' for a particular solution.
 
 ::::::{prf:example}
@@ -281,32 +283,177 @@ The method of variation of parameters, which can also be applied in cases were t
 
 ## Initial-value and boundary-value problems
 
-Solving initial-value and boundary-value problems is similar to the case of homogeneous, second-order, linear differential equations.
+Solving initial-value and boundary-value problems is similar to the case of homogeneous second-order linear differential equations.
 
 :::{prf:example}
-:label: Ex:ODE2:IVP1
+:label: Ex:ODE2:IVP
 
-Consider the initial-value problem $\begin{cases}y''-2y'-8y=e^{3x}\\[2.5mm]y(0)=a,\quad y'(0)=b.\end{cases}$
+Consider the initial-value problem $\begin{cases}y''-2y'-8y=e^{3x}\\[2.5mm]y(0)=1,\quad y'(0)=3.\end{cases}$
 
-In {prf:ref}`Ex:ODE2:InhomogeneousProblem1` we have seen that the general solution of the differential equation is $y(x)=-\frac{1}{5}e^{3x}+c_1e^{-2x}+c_2e^{4x}$ with $c_1,c_2\in\mathbb{R}$. This implies that $y'(x)=-\frac{3}{5}e^{3x}-2c_1e^{-2x}+4c_2e^{4x}$.
+In {prf:ref}`Ex:ODE2:InhomogeneousProblem1` we have seen that the general solution of the inhomogeneous differential equation is $y(x)=-\frac{1}{5}e^{3x}+c_1e^{-2x}+c_2e^{4x}$ with $c_1,c_2\in\mathbb{R}$. This implies that $y'(x)=-\frac{3}{5}e^{3x}-2c_1e^{-2x}+4c_2e^{4x}$.
 
 Then the initial values imply that
 
 $$
-\begin{cases}y(0)=a\\[2.5mm]y'(0)=b\end{cases}\quad\Longleftrightarrow\quad\begin{cases}-\frac{1}{5}+c_1+c_2=a\\[2.5mm]-\frac{3}{5}-2c_1+4c_2=b\end{cases}\quad\Longleftrightarrow\quad\begin{cases}c_1+c_2=\\[2.5mm]-2c_1+4c_2=.\end{cases}
+\begin{cases}y(0)=1\\[2.5mm]y'(0)=3\end{cases}\quad\Longleftrightarrow\quad\begin{cases}-\frac{1}{5}+c_1+c_2=1\\[2.5mm]-\frac{3}{5}-2c_1+4c_2=3\end{cases}\quad\Longleftrightarrow\quad\begin{cases}c_1+c_2=\frac{6}{5}\\[2.5mm]-2c_1+4c_2=\frac{18}{5}.\end{cases}
 $$
 
+This implies that $c_1=\frac{1}{5}$ and $c_2=1$. Hence, the unique solution of the initial-value problem is $y(x)=-\frac{1}{5}e^{3x}+\frac{1}{5}e^{-2x}+e^{4x}$.
 :::
 
-## (Grasple) exercises
+::::{warning}
+We emphasise that the initial values should be applied to the general solution of the *inhomogeneous* differential equation.
+
+A common mistake is that the initial values are applied to the general solution of the corresponding *homogeneous* differential equation before finding a particular solution.
+
+In {prf:ref}`Ex:ODE2:IVP` this would give $\begin{cases}c_1+c_2=1\\3c_1+4c_2=3\end{cases}$ and therefore $c_1=1$ and $c_2=0$. It is not difficult to check that $y(x)=-\frac{1}{5}e^{3x}+e^{-2x}$ is not a solution of the initial-value problem. For instance, $y(0)=\frac{4}{5}\neq1$.
+::::
+
+:::{prf:example}
+:label: Ex:ODE2:BVP
+
+Consider the boundary-value problem $\begin{cases}y''+9y=6\sin(3x)\\[2.5mm]y(0)=a,\quad y(\pi)=b.\end{cases}$
+
+In {prf:ref}`Ex:ODE2:InhomogeneousProblem12` we have seen that the general solution of the inhomogeneous differential equation is $y(x)=-x\cos(3x)+c_1\cos(3x)+c_2\sin(3x)$ with $c_1,c_2\in\mathbb{R}$.
+
+Then the boundary values imply that
+
+$$
+\begin{cases}y(0)=a\\[2.5mm]y(\pi)=b\end{cases}\quad\Longleftrightarrow\quad\begin{cases}c_1=a\\[2.5mm]\pi-c_1=b.\end{cases}
+$$
+
+This implies that the bounary-value problem only has a solution if $a+b=\pi$. In that case the solution is $y(x)=-x\cos(3x)+a\cos(3x)+c_2\sin(3x)$ with $c_2\in\mathbb{R}$.
+:::
+
+## Grasple exercises
+
+### Finding the general form of a particular solution
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/bc4ddea7-3130-4943-9f27-331e1bbe0a31?id=77033
+:label: Grasple:77033
+:dropdown:
+:description: Find the general form of a particular solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/5e22a443-bd3a-48aa-b5fb-67285ab8f65f?id=77688
+:label: Grasple:77688
+:dropdown:
+:description: Find the general form of a particular solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/1b4a3170-8dc2-4315-b192-5e1890adb4e6?id=77689
+:label: Grasple:77689
+:dropdown:
+:description: Find the general form of a particular solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/12e345b3-af93-4d3a-835c-1b9ca91219f7?id=77693
+:label: Grasple:77693
+:dropdown:
+:description: Find the general form of a particular solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/07e48011-d4eb-42cd-8211-59d2bf617ff2?id=79492
+:label: Grasple:77692
+:dropdown:
+:description: Find the general form of a particular solution.
+::::::
+
+### Finding general solutions
 
 ::::::{grasple}
 :iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/5bb7f21d-6b1f-46e2-9dc0-95f67f889f71?id=77062
-:label: grasple_exercise_13_2_1
+:label: Grasple:77062
 :dropdown:
 :description: Find the general solution.
 ::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/aa70afb7-07f9-45f3-87e8-9ee45aaea4a7?id=77063
+:label: Grasple:77063
+:dropdown:
+:description: Find the general solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7c283c94-61c8-4f7f-a5ab-bc296620334c?id=77065
+:label: Grasple:77065
+:dropdown:
+:description: Find the general solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/0adc9237-3ce1-4cec-912c-cc6bbd3d61e6?id=77179
+:label: Grasple:77179
+:dropdown:
+:description: Find the general solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/fcb86c23-b3e2-4210-9de1-a7ddd3c92586?id=77196
+:label: Grasple:77196
+:dropdown:
+:description: Find the general solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8aa5bc62-88c5-4353-a692-c907176e4a20?id=77694
+:label: Grasple:77694
+:dropdown:
+:description: Find the general solution.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/4337608e-bfcb-4987-a6ff-746c044f38f9?id=124854
+:label: Grasple:124854
+:dropdown:
+:description: Find the general solution.
+::::::
+
+### Initial-value problems
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/e57cab8a-9328-4e95-83d8-cccee1a91df3?id=77723
+:label: Grasple:77723
+:dropdown:
+:description: Find the solution of the initial-value problem.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/ea2b9bd4-9503-459d-bd5e-a768453973f8?id=78201
+:label: Grasple:78201
+:dropdown:
+:description: Find the solution of the initial-value problem.
+::::::
+
+::::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/3a6545cb-7a6e-43ae-8aed-afd552c4ea8e?id=116502
+:label: Grasple:116502
+:dropdown:
+:description: Find the solution of the initial-value problem.
+::::::
+
+### Boundary-value problems
 
 ::::::{grasple}
 :iframeclass: dark-light
