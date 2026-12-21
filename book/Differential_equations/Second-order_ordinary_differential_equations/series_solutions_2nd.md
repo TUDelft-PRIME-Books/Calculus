@@ -204,10 +204,10 @@ In cases like this we need so-called generalised power series to find the genera
 
 ## Ordinary and singular points
 
-We already mentioned that $x=0$ is a so-called *singuler point* of the Bessel differential equation in {prf:ref}`Ex:ODE2:Bessel`. Now we come to the definition.
+We already mentioned that $x=0$ is a so-called *singular point* of the Bessel differential equation in {prf:ref}`Ex:ODE2:Bessel`. Now we come to the definition.
 
 ::::::{prf:definition} Ordinary and singular points (1)
-:label:Def:ODE2:OrdinarySingularPoint1
+:label: Def:ODE2:OrdinarySingularPoint1
 
 A point $x_0$ is called an **ordinary point** or **regular point** of the differential equation {eq}`Eq:ODE2:Hom` if $P(x_0)\neq0$. Otherwise, so if $P(x_0)=0$, it is called a **singular point**.
 ::::::
@@ -223,7 +223,7 @@ y''(x)+p(x)y'(x)+q(x)y(x)=0,
 where $p(x)=\displaystyle\frac{Q(x)}{P(x)}$ and $q(x)=\displaystyle\frac{R(x)}{P(x)}$ are continuous functions on $I$. Hence, the existence and uniqueness theorem implies that there exists a unique solution of the differential equation in the interval $I$ that also satisfies the initial conditions $y(x_0)=x_0$ and $y'(x_0)=y_0'$ for arbitrary values of $y_0$ and $y_0'$. In that case the general solution of the differential equation can be written as a power series of the form $y(x)=\displaystyle\sum_{n=0}^{\infty}c_n(x-x_0)^n$ with a positive radius of convergence.
 
 ::::::{prf:definition} Ordinary and singular points (2)
-:label:Def:ODE2:OrdinarySingularPoint2
+:label: Def:ODE2:OrdinarySingularPoint2
 
 A point $x_0$ is called an **ordinary point** or **regular point** of the differential equation {eq}`Eq:ODE2:HomStandard` if both $p(x)$ and $q(x)$ are analytic for $x=x_0$. Otherwise, $x=x_0$ is called a **singular point** of the differential equation.
 ::::::
@@ -259,7 +259,7 @@ Moreover $c_0=y(x_0)$ and $c_1=y'(x_0)$ can be chosen arbitrarily and we have th
 ::::::
  
 ::::::{prf:example}
-:label:Ex:ODE2:Hermite
+:label: Ex:ODE2:Hermite
 
 We use power series to find a polynomial solution of $y''-2xy'+4y=0$.
 

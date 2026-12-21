@@ -55,6 +55,18 @@ sphinx:
         "\\sEval": "\\rule[-0.22em]{0.04em}{0.80em}\\,{\\vphantom{\\int}}_{#1}^{#2}"
         "\\ssEval": "\\rule[-0.16em]{0.035em}{0.60em}\\,{\\vphantom{\\int}}_{#1}^{#2}"
         "\\eval": "\\mathchoice{\\dEval{#1}{#2}}{\\iEval{#1}{#2}}{\\sEval{#1}{#2}}{\\ssEval{#1}{#2}}"
+        "\\dLeft": "\\rule[-0.80em]{0.06em}{2.22em}\\rule[1.36em]{0.25em}{0.06em}\\kern{-0.25em}\\rule[-0.80em]{0.25em}{0.06em}"
+        "\\iLeft": "\\rule[-0.31em]{0.045em}{1.11em}\\rule[0.755em]{0.18em}{0.045em}\\kern{-0.18em}\\rule[-0.31em]{0.18em}{0.045em}"
+        "\\sLeft": "\\rule[-0.22em]{0.04em}{0.80em}\\rule[0.54em]{0.14em}{0.04em}\\kern{-0.14em}\\rule[-0.22em]{0.14em}{0.04em}"
+        "\\ssLeft": "\\rule[-0.16em]{0.035em}{0.60em}\\rule[0.405em]{0.12em}{0.035em}\\kern{-0.12em}\\rule[-0.16em]{0.12em}{0.035em}"
+        "\\leftB": "\\mathchoice{\\dLeft}{\\iLeft}{\\sLeft}{\\ssLeft}"
+        "\\dRight": "\\rule[1.36em]{0.25em}{0.06em}\\kern{-0.25em}\\rule[-0.80em]{0.25em}{0.06em}\\rule[-0.80em]{0.06em}{2.22em}"
+        "\\iRight": "\\rule[0.755em]{0.18em}{0.045em}\\kern{-0.18em}\\rule[-0.31em]{0.18em}{0.045em}\\rule[-0.31em]{0.045em}{1.11em}"
+        "\\sRight": "\\rule[0.54em]{0.14em}{0.04em}\\kern{-0.14em}\\rule[-0.22em]{0.14em}{0.04em}\\rule[-0.22em]{0.04em}{0.80em}"
+        "\\ssRight": "\\rule[0.405em]{0.12em}{0.035em}\\kern{-0.12em}\\rule[-0.16em]{0.12em}{0.035em}\\rule[-0.16em]{0.035em}{0.60em}"
+        "\\rightB": "\\mathchoice{\\dRight}{\\iRight}{\\sRight}{\\ssRight}"
+        "\\evalR" : "\\rightB\\,{\\vphantom{\\int}}_{#1}^{#2}"
+        "\\evalLR": "\\leftB #1 \\evalR{#2}{#3}"
     teachbooks_questions:
       feedbacks:
         multiple-choice:
