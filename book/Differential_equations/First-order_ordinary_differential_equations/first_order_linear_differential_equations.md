@@ -107,7 +107,7 @@ So far so good, so let us consider the slightly more difficult first-order linea
  \left(y(x)I(x)\right)'=I(x)q(x),
 :::
 
-where $I(x)$ is some known function. Writing the differential equation like this might seem a bit weird, but it will turn out to be a convenient form. Just like {eq}`Eq:ODE1Lin:Step1`, the differential equation {eq}`Eq:ODE1Lin:Step2` asks us to find a function, this time called $y(x)I(x)$, of which the derivative is the known function $I(x)q(x)$. This means that, as before, $y(x)I(x)$ needs to be an antiderivative of $I(x)q(x)$, which gives
+where $I(x)$ is some known function. Writing the differential equation like this might seem a bit weird, but it will turn out to be a convenient form. Just like Equation {eq}`Eq:ODE1Lin:Step1`, the differential equation in Equation {eq}`Eq:ODE1Lin:Step2` asks us to find a function, this time called $y(x)I(x)$, of which the derivative is the known function $I(x)q(x)$. This means that, as before, $y(x)I(x)$ needs to be an antiderivative of $I(x)q(x)$, which gives
 
 $$
  y(x)I(x)=\int I(x)q(x)\,dx.
@@ -128,13 +128,13 @@ We are still going strong, so let us consider a first-order linear differential 
  y'(x)I(x)+y(x)I'(x)=I(x)q(x).
 :::
 
-However, this equation is not harder at all, since it is the exact same equation as {eq}`Eq:ODE1Lin:Step2`. Indeed, we can use {prf:ref}`Thm:Productquotientrule:Productrule` to write out the term $(y(x)I(x))'$ in {eq}`Eq:ODE1Lin:Step2` to obtain
+However, this equation is not harder at all, since it is the exact same equation as Equation {eq}`Eq:ODE1Lin:Step2`. Indeed, we can use {prf:ref}`Thm:Productquotientrule:Productrule` to write out the term $(y(x)I(x))'$ in Equation {eq}`Eq:ODE1Lin:Step2` to obtain
 
 $$
  y'(x)I(x)+y(x)I'(x)=I(x)q(x),
 $$
 
-which exactly matches {eq}`Eq:ODE1Lin:Step3`. But then, we also know how to solve it: we first write it back into the form {eq}`Eq:ODE1Lin:Step2` and then integrate to obtain
+which exactly matches Equation {eq}`Eq:ODE1Lin:Step3`. But then, we also know how to solve it: we first write it back into the form of Equation {eq}`Eq:ODE1Lin:Step2` and then integrate to obtain
 
 $$
  y(x)=\frac{1}{I(x)}\int I(x)q(x)\,dx.
@@ -147,13 +147,13 @@ We now feel confident enough to try to solve the most general case: a first-orde
  y'(x)+p(x)y(x)=q(x).
 :::
 
-If we multiply {eq}`Eq:ODE1Lin:Step4` by a function $I(x)$ with $I(x)\neq 0$ for all $x$, then the solutions do not change. Multiplying with the, as of now unknown, function $I(x)$, we obtain
+If we multiply Equation {eq}`Eq:ODE1Lin:Step4` by a function $I(x)$ with $I(x)\neq 0$ for all $x$, then the solutions do not change. Multiplying with the, as of now unknown, function $I(x)$, we obtain
 
 $$
  y'(x)I(x)+p(x)y(x)I(x)=I(x)q(x).
 $$ 
 
-This is *almost* in the same form as {eq}`Eq:ODE1Lin:Step3`. The only thing we do need to ensure is that the coefficient of $y(x)$ matches, which means that we must have
+This is *almost* in the same form as Equation {eq}`Eq:ODE1Lin:Step3`. The only thing we do need to ensure is that the coefficient of $y(x)$ matches, which means that we must have
 
 $$
  I'(x)=p(x)I(x).
@@ -171,7 +171,7 @@ $$
  I'(x)=e^{P(x)}P'(x)=I(x)p(x).
 $$
 
-This function $I(x)$ is called an **integrating factor** for the differential equation. We conclude that if we multiply {eq}`Eq:ODE1Lin:Step4` by $I(x)=e^{P(x)}$ we obtain an equation in the same form as {eq}`Eq:ODE1Lin:Step3`, which means that we obtain the solution
+This function $I(x)$ is called an **integrating factor** for the differential equation. We conclude that if we multiply Equation {eq}`Eq:ODE1Lin:Step4` by $I(x)=e^{P(x)}$ we obtain an equation in the same form as Equation {eq}`Eq:ODE1Lin:Step3`, which means that we obtain the solution
 
 $$
  y(x)=\frac{1}{I(x)}\int I(x)q(x)\,dx.
@@ -818,13 +818,13 @@ $$
  y'(x)=y_1'(x)-\dfrac{u'(x)}{u^2(x)}.
 $$
 
-Now substitution into {eq}`Eq:ODE1:Riccati` leads to
+Now substitution into Equation {eq}`Eq:ODE1:Riccati` leads to
 
 $$
 y_1'-\frac{u'}{u^2}=p(x)+q(x)y_1+\frac{q(x)}{u}+r(x)\left(y_1^2+\frac{2y_1}{u}+\frac{1}{u^2}\right).
 $$
 
-Since $y_1$ is a solution of {eq}`Eq:ODE1:Riccati` we have 
+Since $y_1$ is a solution of Equation {eq}`Eq:ODE1:Riccati` we have 
 
 $$
  y_1'=P(x)+Q(x)y_1+R(x)y_1^2.
@@ -1544,7 +1544,7 @@ Solve the differential equation $x^2y'+2xy=y^3$ for $x>0$.
 
 :::{admonition} Solution of {numref}`Exc:ODE1:BernoulliExercise3`
 :class: solution, dropdown
-First rewrite the differential equation in the standard form {eq}`Eq:ODE1:Bernoulli` and divide by $y^3$:
+First rewrite the differential equation in the standard form given by in Equation {eq}`Eq:ODE1:Bernoulli` and divide by $y^3$:
 
 $$
 y'+\frac{2}{x}y=\frac{1}{x^2}y^3\quad\Longrightarrow\quad y^{-3}y'+\frac{2}{x}y^{-2}=\frac{1}{x^2}.

@@ -558,7 +558,7 @@ align: left
 The region $S$ in the $uv$-plane and the region $R$ in the $xy$-plane.
 ```
 
-We evaluate the integral $\displaystyle\iint\limits_Re^{(x+y)/(x-y)}\,dA$, where $R$ is the trapezoidal region with vertices $(1,0)$, $(2,0)$, $(0,-2)$ and $(0,-1)$.
+We evaluate the integral $\displaystyle\iint\limits_Re^{(x+y)/(x-y)}\,dA$, where $R$ is the trapezium region with vertices $(1,0)$, $(2,0)$, $(0,-2)$ and $(0,-1)$.
 
 Consider the change of variables $u=x+y$ and $v=x-y$, which implies that $x=\frac{1}{2}(u+v)$ and $y=\frac{1}{2}(u-v)$. Then the Jacobian is
 
@@ -582,7 +582,7 @@ $$
 \frac{\partial(x,y)}{\partial(u,v)}=\frac{1}{\displaystyle\frac{\partial(u,v)}{\partial(x,y)}}=-\frac{1}{2}.
 $$
 
-To find the region $S$ in the $uv$-plane corresponding to $R$, we note that the sides of $R$ lie on the lines $y=0$, $x-y=2$, $x=0$ and $x-y=1$. These lines correspond to $u=v$, $v=2$, $u=-v$ and $v=1$ respectively. This implies that $S$ is the trapezoidal region with vertices $(1,1)$, $(2,2)$, $(-2,2)$ and $(-1,1)$:
+To find the region $S$ in the $uv$-plane corresponding to $R$, we note that the sides of $R$ lie on the lines $y=0$, $x-y=2$, $x=0$ and $x-y=1$. These lines correspond to $u=v$, $v=2$, $u=-v$ and $v=1$ respectively. This implies that $S$ is the trapezium region with vertices $(1,1)$, $(2,2)$, $(-2,2)$ and $(-1,1)$:
 
 $$
 S=\{(u,v)\,|\,1\leq v\leq2,\;-v\leq u\leq v\}.
@@ -647,7 +647,7 @@ $$
 
 ## More applications
 
-In {eq}`Eq:MultivariableIntegration:Area` we have seen that the integral $\displaystyle\iint\limits_D1\,dA$ denotes the area of a region $D$. The integrals
+In Equation {eq}`Eq:MultivariableIntegration:Area` we have seen that the integral $\displaystyle\iint\limits_D1\,dA$ denotes the area of a region $D$. The integrals
 
 :::{math}
 :label: Eq:MultivariableIntegration:Moments

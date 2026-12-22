@@ -166,7 +166,7 @@ y''(x)&=\frac{u''(x)\sqrt{x}-\dfrac{u'(x)}{2\sqrt{x}}}{x}-\frac{u'(x)2x\sqrt{x}-
 \end{align*}
 $$
 
-Substitution into {eq}`Eq:ODE2:BesselOrderHalf` leads to
+Substitution into Equation {eq}`Eq:ODE2:BesselOrderHalf` leads to
 
 $$u''(x)x\sqrt{x}-u'(x)\sqrt{x}+\frac{3u(x)}{4\sqrt{x}}+u'(x)\sqrt{x}-\frac{u(x)}{2\sqrt{x}}+u(x)x\sqrt{x}-\frac{u(x)}{4\sqrt{x}}=0.
 $$
