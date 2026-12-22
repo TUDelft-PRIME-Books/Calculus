@@ -235,6 +235,7 @@ In the second step we have split the last integral into two parts: one part from
 
 Now we have {prf:ref}`Def:Integration:DefiniteGeneral`, we can start looking at how to calculate definite integrals for functions that are not so easy to handle geometrically. For this we introduce the concept of Riemann sums.
 
+(Subsec:RiemannSums)=
 ## Riemann sums
 
 Consider the graph of a function shown in the figure below with the indicated area between the graph of the function and the $x$-axis that we want to calculate.

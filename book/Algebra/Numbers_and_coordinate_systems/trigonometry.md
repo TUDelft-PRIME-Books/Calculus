@@ -1383,7 +1383,7 @@ and
 :url: https://embed.grasple.com/exercises/3b8bab93-8132-41bc-bd75-2c28ea644608?id=133901
 :label: Grasple:133901
 :dropdown:
-:description: Use {eq}`Eq:Trigonometry:Exercise1` to show that $a\sin(\beta-\gamma)+b\sin(\gamma-\alpha)+c\sin(\alpha-\beta)=0$.
+:description: Use Equation {eq}`Eq:Trigonometry:Exercise1` to show that $a\sin(\beta-\gamma)+b\sin(\gamma-\alpha)+c\sin(\alpha-\beta)=0$.
 
 ::::
 
@@ -1392,7 +1392,7 @@ and
 :url: https://embed.grasple.com/exercises/c22fea42-315a-4954-a89e-763162283329?id=133905
 :label: Grasple:133905
 :dropdown:
-:description: Use {eq}`Eq:Trigonometry:Exercise2` to show that $\sin^2(\alpha)+\sin^2(\beta)+\sin^2(\gamma)=2+2\cos(\alpha)\cos(\beta)\cos(\gamma)$.
+:description: Use Equation {eq}`Eq:Trigonometry:Exercise2` to show that $\sin^2(\alpha)+\sin^2(\beta)+\sin^2(\gamma)=2+2\cos(\alpha)\cos(\beta)\cos(\gamma)$.
 
 ::::
 
@@ -1401,7 +1401,7 @@ and
 :url: https://embed.grasple.com/exercises/9e40f143-5a2b-4e1b-9d67-bf080b03c30f?id=133908
 :label: Grasple:133908
 :dropdown:
-:description: Use {eq}`Eq:Trigonometry:Exercise2` to show that $\cos^2(\alpha)+\cos^2(\beta)+\cos^2(\gamma)=1-2\cos(\alpha)\cos(\beta)\cos(\gamma)$.
+:description: Use Equation {eq}`Eq:Trigonometry:Exercise2` to show that $\cos^2(\alpha)+\cos^2(\beta)+\cos^2(\gamma)=1-2\cos(\alpha)\cos(\beta)\cos(\gamma)$.
 
 ::::
 
@@ -1410,7 +1410,7 @@ and
 :url: https://embed.grasple.com/exercises/30f15c3f-bdec-473b-ae94-75d605b6fcc9?id=134134
 :label: Grasple:134134
 :dropdown:
-:description: Use {eq}`Eq:Trigonometry:Exercise3` to show that $\sin(2\alpha)+\sin(2\beta)+\sin(2\gamma)=4\sin(\alpha)\sin(\beta)\sin(\gamma)$.
+:description: Use Equation {eq}`Eq:Trigonometry:Exercise3` to show that $\sin(2\alpha)+\sin(2\beta)+\sin(2\gamma)=4\sin(\alpha)\sin(\beta)\sin(\gamma)$.
 
 ::::
 
