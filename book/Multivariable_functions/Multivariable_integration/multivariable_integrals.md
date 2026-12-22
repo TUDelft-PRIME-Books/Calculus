@@ -35,7 +35,7 @@ $$
 \int_0^1\int_0^1\frac{dx\,dy}{1-x^2y^2}=\frac{3}{4}\zeta(2)=\frac{1}{8}\pi^2\quad\text{and}\quad\int_0^1\int_0^1\int_0^1\frac{dx\,dy\,dz}{1-x^2y^2z^2}=\frac{7}{8}\zeta(3).
 $$
 
-Similarly, using the series representation $\displaystyle\frac{1}{1-w^2x^2y^2z^2}=\sum_{n=0}^{\infty}(wxyz)^{2n}$ for $|wxyz|<1$ and {eq}`Eq:Series:RiemannZetaFunction1` we obtain
+Similarly, using the series representation $\displaystyle\frac{1}{1-w^2x^2y^2z^2}=\sum_{n=0}^{\infty}(wxyz)^{2n}$ for $|wxyz|<1$ and Equation {eq}`Eq:Series:RiemannZetaFunction1` we obtain
 
 $$
 \begin{align*}

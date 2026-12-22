@@ -96,7 +96,7 @@ y'=f(t,y),\quad y(t_0)=y_0.
 :class: tudproof, dropdown
 We just give an outline of the proof.
 
-Integrating {eq}`Eq:DE:ODE1NonLinear` we conclude that it is equivalent to
+Integrating Equation {eq}`Eq:DE:ODE1NonLinear` we conclude that it is equivalent to
 
 $$
 y(t)=y_0+\int_{t_0}^tf(s,y(s))\,ds.
