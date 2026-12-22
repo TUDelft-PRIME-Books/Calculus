@@ -153,9 +153,9 @@ M\mu_y-N\mu_x+(M_y-N_x)\mu=0.
 
 If such a function $\mu(x,y)$ can be found, the general implicit solution can be found by solving the exact differential equation {eq}`Eq:ODE1:Exact`, which has the same solutions as the original differential equation {eq}`Eq:ODE1:NotExact`.
 
-Although we only need one particular solution of {eq}`Eq:ODE1:ExactIntegrating`, which might have several solutions, it is not easy to solve this partial differential equation. However, in some special cases, where $\mu(x,y)$ is a function of $x$ only or a function of $y$ only, it is sometimes possible to find a solution.
+Although we only need one particular solution of Equation {eq}`Eq:ODE1:ExactIntegrating`, which might have several solutions, it is not easy to solve this partial differential equation. However, in some special cases, where $\mu(x,y)$ is a function of $x$ only or a function of $y$ only, it is sometimes possible to find a solution.
 
-When $\mu(x,y)=\mu(x)$ is a function of $x$ only, then $\mu_y=0$ and {eq}`Eq:ODE1:ExactIntegrating` implies that
+When $\mu(x,y)=\mu(x)$ is a function of $x$ only, then $\mu_y=0$ and Equation {eq}`Eq:ODE1:ExactIntegrating` implies that
 
 $$
 \frac{d\mu}{dx}=\frac{M_y-N_x}{N}\mu.
@@ -163,7 +163,7 @@ $$
 
 If $\dfrac{M_y-N_x}{N}$ is a function of $x$ only, this differential equation is both separable and linear and can be solved to find a particular solution $\mu(x)$.
 
-When $\mu(x,y)=\mu(y)$ is a function of $y$ only, then $\mu_x=0$ and {eq}`Eq:ODE1:ExactIntegrating` implies that
+When $\mu(x,y)=\mu(y)$ is a function of $y$ only, then $\mu_x=0$ and Equation {eq}`Eq:ODE1:ExactIntegrating` implies that
 
 $$
 \frac{d\mu}{dy}=\frac{N_x-M_y}{M}\mu.

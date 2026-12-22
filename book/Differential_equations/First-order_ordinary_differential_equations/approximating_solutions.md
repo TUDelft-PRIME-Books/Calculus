@@ -437,9 +437,9 @@ We should take the solution closest to $\tilde{y}_0=1$, and find $\tilde{y}_1 = 
 ---
 ::::
 
-## Trapezoidal method
+## Trapezium method
 
-The _Trapezoidal method_ is constructed using the Trapezoidal rule to approximate the integral (see {prf:ref}`Def:ApproximatingIntegrals:simple_rules`). This means that 
+The _Trapezium method_ is constructed using the Trapezium rule to approximate the integral (see {prf:ref}`Def:ApproximatingIntegrals:simple_rules`). This means that 
 
 $$
 y_{n+1} = y_n + \int_{t_n}^{t_{n+1}} f(t,y(t))\ dt \approx y_n + \frac{\Delta t}{2}\left(f(t_n,y_n)+ f(t_{n+1},y_{n+1})\right).
@@ -454,12 +454,12 @@ The approximation of the solution at $t = t_{n+1}$ equals
 
 ::::
 
-Note that the Trapezoidal method is also an _implicit_ method. 
+Note that the Trapezium method is also an _implicit_ method. 
 
 ::::{prf:example}
 :label: Ex:ApproximatingSolutions:EX4-TR
 
-We can apply the Trapezoidal method to the same initial value problem as in {prf:ref}`Ex:ApproximatingSolutions:FE`:
+We can apply the Trapezium method to the same initial value problem as in {prf:ref}`Ex:ApproximatingSolutions:FE`:
 
 $$
 \left\{\begin{array}{rclll}
@@ -468,7 +468,7 @@ $$
 \end{array}\right.
 $$
 
-We will perform two time steps with the Trapezoidal method with $\Delta t=1$.
+We will perform two time steps with the Trapezium method with $\Delta t=1$.
 
 First, we note that $t_0=-2$, $\tilde{y}_0=y(t_0)=y(-2)=1$ and $f(t,y)=-\frac15ty^2$.
 
@@ -503,14 +503,14 @@ $$
 
 In this case we, luckily, only find one value for $\tilde{y}_2$.
 
-We can keep doing time steps, and if we do, we would obtain the approximation shown in {numref}`Fig:ApproximatingSolutions:trapezoidalPolygon`. Use the slider to show more/less approximations.
+We can keep doing time steps, and if we do, we would obtain the approximation shown in {numref}`Fig:ApproximatingSolutions:trapeziumPolygon`. Use the slider to show more/less approximations.
 
 :::{applet}
-:url: calculus/approximating_solutions/trapezoidal_method
-:name: Fig:ApproximatingSolutions:trapezoidalPolygon
+:url: calculus/approximating_solutions/trapezium_method
+:name: Fig:ApproximatingSolutions:trapeziumPolygon
 :class: dark-light
 
-Approximation of a solution using the Trapezoidal method. For comparison the exact solution and the direction field is also shown.
+Approximation of a solution using the Trapezium method. For comparison the exact solution and the direction field is also shown.
 :::
 
 ::::
@@ -522,7 +522,7 @@ To summarise:
 
 Consider the general initial value problem from Equation {eq}`Eq:ApproximatingSolutions:IVP`. Define $\tilde{y}_n$ as the numerical approximation of $y(t_n)$.
 
-Then the **Trapezoidal method** is defined by the discrete dynamical system
+Then the **Trapezium method** is defined by the discrete dynamical system
 
 $$
 \left\{\begin{array}{rclll}
@@ -547,19 +547,19 @@ $$
 \end{array}\right.
 $$
 
-Let us compare the Trapezoidal approximation of this problem with the two Euler approximations performed in {prf:ref}`Ex:ApproximatingSolutions:EX3`. Similar to before, let us apply the methods using different values for $\Delta t$ to this initial value problem and stop at $t=64$. This gives the results in {numref}`Fig:ApproximatingSolutions:Euler8-T`. Use the slider to investigate the behavior of the numerical approximations as $\Delta t$ changes.
+Let us compare the Trapezium approximation of this problem with the two Euler approximations performed in {prf:ref}`Ex:ApproximatingSolutions:EX3`. Similar to before, let us apply the methods using different values for $\Delta t$ to this initial value problem and stop at $t=64$. This gives the results in {numref}`Fig:ApproximatingSolutions:Euler8-T`. Use the slider to investigate the behavior of the numerical approximations as $\Delta t$ changes.
 
 :::{applet}
-:url: calculus/approximating_solutions/trapezoidal_method_2
+:url: calculus/approximating_solutions/trapezium_method_2
 :name: Fig:ApproximatingSolutions:Euler8-T
 :class: dark-light
 
-The numerical approximation of Equation {eq}`Eq:ApproximatingSolutions:EX2` using the Forward Euler, Backward Euler and Trapezoidal  methods with $\Delta t=8$ (initially) visualised together with the slope field.
+The numerical approximation of Equation {eq}`Eq:ApproximatingSolutions:EX2` using the Forward Euler, Backward Euler and Trapezium  methods with $\Delta t=8$ (initially) visualised together with the slope field.
 :::
 
 If we compare all results, we can definitely see that for $\Delta t=1$ the numerical approximations for all methods behave in a way that resembles the slope field. However, they still differ from each other and thus it is difficult to asses which is the best approximation for the exact solution. For a more exact approach to find the accuracy of numerical time-integration method check out the section {ref}`subsec:Accuracy`. 
 
-Overall, we can asses, that for this initial value problem, given a larger $\Delta t$ the Backward Euler method and Trapezoidal method behave better than the Forward Euler method. And all methods improve as $\Delta t$ gets smaller.
+Overall, we can asses, that for this initial value problem, given a larger $\Delta t$ the Backward Euler method and Trapezium method behave better than the Forward Euler method. And all methods improve as $\Delta t$ gets smaller.
 
 ::::
 
@@ -592,7 +592,7 @@ Note that if $\theta=0$ the $\theta$-method is _explicit_ and otherwise _implici
 
 - if $\theta=0$, the Forward Euler method is recovered;
 
-- if $\theta=\frac12$, the Trapezoidal method is recovered;
+- if $\theta=\frac12$, the Trapezium method is recovered;
 
 - if $\theta=1$, the Backward Euler method is recovered.
 
@@ -713,7 +713,7 @@ the error can be calculated for any time step $t_n$.
 To compare the accuracy of the three methods we choose a point where they differ visibly from each other. From {numref}`Fig:ApproximatingSolutions:Euler1-t=15` it seems that $t=15$ is a good point to calculate the error for several values of $\Delta t$.
 
 :::{applet}
-:url: calculus/approximating_solutions/trapezoidal_method_2_with_exact
+:url: calculus/approximating_solutions/trapezium_method_2_with_exact
 :name: Fig:ApproximatingSolutions:Euler1-t=15
 :class: dark-light
 
@@ -784,7 +784,7 @@ A proof of this theorem is too much for this course, but you can find it in {cit
 |-|-|
 |Forward Euler|$1$|
 |Backward Euler|$1$|
-|Trapezoidal|$2$|
+|Trapezium|$2$|
 ```
 
 The number $p$ is so important, that we give it a name:
@@ -804,7 +804,7 @@ The number $p$ in {prf:ref}`Th:ApproximatingSolutions:accuracy` is called the **
 
 Given is a first-order initial value problem with $y$ and $t$ independent and dependent variable, respectively. Let $t_0=3$ and $T=11$.
 
-Suppose we divide the interval $[t_0,T]=[3,11]$ in $10$ steps with step size $\Delta t=\dfrac{8}{10}$, and perform $10$ steps with the _Trapezoidal method_ to approximate $y(T)=y(11)$. This leads to the absolute error $E(11,10)$.
+Suppose we divide the interval $[t_0,T]=[3,11]$ in $10$ steps with step size $\Delta t=\dfrac{8}{10}$, and perform $10$ steps with the _Trapezium method_ to approximate $y(T)=y(11)$. This leads to the absolute error $E(11,10)$.
 
 Now suppose we redo the computations using $20$ instead of $10$ steps.
 
@@ -817,13 +817,13 @@ Then $E(11,20)$ equals
 [ ] $2E(11,10)$.
 > When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. So if $\Delta t$ becomes smaller, the error should also becomes smaller. 
 [ ] $E(11,10)$.
-> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. What is the order of the Trapezoidal method? This answer suggests that it would be zero, which is wrong. 
+> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. What is the order of the Trapezium method? This answer suggests that it would be zero, which is wrong. 
 [ ] $\dfrac12E(11,10)$.
-> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. What is the order of the Trapezoidal method? This answer suggests that it would be one, which is wrong.
+> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. What is the order of the Trapezium method? This answer suggests that it would be one, which is wrong.
 [x] $\dfrac14E(11,10)$.
-> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method, which for the Trapezoidal method gives $p=2$. This implies that if $\Delta t$ is scaled by $\frac12$, the error is scaled by $\left(\frac12\right)^2=\frac14$.
+> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method, which for the Trapezium method gives $p=2$. This implies that if $\Delta t$ is scaled by $\frac12$, the error is scaled by $\left(\frac12\right)^2=\frac14$.
 [ ] $\dfrac18E(11,10)$.
-> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. What is the order of the Trapezoidal method? This answer suggests that it would be three, which is wrong.
+> When $N$ increases from $10$ to $20$, the step size is scaled by a factor $\frac12$. {prf:ref}`Th:ApproximatingSolutions:accuracy` gives that the absolute error is of the form $C\Delta t^p$, where $p$ is the order of the used method. What is the order of the Trapezium method? This answer suggests that it would be three, which is wrong.
 ---
 ::::
 
@@ -946,7 +946,7 @@ We conclude that $p=3$ is the most likely order of accuracy for the method we us
 :url: https://embed.grasple.com/exercises/37649bc8-2eab-4dae-bf51-7ab67730f4a6?id=104333
 :label: Grasple:104333
 :dropdown:
-:description: Applying the Trapezoidal method to an autonomous initial value problem.
+:description: Applying the Trapezium method to an autonomous initial value problem.
 
 ::::
 
@@ -955,7 +955,7 @@ We conclude that $p=3$ is the most likely order of accuracy for the method we us
 :url: https://embed.grasple.com/exercises/e4af23ea-6cbf-405c-a75b-572c09d5eb32?id=104336
 :label: Grasple:104336
 :dropdown:
-:description: Applying the Trapezoidal method to a non-autonomous initial value problem.
+:description: Applying the Trapezium method to a non-autonomous initial value problem.
 
 ::::
 

@@ -41,7 +41,7 @@ is also a solution for all $c_1,c_2\in\mathbb{R}$.
 :::{admonition} Proof of {prf:ref}`Thm:ODE2:Superposition`
 :class: tudproof, dropdown
 
-If $y_1$ and $y_2$ are solutions of {eq}`Eq:ODE2:Linear`, then
+If $y_1$ and $y_2$ are solutions of Equation {eq}`Eq:ODE2:Linear`, then
 
 $$
 y_1''+p(t)y_1'+q(t)y_1=0\;\;\text{and}\;\;y_2''+p(t)y_2'+q(t)y_2=0.
@@ -61,7 +61,7 @@ $$
 
 :::
 
-If the two solutions $y_1$ and $y_2$ are linear independent, then $y=c_1y_1+c_2y_2$ is the general solution of {eq}`Eq:ODE2:Linear`. This becomes clear in the following theorem.
+If the two solutions $y_1$ and $y_2$ are linear independent, then $y=c_1y_1+c_2y_2$ is the general solution of Equation {eq}`Eq:ODE2:Linear`. This becomes clear in the following theorem.
 
 :::::{prf:theorem}
 :label: Thm:ODE2:SolIVP
@@ -127,7 +127,7 @@ where $c$ is a certain constant that depends on $y_1$ and $y_2$, but not on $t$.
 :::::{admonition} Proof of {prf:ref}`Thm:ODE2:Abel`
 :class: tudproof, dropdown
 
-Since $y_1$ and $y_2$ are solutions of {eq}`Eq:ODE2:Linear`, we have
+Since $y_1$ and $y_2$ are solutions of Equation {eq}`Eq:ODE2:Linear`, we have
 
 $$
 y_1''+p(t)y_1'+q(t)y_1=0\;\;\text{and}\;\;y_2''+p(t)y_2'+q(t)y_2=0.

@@ -302,7 +302,7 @@ $$
 \end{align*}
 $$
 
-Similarly, using the series representation $\displaystyle\frac{1}{1-x^2y^2}=\sum_{n=0}^{\infty}(xy)^{2n}$ for $|xy|<1$ and {eq}`Eq:Series:RiemannZetaFunction1` we obtain
+Similarly, using the series representation $\displaystyle\frac{1}{1-x^2y^2}=\sum_{n=0}^{\infty}(xy)^{2n}$ for $|xy|<1$ and Equation {eq}`Eq:Series:RiemannZetaFunction1` we obtain
 
 $$
 \begin{align*}
