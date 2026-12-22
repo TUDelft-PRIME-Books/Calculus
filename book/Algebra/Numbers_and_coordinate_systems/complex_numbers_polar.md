@@ -589,7 +589,7 @@ $$
 ::::
 
 :::{admonition} Proof of {prf:ref}`Thm:ComplexNumbers:ComplExpCalcRules`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 
 We write $z=a+bi$ and $w=c+di$ with $a,b,c,d\in\mathbb{R}$. 
 
@@ -924,6 +924,7 @@ In general, the $n$ $n$th roots of the complex numbers are known as the **$n$th 
 
 ::::{prf:example}
 :label: Ex:ComplexNumbers:threesolutions2
+:class: full-width
 
 Consider the equation $z^3=-16+16i$. We know it has $3$ complex solutions, as it is a third degree polynomial equation (see {prf:ref}`Thm:ComplexNumbers:fundamental`). If we write $z=a+bi$ and expand to find $a$ and $b$, we get a very large expression which is not easy to work with.
 
@@ -1416,6 +1417,7 @@ Do you notice the pattern that _even_ powers give _real_ numbers and _odd_ power
 
 Now let us consider $e^{i\theta }$ and expand the series of the exponential function using these patterns:
 
+:::{div} full-width
 $$
 \begin{align*}
 e^{i\theta} &= \sum_{n=0}^\infty\frac{(i\theta)^n}{n!} & &\text{Using the series of}\ e^x \\
@@ -1426,6 +1428,7 @@ e^{i\theta} &= \sum_{n=0}^\infty\frac{(i\theta)^n}{n!} & &\text{Using the series
 &= \cos(\theta)+i\sin(\theta). & &\text{Using the series of $\cos(x)$ and $\sin(x)$.}
 \end{align*}
 $$
+:::
 
 As you can see we have arrived at Euler's formula.
 
