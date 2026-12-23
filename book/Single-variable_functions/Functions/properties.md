@@ -1016,7 +1016,7 @@ Let $f$ and $g$ be periodic functions with periods $T_1$ and $T_2$ respectively.
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:PropertiesFunctions:Sumperiodic`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 Suppose that $T=pT_1=qT_2$. Then $pT_1$ is a period of $f$ and $qT_2$ is a period of $g$, so for any $x$ we have
 
 $$
