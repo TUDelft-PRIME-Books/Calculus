@@ -13,4 +13,4 @@ git+https://github.com/TeachBooks/TeachBooks-Favourites@v1.15.15
 
 git+https://github.com/TeachBooks/TeachBooks-KaTeX@637524a
 
-git+https://github.com/omarkammouh/sphinx-persistence@715bbf0
+git+https://github.com/Tom-van-Woudenberg/sphinx-persistence
