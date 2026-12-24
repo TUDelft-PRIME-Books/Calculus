@@ -258,7 +258,7 @@ $$
 \begin{align*}
 \int\frac{6x^3-7x^2+12x-4}{x^4+5x^2+4}\,dx&=\int\left(\frac{2x+1}{x^2+1}+\frac{4x-8}{x^2+4}\right)\,dx\\
 &= \int\left(\frac{2x}{x^2+1}+\frac{1}{x^2+1}+\frac{4x}{x^2+4}-\frac{8}{x^2+4}\right)\,dx \\
-&=\ln(x^2+1)+\arctan(x)+2\ln(x^2+4)-4\arctan(\tfrac{1}{2}x)+C.
+&=\ln(x^2+1)+\arctan(x)+2\ln(x^2+4)-4\arctan(\tfrac{1}{2}x)\!+\!C.
 \end{align*}
 $$
 
