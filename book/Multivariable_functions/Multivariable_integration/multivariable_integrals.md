@@ -1,3 +1,5 @@
+(Sec:MultivariableIntegration:MultivariableIntegrals)=
+
 # Multivariable integrals
 
 In this section we cover:
@@ -6,6 +8,8 @@ In this section we cover:
 - Improper multivariable integrals (discontinuous integrand)
 - Coordinate transformations in $\mathbb{R}^n$
   - Link with substitution rule for single variable integrals
+
+(Sec:MultivariableIntegration:RiemannZetaFunction3)=
 
 ## The Riemann zeta function
 

@@ -1,4 +1,4 @@
-(Section:LineInt)=
+(Sec:MultivariableIntegration:LineIntegrals)=
 
 # Line integrals
 
