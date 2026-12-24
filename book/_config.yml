@@ -31,6 +31,7 @@ sphinx:
     numref_section: _ext/
     math_punctuation: _ext/
     unnumbered_sections: _ext/
+    local_footnotes: _ext/
   config:
     teachbooks_katex:
       show_warnings: false

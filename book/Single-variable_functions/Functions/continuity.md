@@ -186,13 +186,15 @@ Consider two functions $f$ and $g$. Suppose that $g$ is continuous at $a$ and $f
 
 ::::::
 
-:::{admonition} Proof of {prf:ref}`Theorem:Continuity:Composition`
+::::{admonition} Proof of {prf:ref}`Theorem:Continuity:Composition`
 :class: tudproof, dropdown
 
-[^FootnoteEpsDelta]: So $\delta_1$ takes the role here that $\varepsilon$ usually takes.
-
-Let $\varepsilon>0$ be given. Since $f$ is continuous at $g(a)$, we can pick $\delta_1>0$ in such a way that for each $x$ in the domain of $f$ with $0<|x-g(a)|<\delta_1$ we have $|f(x)-f(g(a))|<\varepsilon$. Since $g$ is continuous at $a$ and $\delta_1>0$, we can find $\delta_2>0$ in such a way that for each $x$ in the domain of $g$ with $0<|x-a|<\delta_2$ we have $|g(x)-g(a)|<\delta_1$[^FootnoteEpsDelta]. Consider any $x$ in the domain of $f\circ g$ with $0<|x-a|<\delta_2$. Then $x$ is also in the domain of $g$ and it satisfies $0<|x-a|<\delta_2$, so we must have $|g(x)-g(a)|<\delta_1$. As such, $g(x)$ is an element of the domain of $f$ with either $0<|g(x)-g(a)|<\delta_1$, which means that we must have $|f(g(x))-f(g(a))|<\varepsilon$, or with $g(x)=g(a)$, in which case we must have $|f(g(x))-f(g(a))|=0<\varepsilon$. This precisely means that $f\circ g$ is continuous at $a$.
+:::{local-fn-def} FootnoteEpsDelta
+So $\delta_1$ takes the role here that $\varepsilon$ usually takes.
 :::
+
+Let $\varepsilon>0$ be given. Since $f$ is continuous at $g(a)$, we can pick $\delta_1>0$ in such a way that for each $x$ in the domain of $f$ with $0<|x-g(a)|<\delta_1$ we have $|f(x)-f(g(a))|<\varepsilon$. Since $g$ is continuous at $a$ and $\delta_1>0$, we can find $\delta_2>0$ in such a way that for each $x$ in the domain of $g$ with $0<|x-a|<\delta_2$ we have $|g(x)-g(a)|<\delta_1${local-fn}`FootnoteEpsDelta`. Consider any $x$ in the domain of $f\circ g$ with $0<|x-a|<\delta_2$. Then $x$ is also in the domain of $g$ and it satisfies $0<|x-a|<\delta_2$, so we must have $|g(x)-g(a)|<\delta_1$. As such, $g(x)$ is an element of the domain of $f$ with either $0<|g(x)-g(a)|<\delta_1$, which means that we must have $|f(g(x))-f(g(a))|<\varepsilon$, or with $g(x)=g(a)$, in which case we must have $|f(g(x))-f(g(a))|=0<\varepsilon$. This precisely means that $f\circ g$ is continuous at $a$.
+::::
 
 ::::::{warning} 
 :name: Warning:Continuity:Oppositecomposition
@@ -400,14 +402,16 @@ Let $f$ be a one-to-one function, defined on an interval $I$, that is continuous
 
 ::::::
 
-:::{admonition} Proof of {prf:ref}`Theorem:Continuity:Inverse`
+::::{admonition} Proof of {prf:ref}`Theorem:Continuity:Inverse`
 :class: tudproof, dropdown
 
-[^FootnoteSmalleps]: As we saw earlier, small values of $\varepsilon$ are the most interesting cases anyway. And since $c$ is not a boundary point of the interval, we know for certain that for sufficiently small $\varepsilon$ the numbers $c-\varepsilon$ and $c+\varepsilon$ will be in $I$.
+:::{local-fn-def} FootnoteSmalleps
+As we saw earlier, small values of $\varepsilon$ are the most interesting cases anyway. And since $c$ is not a boundary point of the interval, we know for certain that for sufficiently small $\varepsilon$ the numbers $c-\varepsilon$ and $c+\varepsilon$ will be in $I$.
+:::
 
 By {prf:ref}`Thm:Continuity:InverseMonotonic` $f$ must be either strictly increasing or strictly decreasing on $I$. We assume that $f$ is strictly increasing (the case where $f$ is strictly decreasing is similar). According to {prf:ref}`Thm:Inverse:MonotonicOnetoone`, $f^{-1}$ is strictly increasing as well. Let $d$ be any point in the domain of $f^{-1}$ and write $c=f^{-1}(d)$. Let $\varepsilon>0$ be given. We want to choose $\delta>0$ in such a way that for each $y$ with $|y-d|<\delta$ we have $|f^{-1}(y)-f^{-1}(d)|<\varepsilon$, i.e. $c-\varepsilon=f^{-1}(d)-\varepsilon<f^{-1}(y)<f^{-1}(d)+\varepsilon=c+\varepsilon$. 
 
-Suppose first that $c$ is not a boundary point of the interval $I$. If $\varepsilon$ is too large $c-\varepsilon$ and/or $c+\varepsilon$ might be outside of the interval of $I$, so we assume that $\varepsilon$ is sufficiently small[^FootnoteSmalleps]. Define $y_1=f(c-\varepsilon)$ and $y_2=f(c+\varepsilon)$. We know that $f$ is strictly increasing, so we must have $y_1<d<y_2$. Now we choose $\delta>0$ in such a way that $y_1\leq d-\delta$ and $d+\delta\leq y_2$.   We know that for any $y$ with $|y-d|<\delta$ we have $y_1\leq d-\delta<y<d+\delta\leq y_2$. Since $f^{-1}$ is strictly increasing, we have for such a value of $y$ that
+Suppose first that $c$ is not a boundary point of the interval $I$. If $\varepsilon$ is too large $c-\varepsilon$ and/or $c+\varepsilon$ might be outside of the interval of $I$, so we assume that $\varepsilon$ is sufficiently small{local-fn}`FootnoteSmalleps`. Define $y_1=f(c-\varepsilon)$ and $y_2=f(c+\varepsilon)$. We know that $f$ is strictly increasing, so we must have $y_1<d<y_2$. Now we choose $\delta>0$ in such a way that $y_1\leq d-\delta$ and $d+\delta\leq y_2$.   We know that for any $y$ with $|y-d|<\delta$ we have $y_1\leq d-\delta<y<d+\delta\leq y_2$. Since $f^{-1}$ is strictly increasing, we have for such a value of $y$ that
 
 $$
  c-\varepsilon=f^{-1}(y_1)<f^{-1}(y)<f^{-1}(y_2)=c+\varepsilon.
@@ -425,7 +429,7 @@ This means that $|f^{-1}(y)-c|<\varepsilon$, as desired. Hence, $f^{-1}$ is cont
 
 
 Since $c$ was chosen arbitrary, $f^{-1}$ is continuous on its domain.
-:::
+::::
 
 
 ::::::{warning} 
@@ -441,9 +445,11 @@ Consider the function $f(x)$, defined for $x$ in the interval $(-1,1)$, which ha
 
 Now we claim that $f$ is continuous at $0$. We know $f(0)=0$, so we must show that $\lim\limits_{x\rightarrow 0}f(x)=0$. Let $\varepsilon>0$ be given. We choose $\delta=\min\left\{\varepsilon,\dfrac{1}{2}\right\}$, i.e. $\delta$ is the smallest of the two values $\varepsilon$ and $\dfrac{1}{2}$. Then for $x$ with $|x|<\delta$ we either have $x=\frac{1}{n}$, which means that $|f(x)|=\frac{1}{2n}\leq \frac{1}{n}<\delta=\varepsilon$, or $x$ is not of this form, in which case $|f(x)|=|x|<\delta=\varepsilon$ ($x=1-\frac{1}{n}$ for $n\geq 3$ is not possible since we assumed that $\delta\leq \frac{1}{2}$). Hence, we must have $\lim\limits_{x\rightarrow 0}f(x)=0$, so $f$ is continuous at $0$.
 
-[^Footnoteproperty]: In this case, the property is that for all $x$ in the domain of $f^{-1}$ with $0<|x-0|<\delta$ we have $|f^{-1}(x)-f^{-1}(0)|<\varepsilon$.
+:::{local-fn-def} Footnoteproperty
+In this case, the property is that for all $x$ in the domain of $f^{-1}$ with $0<|x-0|<\delta$ we have $|f^{-1}(x)-f^{-1}(0)|<\varepsilon$.
+:::
 
-Finally, we claim that $f^{-1}$ is not continuous at $0$. Note that $f^{-1}(0)=0$, as $f(0)=0$. Since continuity means that for each $\varepsilon>0$ there is a $\delta>0$ with a certain property[^Footnoteproperty], and we want to show that the function is discontinuous, we want to choose $\varepsilon>0$ such that there is no $\delta>0$ with the desired property. Here, we choose $\varepsilon=\frac{1}{4}$. We want to show that no choice of $\delta$ has the property that for all $x$ in the domain of $f^{-1}$ with $0<|x-0|<\delta$ we have $|f^{-1}(x)-f^{-1}(0)|<\varepsilon$, so we let $\delta>0$ be given arbitrarily. Then we can choose an integer $n\geq 3$ such that $0<\frac{1}{2n+1}<\delta$. For this $n$, we find that $f^{-1}\left(\frac{1}{2n+1}\right)=1-\frac{1}{n}$, since we know that $f\left(1-\frac{1}{n}\right)=\frac{1}{2n+1}$. Since $n\geq 2$, we have $f^{-1}\left(\frac{1}{2n+1}\right)=1-\frac{1}{n}>\frac{1}{4}=\varepsilon$. So we found a point $x$ with $0<|x|<\delta$ and $|f^{-1}(x)|\geq \varepsilon$. Since $\delta$ was chosen arbitrarily, no $\delta$ is going to work. This means that the function $f^{-1}$ is not continuous at $f^{-1}(0)=0$, even though $f$ was continuous at $0$.
+Finally, we claim that $f^{-1}$ is not continuous at $0$. Note that $f^{-1}(0)=0$, as $f(0)=0$. Since continuity means that for each $\varepsilon>0$ there is a $\delta>0$ with a certain property{local-fn}`Footnoteproperty`, and we want to show that the function is discontinuous, we want to choose $\varepsilon>0$ such that there is no $\delta>0$ with the desired property. Here, we choose $\varepsilon=\frac{1}{4}$. We want to show that no choice of $\delta$ has the property that for all $x$ in the domain of $f^{-1}$ with $0<|x-0|<\delta$ we have $|f^{-1}(x)-f^{-1}(0)|<\varepsilon$, so we let $\delta>0$ be given arbitrarily. Then we can choose an integer $n\geq 3$ such that $0<\frac{1}{2n+1}<\delta$. For this $n$, we find that $f^{-1}\left(\frac{1}{2n+1}\right)=1-\frac{1}{n}$, since we know that $f\left(1-\frac{1}{n}\right)=\frac{1}{2n+1}$. Since $n\geq 2$, we have $f^{-1}\left(\frac{1}{2n+1}\right)=1-\frac{1}{n}>\frac{1}{4}=\varepsilon$. So we found a point $x$ with $0<|x|<\delta$ and $|f^{-1}(x)|\geq \varepsilon$. Since $\delta$ was chosen arbitrarily, no $\delta$ is going to work. This means that the function $f^{-1}$ is not continuous at $f^{-1}(0)=0$, even though $f$ was continuous at $0$.
 
 So if a one-to-one function is continuous on an interval, then its inverse is continuous on the corresponding interval as well {prf:ref}`Theorem:Continuity:Inverse`, but this is no longer true when we only look at continuity in a single point.
 
@@ -482,9 +488,11 @@ The following functions are continuous on their maximal domain.
 ::::::{admonition} Proof of {prf:ref}`Theorem:Continuity:Standardfunctions`
 :class: tudproof, dropdown, full-width-dropdown
 
-[^Footnoterange]: This would not be possible if $a=0$ and $r$ is not of the form $r=\dfrac{p}{q}$ with $p$ and $q>0$ integers with both $p$ and $q$ odd, since then we would have $a-\varepsilon<0$ no matter how small $\varepsilon$ is, and for these values of $r$ it is not possible to take the $\dfrac{1}{r}$th power of a negative number.
+:::{local-fn-def} Footnoterange
+This would not be possible if $a=0$ and $r$ is not of the form $r=\dfrac{p}{q}$ with $p$ and $q>0$ integers with both $p$ and $q$ odd, since then we would have $a-\varepsilon<0$ no matter how small $\varepsilon$ is, and for these values of $r$ it is not possible to take the $\dfrac{1}{r}$th power of a negative number.
+:::
 
-**Continuity of $x^r$:** Let $r>0$ and consider the function $f(x)=x^r$. Let $a\geq 0$ and let $\varepsilon>0$ be given. We want to choose $\delta>0$ in such a way that for each $x$ in the domain of $f$ with $0<|x-a|<\delta$ we have $|x^r-a^r|<\varepsilon$, i.e. $a^r-\varepsilon<x^r<a^r+\varepsilon$. We first assume that we are not in the situation that $a=0$ and that $r$ is not of the form $\dfrac{p}{q}$ with $p$ and $q>0$ integers with $p$ and $q$ odd. Then we can assume that $\varepsilon>0$ is small enough that $a^r-\varepsilon$ is in the range of $f$[^Footnoterange]. Define $x_1=\left(a^r-\varepsilon\right)^{\frac{1}{r}}$ and $x_2=\left(a^r+\varepsilon\right)^{\frac{1}{r}}$. From {prf:ref}`Thm:PropertiesFunctions:Powernon-decreasenon-increase` we know that the function $x^{\frac{1}{r}}$ is strictly increasing on $[x_1,\infty)$, so we must have $x_1<a<x_2$. Now we choose $\delta>0$ in such a way that $x_1\leq a-\delta$ and $a+\delta\leq x_2$. We know that for any $x$ with $|x-a|<\delta$ we have $x_1\leq a-\delta<x<a+\delta\leq x_2$, so since $f$ is strictly increasing on $[x_1,x_2]$ by {prf:ref}`Thm:PropertiesFunctions:Powernon-decreasenon-increase`, we obtain $f(x_1)<f(x)<f(x_2)$, i.e. 
+**Continuity of $x^r$:** Let $r>0$ and consider the function $f(x)=x^r$. Let $a\geq 0$ and let $\varepsilon>0$ be given. We want to choose $\delta>0$ in such a way that for each $x$ in the domain of $f$ with $0<|x-a|<\delta$ we have $|x^r-a^r|<\varepsilon$, i.e. $a^r-\varepsilon<x^r<a^r+\varepsilon$. We first assume that we are not in the situation that $a=0$ and that $r$ is not of the form $\dfrac{p}{q}$ with $p$ and $q>0$ integers with $p$ and $q$ odd. Then we can assume that $\varepsilon>0$ is small enough that $a^r-\varepsilon$ is in the range of $f${local-fn}`Footnoterange`. Define $x_1=\left(a^r-\varepsilon\right)^{\frac{1}{r}}$ and $x_2=\left(a^r+\varepsilon\right)^{\frac{1}{r}}$. From {prf:ref}`Thm:PropertiesFunctions:Powernon-decreasenon-increase` we know that the function $x^{\frac{1}{r}}$ is strictly increasing on $[x_1,\infty)$, so we must have $x_1<a<x_2$. Now we choose $\delta>0$ in such a way that $x_1\leq a-\delta$ and $a+\delta\leq x_2$. We know that for any $x$ with $|x-a|<\delta$ we have $x_1\leq a-\delta<x<a+\delta\leq x_2$, so since $f$ is strictly increasing on $[x_1,x_2]$ by {prf:ref}`Thm:PropertiesFunctions:Powernon-decreasenon-increase`, we obtain $f(x_1)<f(x)<f(x_2)$, i.e. 
 
 $$
  a^r-\varepsilon=\left(\left(a^r-\varepsilon\right)^{\frac{1}{r}}\right)^r=f(x_1)<x^r<f(x_2)=\left(\left(a^r+\varepsilon\right)^{\frac{1}{r}}\right)^r=a^r+\varepsilon
@@ -656,13 +664,15 @@ Let $f$ be a function and suppose that the domain of $f$ contains an open interv
 A similar result holds for limits at minus infinity.
 ::::::
 
-:::{admonition} Proof of {prf:ref}`Theorem:Continuity:SubstitutionInf`
+::::{admonition} Proof of {prf:ref}`Theorem:Continuity:SubstitutionInf`
 :class: tudproof, dropdown
 
-[^Footnoteroleepsdelt]: Hence, $\delta$ takes the role here that $\varepsilon$ usually takes.
-
-Unfortunately, since we are dealing with a limit at infinity, we cannot refer to {prf:ref}`Theorem:Continuity:Composition`. Instead, we will use the precise definition of a limit at infinity. Let $\varepsilon>0$ be given. Since $f$ is continuous at $b$, we can find $\delta>0$ such that for all $x$ in the domain of $f$ with $0<|x-b|<\delta$ we have $|f(x)-f(b)|<\varepsilon.$ Then, since $\lim\limits_{x\rightarrow \infty}g(x)=b$ we can take $N$ such that for all $x$ with $x>N$ we have $|g(x)-b|<\delta$[^Footnoteroleepsdelt]. Then for $x>N$ we have that $g(x)$ is a number with $|g(x)-b|<\delta$, which means that $|f(g(x))-f(b)|<\varepsilon$. This precisely means that $\lim\limits_{x\rightarrow \infty}f(g(x))=f(b)$, as desired.
+:::{local-fn-def} Footnoteroleepsdelt
+Hence, $\delta$ takes the role here that $\varepsilon$ usually takes.
 :::
+
+Unfortunately, since we are dealing with a limit at infinity, we cannot refer to {prf:ref}`Theorem:Continuity:Composition`. Instead, we will use the precise definition of a limit at infinity. Let $\varepsilon>0$ be given. Since $f$ is continuous at $b$, we can find $\delta>0$ such that for all $x$ in the domain of $f$ with $0<|x-b|<\delta$ we have $|f(x)-f(b)|<\varepsilon.$ Then, since $\lim\limits_{x\rightarrow \infty}g(x)=b$ we can take $N$ such that for all $x$ with $x>N$ we have $|g(x)-b|<\delta${local-fn}`Footnoteroleepsdelt`. Then for $x>N$ we have that $g(x)$ is a number with $|g(x)-b|<\delta$, which means that $|f(g(x))-f(b)|<\varepsilon$. This precisely means that $\lim\limits_{x\rightarrow \infty}f(g(x))=f(b)$, as desired.
+::::
 
 :::{admonition} Proof of {prf:ref}`Theorem:LimitAtInfinity:Substitution`
 :class: tudproof, dropdown

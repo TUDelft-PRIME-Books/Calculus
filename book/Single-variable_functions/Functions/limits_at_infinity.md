@@ -794,7 +794,7 @@ The corresponding result holds for an oblique asymptote at minus infinity.
 ::::::
 
 ::::::{admonition} Proof of {prf:ref}`Theorem:LimitAtInfinity:Obliquecompute`
-:class: tudproof, dropdown, full-width
+:class: tudproof, dropdown, full-width-dropdown
 
 Suppose $f$ has an oblique asymptote $y=ax+b$ at infinity. Then $\lim\limits_{x\rightarrow\infty}\left(f(x)-ax-b\right)=0$, so we can evaluate
 
