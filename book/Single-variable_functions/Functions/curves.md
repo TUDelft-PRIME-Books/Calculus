@@ -726,7 +726,7 @@ $$
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Cor:Curves:Parabola`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 Let $\mathcal{C}$ be the parabola with vertex $(v_1,v_2)$, focus $(v_1,v_2+f)$ and directrix $y=v_2-f$ (which we can write as $0\cdot x+1\cdot y-v_2+f=0$). Then by {prf:ref}`Thm:Curves:Parabola`, the parabola is defined by the equation
 
 $$

@@ -376,7 +376,7 @@ $$
 
 ::::
 
-::::{admonition} Proof of Theorem {prf:ref}`Thm:RationalFunctions:PolynomialLongDivision`
+::::{admonition} Proof of {prf:ref}`Thm:RationalFunctions:PolynomialLongDivision`
 :class: tudproof, dropdown
 
 Consider {prf:ref}`Alg:RationalFunctions:PolynomialDivision`. If we can prove that the algorithm terminates, then we have found the polynomials $s$ and $r$ such that $p(x) = r(x) + s(x)q(x)$. If we then also can deduce that the degrees are as required, the proof is complete.
@@ -565,15 +565,15 @@ $$
 
 ::::
 
-::::{admonition} Proof of Theorem {prf:ref}`Thm:RationalFunctions:PartialFractionDecompositionDistinctLinearFactors`
+::::{admonition} Proof of {prf:ref}`Thm:RationalFunctions:PartialFractionDecompositionDistinctLinearFactors`
 :class: tudproof, dropdown
 
 We need to show that there exist constants $A_1,A_2,\ldots,A_n$ such that
 
+(Eq:RationalFunctions:ToShow)=
 :::{math}
-:label: Eq:RationalFunctions:ToShow
 
-\frac{A_1}{x-b_1} + \frac{A_2}{x-b_2} + \cdots + \frac{A_n}{x-b_n} = \frac{p(x)}{a_n(x-b_1)(x-b_2)\cdots(x-b_n)}.
+\frac{A_1}{x-b_1} + \frac{A_2}{x-b_2} + \cdots + \frac{A_n}{x-b_n} = \frac{p(x)}{a_n(x-b_1)(x-b_2)\cdots(x-b_n)}. \tag{A}
 :::
 
 First we will multiply both sides of the above equation by $q(x)=a_n(x-b_1)(x-b_2)\cdots(x-b_n)$ to obtain
@@ -588,7 +588,7 @@ So if we can show that each constant $A_k$m $k=1,2,3,\ldots,n$, exist, then we h
 
 Let $k$ be any integer such that $1\leq k \leq n$. We will show that the constant $A_k$ exist.
 
-We multiply Equation {eq}`Eq:RationalFunctions:ToShow` by $x-b_k$, to obtain
+We multiply Equation [(A)](Eq:RationalFunctions:ToShow) by $x-b_k$, to obtain
 
 $$
 \begin{align*}
@@ -605,7 +605,7 @@ $$
 
 Because the numbers $b_1,b_2,\ldots,b_n$ are distinct, the denominator of the right-hand side is not zero. This means that the above expression is well-defined.
 
-This shows that $A_k$ exists for all $k=1,2,\ldots,n$. This means that there exist constants $A_1,A_2,\ldots,A_n$ such that Equation {eq}`Eq:RationalFunctions:ToShow` holds. This completes the proof.
+This shows that $A_k$ exists for all $k=1,2,\ldots,n$. This means that there exist constants $A_1,A_2,\ldots,A_n$ such that Equation [(A)](Eq:RationalFunctions:ToShow) holds. This completes the proof.
 
 ::::
 
@@ -776,7 +776,7 @@ A quadratic polynomial $p(x)=Ax^2+Bx+C$ is irreducible over the real numbers if 
 
 ::::
 
-::::{admonition} Proof of Theorem {prf:ref}`Thm:RationalFunctions:IrreducibleQuadratic`
+::::{admonition} Proof of {prf:ref}`Thm:RationalFunctions:IrreducibleQuadratic`
 :class: tudproof, dropdown
 
 First we will show that if the discriminant of a quadratic polynomial is negative, then the polynomial is irreducible over the real numbers. Let $p(x)=Ax^2+Bx+C$ be a quadratic polynomial with discriminant $B^2-4AC<0$. This means that if we define $c=-\frac{B}{2A}$ and $d=\frac{\sqrt{4AC-B^2}}{2A}>0$, then we have that
@@ -810,7 +810,7 @@ $$
 
 ::::
 
-::::{admonition} Proof of Theorem {prf:ref}`Thm:RationalFunctions:IrreducibleQuadraticForm`
+::::{admonition} Proof of {prf:ref}`Thm:RationalFunctions:IrreducibleQuadraticForm`
 :class: tudproof, dropdown
 
 Let $p(x)=Ax^2+Bx+C$ be an irreducible quadratic polynomial. Since $p$ is irreducible, the discriminant $B^2-4AC$ is negative. This means that if we define $c=-\frac{B}{2A}$ and $d=\frac{\sqrt{4AC-B^2}}{2A}>0$, then we have that
@@ -989,7 +989,7 @@ $$
 
 ::::
 
-::::{admonition} Proof of Theorem {prf:ref}`Thm:RationalFunctions:PartialFractionDecompositionDistinctLinearAndIrreducibleQuadratic`
+::::{admonition} Proof of {prf:ref}`Thm:RationalFunctions:PartialFractionDecompositionDistinctLinearAndIrreducibleQuadratic`
 :class: tudproof, dropdown
 
 This proof is similar to the proof of {prf:ref}`Thm:RationalFunctions:PartialFractionDecompositionDistinctLinearFactors`, but now we also have to take into account the irreducible quadratics in the denominator. We will not give a full proof here, but we will give the main ideas and conclusions.
@@ -1250,19 +1250,19 @@ Investigate yourself whether this system has one or infinitely many solutions or
 [x] Yes, because we will find a unique solution for $A$, $B$ and $C$.
 > Although the suggested decomposition is not a standard partial fraction decomposition, we can show that for this particular rational function, we will find $A=4$, $B=-3$ and $C=8$ as the unique solution for $A$, $B$ and $C$. The notice that
 
-$$
-\begin{align*}
-\dfrac{Bx+C}{(x-1)^2} &= \dfrac{-3x+8}{(x-1)^2} \\
-&=  \dfrac{-3(x-1)+5}{(x-1)^2} \\
-&=  \dfrac{-3}{x-1} + \dfrac{5}{(x-1)^2}.
-\end{align*}
-$$
+  $$
+  \begin{align*}
+  \dfrac{Bx+C}{(x-1)^2} &= \dfrac{-3x+8}{(x-1)^2} \\
+  &=  \dfrac{-3(x-1)+5}{(x-1)^2} \\
+  &=  \dfrac{-3}{x-1} + \dfrac{5}{(x-1)^2}.
+  \end{align*}
+  $$
 
-So after this step, the suggested decomposition can be rewritten to the standard form of a partial fraction decomposition, which turns out to be
+  So after this step, the suggested decomposition can be rewritten to the standard form of a partial fraction decomposition, which turns out to be
 
-$$
-f(x) = \dfrac{4}{x} + \dfrac{-3}{x-1} + \dfrac{5}{(x-1)^2}.
-$$
+  $$
+  f(x) = \dfrac{4}{x} + \dfrac{-3}{x-1} + \dfrac{5}{(x-1)^2}.
+  $$
 ---
 ::::
 
