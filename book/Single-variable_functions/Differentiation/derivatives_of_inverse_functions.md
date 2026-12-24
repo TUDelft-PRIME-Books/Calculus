@@ -432,9 +432,9 @@ The graph of the function $f(x)=5\sqrt[5]{31+x^2}-8$ and the tangent lines at th
 :admonition:
 :class: question
 :showanswer:
+:columns: 1
 
-
-Let $f(x)=5\sqrt[5]{31+x^2}-8$ as in {prf:ref}`Ex:Diffinverse:IFT`. Restrict $f$ to the open interval containing $1$ on which it is invertible. What is the explicit formula for the inverse function $f^{-1}(x)$? Does the derivative $\left(\tilde{f}^{-1}\right)'(2)$ match the one found in {prf:ref}`Ex:Diffinverse:IFT`?
+Let $f(x)=5\sqrt[5]{31+x^2}-8$ as in {prf:ref}`Ex:Diffinverse:IFT`. Restrict $f$ to the open interval containing $1$ on which it is invertible. What is the explicit formula for the inverse function $f^{-1}(x)$?
 ---
 [ ] $f^{-1}(x)=\pm\sqrt{\left(\frac{x+8}{5}\right)^5-31}$
 > This expression is not a function because it gives two possible outputs for most inputs.
@@ -460,6 +460,7 @@ which matches the answer from {prf:ref}`Ex:Diffinverse:IFT`.
 [ ] $f^{-1}(x)=\left(\frac{x+8}{5}\right)^5-31$
 > Be careful: this expression equals $x^2$, not $x$. You still need to take a square root.
 ---
+ Does the derivative $\left(\tilde{f}^{-1}\right)'(2)$ match the one found in {prf:ref}`Ex:Diffinverse:IFT`?
 ::::
 
 

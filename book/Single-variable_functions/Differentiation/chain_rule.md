@@ -59,7 +59,7 @@ $$
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:Chainrule:Chainrule`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 For any $x$ with $g(x)\neq g(a)$, we can write
 
 $$

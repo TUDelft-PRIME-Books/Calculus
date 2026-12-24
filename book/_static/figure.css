@@ -24,3 +24,7 @@ figcaption > p > span.caption-number::after{
 span.figure-metadata {
   margin-top: 3px;
 }
+
+figcaption {
+  padding-inline: 1em;
+}

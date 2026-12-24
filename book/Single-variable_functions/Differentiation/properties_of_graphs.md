@@ -104,7 +104,7 @@ $f$ is concave on an interval precisely when $f$ lies below all tangent lines in
 ::::::
 
 :::{admonition} Proof of {prf:ref}`Thm:Graphsderivatives:Concavitytangent`
-:class: tudproof, dropdown
+:class: tudproof, dropdown, full-width-dropdown
 Let $I$ be an interval. 
 
 Suppose first that $f$ is convex on $I$. Let $a<b$ in $I$. Then, since $f$ is convex, we have for any $ a<c<b$ that 

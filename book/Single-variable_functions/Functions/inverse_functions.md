@@ -111,7 +111,7 @@ In the discussion preceding this theorem, we already showed that the cancelling 
 
 
 
-::::::{prf:example} {prf:ref}`Ex:Inverse:FirstEx` continued
+::::::{prf:example} ({prf:ref}`Ex:Inverse:FirstEx` continued)
 :label: Ex:Inverse:FirstExContinued
 
 Again consider the function $f(x)=2x+5$. We saw that the function $g(y)=\frac{y-5}{2}$ is the inverse of $f$. In order to check that this is correct, we verify that the cancelling equations hold. Note that the domain and range of $f$ are both $\mathbb{R}$. Hence, for $x$ and $y$ in $\mathbb{R}$ we find

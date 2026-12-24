@@ -148,7 +148,11 @@ Let us see how we can use the product rule in practice, by considering a few exa
 Consider the function $h(x)=x^2\cos(x)$. Then $h$ is the product of the two functions $f(x)=x^2$ and $g(x)=\cos(x)$, both of which we know the derivative of. As such, we can use the product rule to obtain
 
 $$
- h'(x)=f'(x)g(x)+f(x)g'(x)=(2x)\cos(x)+x^2\left(-\sin(x)\right)=2x\cos(x)-x^2\sin(x).
+\begin{align*}
+ h'(x) &= f'(x)g(x)+f(x)g'(x) \\
+ &= (2x)\cos(x)+x^2\left(-\sin(x)\right) \\
+ &= 2x\cos(x)-x^2\sin(x).
+ \end{align*}
 $$
 
 ::::::
@@ -179,7 +183,10 @@ $$
 To fully work out this derivative, we would need to know $h'(x)$, so how do we find that derivative? Well, $h$ is a product of two functions, so we can use the product rule again. Indeed, we can write $h=pq$ with $p(x)=\sin(x)$ and $q(x)=\cos(x)$. Then the product rule gives
 
 $$
- h'(x)=p'(x)q(x)+p(x)q'(x)=\cos(x)\cos(x)+\sin(x)\left(-\sin(x)\right)=\cos^2(x)-\sin^2(x).
+\begin{align*}
+ h'(x)=p'(x)q(x)+p(x)q'(x) &= \cos(x)\cos(x)+\sin(x)\left(-\sin(x)\right) \\
+ &= \cos^2(x)-\sin^2(x).
+\end{align*}
 $$
 
 Combining this with the previous equation, we obtain
@@ -223,10 +230,9 @@ If $f$ and $g$ are differentiable functions, then $(fg)''$ equals
 > Correct! Applying the product rule twice gives
 
    $$
-\begin{align*}
+ \begin{align*}
  (fg)'' &= (f'g + fg')'\\ &= f''g + f'g' + f'g' + fg'' \\ &= f''g + 2f'g' + fg''.
     \end{align*}
-$$
     $$
 
 [ ] $f''g'' + 2f'g'$
