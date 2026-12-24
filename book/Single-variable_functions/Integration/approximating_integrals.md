@@ -80,6 +80,7 @@ $$
 $$
 
 and
+
 $$
 \int_{a}^{b} f(x) \,dx \approx (b-a) f(x_R),
 $$
@@ -354,7 +355,53 @@ As this is still very far from the numerical value of the integral (see {prf:ref
 :align: center
 :name: Tab:ApproximatingIntegrals:composite_right_rectangle_approximations
 
-|$h$|$I_R$|$\left\vert\mathcal{I}-I_R\right\vert$
+|$h$|$I_R$|
+|-|-|
+|$0.8$|$0.967437\ldots$|
+|$0.4$|$1.027248\ldots$|
+|$0.2$|$1.052295\ldots$|
+|$0.1$|$1.063669\ldots$|
+|$0.05$|$1.069073\ldots$|
+|$0.025$|$1.071705\ldots$|
+```
+
+Do we get closer to the numerical value $1.074290\ldots$ of the integral?
+
+::::
+
+To answer the last question, we should consider the approximation error of numerical integration rules.
+
+## Approximation error
+
+We start with the definition:
+
+:::{prf:definition}
+:label: Def:ApproximatingIntegrals:Error
+
+Assume $f$ is continuous on $[a,b]$, $h=\dfrac{b-a}{n}$, $x_k=a+kh$ for $k=0,1,\ldots,n$ are given nodes and that $\mathcal{I}=\displaystyle\int_{a}^{b}f(x)\,dx$ is approximated with a composite integration rule $I$.
+
+Then
+
+$$
+|\mathcal{I}-I|
+$$
+
+is called the **absolute approximation error**.
+:::
+
+Let us investigate this error in more detail.
+
+:::::{prf:example}
+:label: Ex:ApproximatingIntegrals:spoiler_composite_error
+
+We continue {prf:ref}`Ex:ApproximatingIntegrals:spoiler_composite`, and append the absolute approximation errors to {numref}`Tab:ApproximatingIntegrals:composite_right_rectangle_approximations`: 
+
+```{table} Absolute approximation errors of the integral using the composite right Rectangle rule for various values of $h$.
+:widths: auto
+:align: center
+:name: Tab:ApproximatingIntegrals:composite_right_rectangle_approximations_error
+
+|$h$|$I_R$|$\left\vert\mathcal{I}-I_R\right\vert$|
 |-|-|-|
 |$0.8$|$0.967437\ldots$|$0.1068523\ldots$|
 |$0.4$|$1.027248\ldots$|$0.0470421\ldots$|
@@ -366,24 +413,38 @@ As this is still very far from the numerical value of the integral (see {prf:ref
 
 Do you notice a pattern in the last column?
 
-You can see that the error in the approximation _halves_ each time the value of $h$ _halves_. Something similar is true for each of our composite integration rules, which you can see in {numref}`Fig:ApproximatingIntegrals:errors`.
+You can see that the error in the approximation _halves_ each time the value of $h$ _halves_.
 
-::::{applet}
+Something similar is true for each of our composite integration rules, which you can see in {numref}`Fig:ApproximatingIntegrals:errors`.
+
+:::{applet}
 :url: calculus/approximating_integrals/method_errors
 :name: Fig:ApproximatingIntegrals:errors
 :class: dark-light
 
 An illustration of the errors of three composite integration rules on a $\log\!\text{-}\!\log$ scale. Here $n$ is the number of subintervals and $h=\frac{0.8}{n}$. Shown are the errors where $n$ is a power of $2$. The slider can be used to see the error for other values of $n$.
-::::
+:::
 
-::::
+:::::
 
-We can even formulate a theorem that states that the observation in {prf:ref}`Ex:ApproximatingIntegrals:spoiler_composite` is always true:
+If we take a closer look at {numref}`Fig:ApproximatingIntegrals:errors`, we see that for each of the three rules the absolute approximation error seems to be a linear function in the $\log\!\text{-}\!\log$ scale. This indicates a relation of the form
+
+$$
+\log_{10}\left(|\mathcal{I}-I|\right) \approx p\log_{10}\left(h\right)+\beta,
+$$
+
+for some real numbers $p$ and $\beta$. Exponentiating both sides with base $10$, we find
+
+$$
+|\mathcal{I}-I| \approx 10^{\beta}h^{p}.
+$$
+
+It turns out that this relation is in general always true, and the number $p$ is even always an integer:
 
 ::::{prf:theorem} Order of a numerical integration rule
 :label: Thm:ApproximatingIntegrals:thm
 
-Assume $f$ is continuous on $[a,b]$, $h=\dfrac{b-a}{n}$, $x_k=a+kh$ for $k=0,1,\ldots,n$ are given nodes and that $\mathcal{I}=\int_{a}^{b}f(x)\,dx$ is approximated with a composite integration rule $I$.
+Assume $f$ is continuous on $[a,b]$, $h=\dfrac{b-a}{n}$, $x_k=a+kh$ for $k=0,1,\ldots,n$ are given nodes and that $\mathcal{I}=\displaystyle\int_{a}^{b}f(x)\,dx$ is approximated with a composite integration rule $I$.
 
 Then there exist a number $C>0$ and an integer $p$ such that
 
@@ -418,6 +479,30 @@ From {prf:ref}`Ex:ApproximatingIntegrals:spoiler_composite` we can deduce the ne
 |right Rectangle|$1$|
 |Trapezium|$2$|
 ```
+
+::::{question}
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: question
+:showanswer:
+:columns: 1
+
+A composite integration rule of order $p$ has an error $\left|\mathcal{I}-I\right| \approx C(b-a)h^p$. Which conclusion can you draw from this?
+---
+[x] For small $h$, halving $h$ divides the error of a rule of order $p$ by about $2^p$.
+> Correct! Replacing $h$ by $\frac{h}{2}$ multiplies $h^p$ by $\frac{1}{2^p}$.
+
+[ ] For every step size $h$, a rule of order $2$ gives a smaller error than a rule of order $1$.
+> Not quite. The order describes how fast the error decreases as $h$ gets smaller. The size of the error also depends on $C$.
+
+[ ] If you know $h$ and $p$, you can calculate the exact error without knowing the value of $\mathcal{I}$.
+> Not quite. The constant $C$ is unknown, and the relation is only an approximation.
+
+[ ] For the same function and step size $h$, all rules of order $p$ give errors of the same size.
+> Not quite. In the spoiler example with $h=0.8$, the left and right Rectangle rules both have order $1$, but their errors are about $0.057$ and $0.107$.
+---
+::::
 
 ## Grasple exercises
 

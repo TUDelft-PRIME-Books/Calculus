@@ -8,10 +8,10 @@
 
 ## Polar coordinates
 
-For regions which are part of a disk, we might use **polar coordinates**: 
+For regions which are part of a disk, we might use **polar coordinates** (see {numref}`Sec:CoordinateSystems:PolarCoordinates`): 
 
 $$
-\left\{\begin{array}{l}x=r\cos(\theta)\\y=r\sin(\theta)\end{array}\right.\quad\Longrightarrow\quad x^2+y^2=r^2.
+\begin{cases}x=r\cos(\theta)\\y=r\sin(\theta)\end{cases}\quad\Longrightarrow\quad x^2+y^2=r^2.
 $$
 
 We start with a **polar rectangle**
@@ -63,13 +63,14 @@ It is easier to *approximate* the area of a polar rectangle. Note that the lengt
 
 :::::{prf:theorem}
 :label: Thm:MultivariableIntegration:PolarRectangle
+
 If $f$ is continuous on a polar rectangle $R$ given by $0\leq a\leq r\leq b$ and $\alpha\leq\theta\leq\beta$ with $\beta-\alpha\leq2\pi$, then
 
 $$
 \iint\limits_Rf(x,y)\,dA=\int_{\alpha}^{\beta}\int_a^bf(r\cos(\theta),r\sin(\theta))\,r\,dr\,d\theta.
 $$
 
-In polar coordinates $\left\{\begin{array}{l}x=r\cos(\theta)\\y=r\sin(\theta)\end{array}\right.$  the area element equals $dA=r\,dr\,d\theta$.
+In polar coordinates $\begin{cases}x=r\cos(\theta)\\y=r\sin(\theta)\end{cases}$ the area element equals $dA=r\,dr\,d\theta$.
 :::::
 
 :::::{prf:example}
@@ -97,10 +98,10 @@ Hence we have using $\cos(2\theta)=1-2\sin^2(\theta)$:
 $$
 \begin{align*}
 \iint\limits_R(3x+4y^2)\,dA&=\int_0^{\pi}\int_1^2\left(3r\cos(\theta)+4r^2\sin^2(\theta)\right)\,r\,dr\,d\theta\\
-&=\int_0^{\pi}\bigg[r^3\cos(\theta)+r^4\sin^2(\theta)\bigg]_{r=1}^2\,d\theta\\
+&=\int_0^{\pi}\evalLR{r^3\cos(\theta)+r^4\sin^2(\theta)}{r=1}{2}\,d\theta\\
 &=\int_0^{\pi}\left(7\cos(\theta)+15\sin^2(\theta)\right)\,d\theta\\
 &=\int_0^{\pi}\left(7\cos(\theta)+\frac{15}{2}\left(1-\cos(2\theta)\right)\right)\,d\theta\\
-&=\bigg[7\sin(\theta)+\frac{15}{2}\theta-\frac{15}{4}\sin(2\theta)\bigg]_{\theta=0}^{\pi}\\
+&=\evalLR{7\sin(\theta)+\frac{15}{2}\theta-\frac{15}{4}\sin(2\theta)}{\theta=0}{\pi}\\
 &=\frac{15}{2}\pi.
 \end{align*}
 $$
@@ -134,7 +135,7 @@ $$
 V&=\iint\limits_D(1-x^2-y^2)\,dA\\
 &=\int_0^{2\pi}\int_0^2(1-r^2)\,r\,dr\,d\theta\\
 &=\int_0^{2\pi}d\theta\,\int_0^1(r-r^3)\,dr\\
-&=2\pi\bigg[\frac{1}{2}r^2-\frac{1}{4}r^4\bigg]_{r=0}^1\\
+&=2\pi\evalLR{\frac{1}{2}r^2-\frac{1}{4}r^4}{r=0}{1}\\
 &=\frac{1}{2}\pi.
 \end{align*}
 $$
@@ -145,6 +146,7 @@ $$
 
 :::::{prf:theorem}
 :label: Thm:MultivariableIntegration:PolarGeneral
+
 If $f$ is continuous on a polar region of the form
 
 $$
@@ -194,10 +196,10 @@ $$
 \begin{align*}
 \operatorname{area}(D)&=\iint\limits_D1\,dA\\
 &=\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi}\int_0^{\cos(2\theta)}r\,dr\,d\theta\\
-&=\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi}\bigg[\frac{1}{2}r^2\bigg]_{r=0}^{\cos(2\theta)}\,d\theta\\
+&=\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi}\evalLR{\frac{1}{2}r^2}{r=0}{\cos(2\theta)}\,d\theta\\
 &=\frac{1}{2}\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi}\cos^2(2\theta)\,d\theta\\
 &=\frac{1}{4}\int_{-\frac{1}{4}\pi}^{\frac{1}{4}\pi}\left(1+\cos(4\theta)\right)\,d\theta\\
-&=\frac{1}{4}\bigg[\theta+\frac{1}{4}\sin(4\theta)\bigg]_{\theta=-\frac{1}{4}\pi}^{\frac{1}{4}\pi}\\
+&=\frac{1}{4}\evalLR{\theta+\frac{1}{4}\sin(4\theta)}{\theta=-\frac{1}{4}\pi}{\frac{1}{4}\pi}\\
 &=\frac{1}{8}\pi.
 \end{align*}
 $$ 
@@ -239,12 +241,12 @@ $$
 \begin{align*}
 V&=\iint\limits_D(x^2+y^2)\,dA\\
 &=\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\int_0^{2\cos(\theta)}r^2\,r\,dr\,d\theta\\
-&=\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\bigg[\frac{1}{4}r^4\bigg]_{r=0}^{2\cos(\theta)}\,d\theta\\
+&=\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\evalLR{\frac{1}{4}r^4}{r=0}{2\cos(\theta)}\,d\theta\\
 &=4\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\cos^4(\theta)\,d\theta=8\int_0^{\frac{1}{2}\pi}\cos^4(\theta)\,d\theta\\
 &=8\int_0^{\frac{1}{2}\pi}\left(\frac{1+\cos(2\theta)}{2}\right)^2\,d\theta\\
 &=2\int_0^{\frac{1}{2}\pi}\left(1+2\cos(2\theta)+\cos^2(2\theta)\right)\,d\theta\\
 &=2\int_0^{\frac{1}{2}\pi}\left(1+2\cos(2\theta)+\frac{1}{2}\left(1+\cos(4\theta)\right)\right)\,d\theta\\
-&=\bigg[3\theta+2\sin(2\theta)+\frac{1}{2}\sin(4\theta)\bigg]_{\theta=0}^{\frac{1}{2}\pi}\\
+&=\evalLR{3\theta+2\sin(2\theta)+\frac{1}{2}\sin(4\theta)}{\theta=0}{\frac{1}{2}\pi}\\
 &=\frac{3}{2}\pi.
 \end{align*}
 $$
@@ -280,7 +282,7 @@ Using polar coordinates we obtain
 $$
 \begin{align*}
 V&=\int_0^{2\pi}\int_0^5\frac{r\cos(\theta)+15}{10}\,r\,dr\,d\theta\\
-&=\int_0^{2\pi}\bigg[\frac{1}{30}r^3\cos(\theta)+\frac{3}{4}r^2\bigg]_{r=0}^5\,d\theta\\
+&=\int_0^{2\pi}\evalLR{\frac{1}{30}r^3\cos(\theta)+\frac{3}{4}r^2}{r=0}{5}\,d\theta\\
 &=\int_0^{2\pi}\left(\frac{25}{6}\cos(\theta)+\frac{75}{4}\right)\,d\theta\\
 &=0+\frac{75}{4}\cdot2\pi\\
 &=\frac{75}{2}\pi.
@@ -340,7 +342,7 @@ Now we use polar coordinates to obtain
 $$
 \begin{align*}
 \iint\limits_{C_1}e^{-x^2-y^2}\,dA&=\int_0^{\frac{1}{2}\pi}\int_0^Re^{-r^2}\,r\,dr\,d\theta\\
-&=\frac{1}{2}\pi\bigg[-\frac{1}{2}e^{-r^2}\bigg]_{r=0}^R\\
+&=\frac{1}{2}\pi\evalLR{-\frac{1}{2}e^{-r^2}}{r=0}{R}\\
 &=\frac{1}{4}\pi\left(1-e^{-R^2}\right) 
 \end{align*}
 $$
@@ -350,7 +352,7 @@ and
 $$
 \begin{align*}
 \iint\limits_{C_2}e^{-x^2-y^2}\,dA&=\int_0^{\frac{1}{2}\pi}\int_0^{R\sqrt{2}}e^{-r^2}\,r\,dr\,d\theta\\
-&=\frac{1}{2}\pi\bigg[-\frac{1}{2}e^{-r^2}\bigg]_{r=0}^{R\sqrt{2}}\\
+&=\frac{1}{2}\pi\evalLR{-\frac{1}{2}e^{-r^2}}{r=0}{R\sqrt{2}}\\
 &=\frac{1}{4}\pi\left(1-e^{-2R^2}\right).
 \end{align*}
 $$
@@ -375,8 +377,8 @@ which implies that $\displaystyle\int_0^{\infty}e^{-x^2}\,dx=\tfrac{1}{2}\sqrt{\
 We consider one-to-one transformations
 
 $$
-T(u,v)=(x,y):\quad\left\{\begin{array}{l}x=g(u,v)\\y=h(u,v)\end{array}\right.\quad\longleftrightarrow\quad
-T^{-1}(x,y)=(u,v):\quad\left\{\begin{array}{l}u=G(x,y)\\v=H(x,y).\end{array}\right.
+T(u,v)=(x,y):\quad\begin{cases}x=g(u,v)\\y=h(u,v)\end{cases}\quad\longleftrightarrow\quad
+T^{-1}(x,y)=(u,v):\quad\begin{cases}u=G(x,y)\\v=H(x,y).\end{cases}
 $$
 
 ```{figure} Images/transformation1.png
@@ -391,7 +393,7 @@ A one-to-one transformation.
 :::::{prf:example}
 :label: Ex:MultivariableIntegration:GeneralTransformationsExample1
 
-Consider the transformation given by $\left\{\begin{array}{l}x=u^2-v^2\\y=2uv.\end{array}\right.$
+Consider the transformation given by $\begin{cases}x=u^2-v^2\\y=2uv.\end{cases}$
 
 ```{figure} Images/transformation2.png
 ---
@@ -420,10 +422,10 @@ This leads to the picture at the left.
 Consider the one-to-one transformation
 
 $$
-T(u,v)=(x,y):\quad\left\{\begin{array}{l}x=g(u,v)\\y=h(u,v)\end{array}\right.\quad\longleftrightarrow\quad
+T(u,v)=(x,y):\quad\begin{cases}x=g(u,v)\\y=h(u,v)\end{cases}\quad\longleftrightarrow\quad
 \mathbf{r}(u,v)=g(u,v)\,\mathbf{i}+h(u,v)\,\mathbf{j}:\quad
-\left\{\begin{array}{l}\displaystyle\mathbf{r}_u=\frac{\partial x}{\partial u}\,\mathbf{i}+\frac{\partial y}{\partial u}\,\mathbf{j}\\
-\displaystyle\mathbf{r}_v=\frac{\partial x}{\partial v}\,\mathbf{i}+\frac{\partial y}{\partial v}\,\mathbf{j}.\end{array}\right.
+\begin{cases}\displaystyle\mathbf{r}_u=\frac{\partial x}{\partial u}\,\mathbf{i}+\frac{\partial y}{\partial u}\,\mathbf{j}\\
+\displaystyle\mathbf{r}_v=\frac{\partial x}{\partial v}\,\mathbf{i}+\frac{\partial y}{\partial v}\,\mathbf{j}.\end{cases}
 $$
 
 ```{figure} Images/transformation3.png
@@ -482,7 +484,7 @@ So, $\|\mathbf{r}_u\times\mathbf{r}_v\|$ equals the *absolute value* of the *det
 The **Jacobian** of the transformation $T$ given by 
 
 $$
-T(u,v)=(x,y):\quad\left\{\begin{array}{l}x=g(u,v)\\y=h(u,v)\end{array}\right.
+T(u,v)=(x,y):\quad\begin{cases}x=g(u,v)\\y=h(u,v)\end{cases}
 $$
 
 is
@@ -513,7 +515,7 @@ $$
 :::::{prf:example}
 :label: Ex:MultivariableIntegration:GeneralTransformationsExample2
 
-We use that change of variables $\left\{\begin{array}{l}x=u^2-v^2\\y=2uv\end{array}\right.$ to evaluate the integral $\displaystyle\iint\limits_Ry\,dA$, where $R$ is the region bounded by the 
+We use that change of variables $\begin{cases}x=u^2-v^2\\y=2uv\end{cases}$ to evaluate the integral $\displaystyle\iint\limits_Ry\,dA$, where $R$ is the region bounded by the 
 $x$-axis and the parabolas $y^2=4-4x$ and $y^2=4+4x$ with $y\geq0$.
 
 ```{figure} Images/transformation2.png
@@ -537,10 +539,13 @@ Hence we have
 
 $$
 \begin{align*}
-\iint\limits_Ry\,dA&=\iint\limits_S2uv\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\,du\,dv
-=\int_0^1\int_0^12uv\cdot4(u^2+v^2)\,du\,dv\\
-&=8\int_0^1\int_0^1(u^3v+uv^3)\,du\,dv=8\int_0^1\bigg[\frac{1}{4}u^4v+\frac{1}{2}u^2v^3\bigg]_{u=0}^1\,dv\\
-&=\int_0^1\left(2v+4v^3\right)\,dv=\bigg[v^2+v^4\bigg]_{v=0}^1=2.
+\iint\limits_Ry\,dA&=\iint\limits_S2uv\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\,du\,dv\\
+&=\int_0^1\int_0^12uv\cdot4(u^2+v^2)\,du\,dv\\
+&=8\int_0^1\int_0^1(u^3v+uv^3)\,du\,dv\\
+&=8\int_0^1\evalLR{\frac{1}{4}u^4v+\frac{1}{2}u^2v^3}{u=0}{1}\,dv\\
+&=\int_0^1\left(2v+4v^3\right)\,dv\\
+&=\evalLR{v^2+v^4}{v=0}{1}\\
+&=2.
 \end{align*}
 $$
 
@@ -592,10 +597,12 @@ Hence we have
 
 $$
 \begin{align*}
-\iint\limits_Re^{(x+y)/(x-y)}\,dA&=\iint\limits_Se^{u/v}\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\,du\,dv
-=\int_1^2\int_{-v}^ve^{u/v}\cdot\frac{1}{2}\,du\,dv=\frac{1}{2}\int_1^2\bigg[ve^{u/v}\bigg]_{u=-v}^v\,dv\\
-&=\frac{1}{2}\int_1^2\left(e-e^{-1}\right)v\,dv
-=\frac{1}{2}\left(e-e^{-1}\right)\bigg[\frac{1}{2}v^2\bigg]_{v=1}^2=\frac{3}{4}\left(e-e^{-1}\right).
+\iint\limits_Re^{(x+y)/(x-y)}\,dA&=\iint\limits_Se^{u/v}\left|\frac{\partial(x,y)}{\partial(u,v)}\right|\,du\,dv\\
+&=\int_1^2\int_{-v}^ve^{u/v}\cdot\frac{1}{2}\,du\,dv\\
+&=\frac{1}{2}\int_1^2\evalLR{ve^{u/v}}{u=-v}{v}\,dv\\
+&=\frac{1}{2}\int_1^2\left(e-e^{-1}\right)v\,dv\\
+&=\frac{1}{2}\left(e-e^{-1}\right)\evalLR{\frac{1}{2}v^2}{v=1}{2}\\
+&=\frac{3}{4}\left(e-e^{-1}\right).
 \end{align*}
 $$
 
@@ -612,8 +619,7 @@ align: right
 Polar coordinates.
 ```
 
-In the case of polar coordinates we have: $\displaystyle T(r,\theta)=(x,y):\quad\left\{\begin{array}{l}x=r\cos(\theta)\\
-y=r\sin(\theta).\end{array}\right.$ 
+In the case of polar coordinates we have: $\displaystyle T(r,\theta)=(x,y):\quad\begin{cases}x=r\cos(\theta)\\y=r\sin(\theta).\end{cases}$ 
  
 
 The Jacobian of $T$ is
@@ -686,7 +692,7 @@ $$
 &=\int_0^{2\pi}\frac{1}{2}(2+2\cos(\theta))^2\,d\theta\\
 &=\int_0^{2\pi}\left(2+4\cos(\theta)+2\cos^2(\theta)\right)\,d\theta\\
 &=\int_0^{2\pi}\left(3+4\cos(\theta)+\cos(2\theta)\right)\,d\theta\\
-&=\bigg[3\theta+4\sin(\theta)+\frac{1}{2}\sin(2\theta)\bigg]_{\theta=0}^{2\pi}\\
+&=\evalLR{3\theta+4\sin(\theta)+\frac{1}{2}\sin(2\theta)}{\theta=0}{2\pi}\\
 &=6\pi
 \end{align*}
 $$ 	
@@ -729,8 +735,9 @@ $$
 \operatorname{area}(D)&=\iint\limits_R1\,dA\\
 &=\int_{\arctan\left(\frac{1}{\sqrt{3}}\right)}^{\arctan\left(\sqrt{3}\right)}\int_1^2r\,dr\,d\theta\\
 &=\int_{\frac{1}{6}\pi}^{\frac{1}{3}\pi}d\theta\int_1^2r\,dr\\
-&=\left(\frac{1}{3}\pi-\frac{1}{6}\pi\right)\bigg[\frac{1}{2}r^2\bigg]_{r=1}^2\\
-&=\frac{1}{6}\pi\cdot\frac{3}{2}=\frac{1}{4}\pi.
+&=\left(\frac{1}{3}\pi-\frac{1}{6}\pi\right)\evalLR{\frac{1}{2}r^2}{r=1}{2}\\
+&=\frac{1}{6}\pi\cdot\frac{3}{2}\\
+&=\frac{1}{4}\pi.
 \end{align*}
 $$
  
@@ -774,6 +781,7 @@ $$
 :::::
 
 (Sec:MultivariableIntegration:BaselProblem)=
+
 ## Proofs of the Basel problem
 
 The **Basel problem** is to find the sum of the convergent series $\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2}$. The problem is named after the hometown of the Swiss mathematician [Leonhard Euler (1707-1783)](https://en.wikipedia.org/wiki/Leonhard_Euler), who solved the problem in 1734. In {numref}`Sec:Series:RiemannZetaFunction` we have seen that this is a special case of the Riemann zeta function $\displaystyle\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}$. The Basel problem is to find the sum of $\zeta(2)$.
@@ -862,11 +870,10 @@ $$
 ::::::{admonition} Second proof of the Basel problem
 :class: tudproof
 
-Another proof is based on the observation that
+Another proof is based on the observation that (see Equation {eq}`Eq:Series:RiemannZetaFunction1`)
 
 $$ 
-\sum_{n=0}^{\infty}\frac{1}{(2n+1)^s}=\sum_{n=1}^{\infty}\frac{1}{n^s}-\sum_{n=1}^{\infty}\frac{1}{(2n)^s}
-=\left(1-\frac{1}{2^s}\right)\zeta(s). 
+\sum_{n=0}^{\infty}\frac{1}{(2n+1)^s}=\sum_{n=1}^{\infty}\frac{1}{n^s}-\sum_{n=1}^{\infty}\frac{1}{(2n)^s}=\left(1-\frac{1}{2^s}\right)\zeta(s). 
 $$ 
  
 Observe that $\displaystyle\int_0^1x^{2n}\,dx=\frac{1}{2n+1}$ for $n>0$.
@@ -874,8 +881,7 @@ Observe that $\displaystyle\int_0^1x^{2n}\,dx=\frac{1}{2n+1}$ for $n>0$.
 Hence we have using the geometric series $\displaystyle\sum_{n=0}^{\infty}t^n=\frac{1}{1-t}$ for $|t|<1$: 
  
 $$
-\frac{3}{4}\zeta(2)=\sum_{n=0}^{\infty}\frac{1}{(2n+1)^2}=\int_0^1\int_0^1\sum_{n=0}^{\infty}(xy)^{2n}\,dx\,dy
-=\int_0^1\int_0^1\frac{dx\,dy}{1-x^2y^2}.
+\frac{3}{4}\zeta(2)=\sum_{n=0}^{\infty}\frac{1}{(2n+1)^2}=\int_0^1\int_0^1\sum_{n=0}^{\infty}(xy)^{2n}\,dx\,dy=\int_0^1\int_0^1\frac{dx\,dy}{1-x^2y^2}.
 $$ 
  
 Applying the change of variables $x=\sin(u)/\cos(v)$ and $y=\sin(v)/\cos(u)$ with Jacobian
@@ -918,3 +924,23 @@ $$
 $$
 
 ::::::
+
+## Grasple exercises
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/63ee56c2-688f-4ad6-a939-e0391911e402?id=132858
+:label: Grasple:132858
+:dropdown:
+:description: Find the area.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/0e534a23-18d1-40df-a727-2f91bc4dde5c?id=132861
+:label: Grasple:132861
+:dropdown:
+:description: Find the area.
+
+::::

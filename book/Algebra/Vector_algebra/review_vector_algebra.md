@@ -28,15 +28,12 @@ In {numref}`Sec:DetGeometric` we introduced determinants through their geometric
 :::{fetch} {numref}`Fig:DetGeometric:Paraped`
 :::
 
-## Grasple exercises
+## Grasple exercise
 
-The following Grasple exercises are a selection of the Grasple exercises from the sections from this chapter.
-
-<!-- ::::{grasple}
-:iframeclass: dark-light
-:url: https://embed.grasple.com/exercises/7c6c944c-937a-43f2-8b9f-ed99ddda3ab4?id=68323
-:label: Grasple:68323:R
-:dropdown:
-:description: Finding the multiplicity of a root of a polynomial.
-
-:::: -->
+```{random-grasple-exercise}
+Sec:Vectors
+Sec:DotProduct
+Sec:CrossProduct
+Sec:LinesAndPlanes
+Sec:DetGeometric
+```
