@@ -14,7 +14,7 @@ In {numref}`Sec:MultivariableIntegration:TransformationsR2` we have seen the pol
 For instance, consider
 
 $$
-\left\{\begin{array}{l}x=r\cos(\theta)\\y=r\sin(\theta)\\z=z\end{array}\right.\quad\Longrightarrow\quad r^2=x^2+y^2\quad\text{and}\quad\tan(\theta)=\frac{y}{x}.
+\begin{cases}x=r\cos(\theta)\\y=r\sin(\theta)\\z=z\end{cases}\quad\Longrightarrow\quad r^2=x^2+y^2\quad\text{and}\quad\tan(\theta)=\frac{y}{x}.
 $$
 
 ```{figure} Images/cylindrical.png
@@ -59,7 +59,7 @@ $$
 ## Spherical coordinates
 
 $$
-\left\{\begin{array}{l}x=\rho\sin(\phi)\cos(\theta)\\y=\rho\sin(\phi)\sin(\theta)\\z=\rho\cos(\phi)\end{array}\right.\quad\Longrightarrow\quad \rho^2=x^2+y^2+z^2.
+\begin{cases}x=\rho\sin(\phi)\cos(\theta)\\y=\rho\sin(\phi)\sin(\theta)\\z=\rho\cos(\phi)\end{cases}\quad\Longrightarrow\quad \rho^2=x^2+y^2+z^2.
 $$
 
 ```{figure} Images/spherical.png
@@ -102,7 +102,7 @@ $$
 Similar to the case of double integrals we define the **Jacobian** of the transformation $T$ given by
 
 $$
-T(u,v,w)=(x,y,z):\quad\left\{\begin{array}{l}x=g(u,v,w)\\y=h(u,v,w)\\z=k(u,v,w)\end{array}\right.
+T(u,v,w)=(x,y,z):\quad\begin{cases}x=g(u,v,w)\\y=h(u,v,w)\\z=k(u,v,w)\end{cases}
 $$
 
 by
@@ -130,7 +130,7 @@ $$
 ### Cylindrical coordinates
 
 In the case of cylindrical coordinates we have: $\displaystyle T(r,\theta,z)=(x,y,z):\quad
-\left\{\begin{array}{l}x=r\cos(\theta)\\y=r\sin(\theta)\\z=z.\end{array}\right.$
+\begin{cases}x=r\cos(\theta)\\y=r\sin(\theta)\\z=z.\end{cases}$
 
 The Jacobian of $T$ is (see the course on Linear Algebra for details about the computation)
 
@@ -147,7 +147,7 @@ $$
 ### Spherical coordinates
 
 In the case of spherical coordinates we have: $\displaystyle T(\rho,\phi,\theta)=(x,y,z):\quad
-\left\{\begin{array}{l}x=\rho\sin(\phi)\cos(\theta)\\y=\rho\sin(\phi)\sin(\theta)\\z=\rho\cos(\phi).\end{array}\right.$ 
+\begin{cases}x=\rho\sin(\phi)\cos(\theta)\\y=\rho\sin(\phi)\sin(\theta)\\z=\rho\cos(\phi).\end{cases}$ 
 
 The Jacobian of $T$ is (see the course on Linear Algebra for details about the computation)
 

@@ -14,9 +14,9 @@ In this section we cover:
 
 ## Introduction
 
-In Chapter 5 we introduced single integrals by considering the area between the $x$-axis and the graph of a positive function. See {prf:ref}`Def:Integration:DefiniteIntegral`.
+In {numref}`Chapter:Integration` we introduced single integrals by considering the *area* between the $x$-axis and the graph of a positive function. See {prf:ref}`Def:Integration:DefiniteIntegral`.
 
-In this chapter we start considering the volume between a rectangular domain in the $xy$-plane and the graph of a positive function.
+In this chapter we start by considering the *volume* between a rectangular domain in the $xy$-plane and the graph of a positive function.
 
 ## Volumes
 
@@ -36,7 +36,7 @@ $$
 
 Now we want to find the volume of $S$.
 
-The first step is to divide the rectangle $R$ into sub-rectangles. This is accomplished by dividing the interval $[a,b]$ into subintervals $[x_{i-1},x_i]$ of equal width $\Delta x=(b-a)/m$ and dividing the interval $[c,d]$ into subintervals $[y_{j-1},y_j]$ of equal width $\Delta y=(d-c)/n$.
+The first step is to divide the rectangle $R$ into subrectangles. This is accomplished by dividing the interval $[a,b]$ into $m$ subintervals $[x_{i-1},x_i]$ of equal width $\Delta x=(b-a)/m$ and dividing the interval $[c,d]$ into $n$ subintervals $[y_{j-1},y_j]$ of equal width $\Delta y=(d-c)/n$.
 
 ```{figure} Images/rectangle.png
 ---
@@ -44,10 +44,10 @@ width: 75%
 name: rectangle
 align: center
 ---
-The division of the rectangle $[a,b]\times[c,d]$ into sub-rectangles.
+The division of the rectangle $[a,b]\times[c,d]$ into subrectangles.
 ```
 
-Consider the sub-rectangles
+Consider the subrectangles
 
 $$
 R_{ij}=[x_{i-1},x_i]\times[y_{j-1},y_j]=\{(x,y)\,|\,x_{i-1}\leq x\leq x_i,\;y_{j-1}\leq y\leq y_j\},
@@ -62,7 +62,7 @@ align: right
 A double Riemann sum.
 ```
 
-each with area $\Delta A=\Delta x\,\Delta y$. If we choose a *sample point* $(x_{ij}^*,y_{ij}^*)$ in each sub-rectangle $R_{ij}$, then the volume of $S$ can be approximated by the sum of the volumes of rectangular boxes with height $f(x_{ij}^*,y_{ij}^*)$:
+each with area $\Delta A=\Delta x\,\Delta y$. If we choose a **sample point** $(x_{ij}^*,y_{ij}^*)$ in each subrectangle $R_{ij}$, then the volume of $S$ can be approximated by the sum of the volumes of rectangular boxes with height $f(x_{ij}^*,y_{ij}^*)$:
 
 $$
 \sum_{i=1}^m\sum_{j=1}^nf(x_{ij}^*,y_{ij}^*)\Delta A.
@@ -108,7 +108,13 @@ $$
 More generally, this is true if we assume that $f$ is bounded on $R$, $f$ is discontinuous only on a finite number of smooth curves, and the iterated integrals exist.
 :::::
 
+:::{note}
+We will not prove this theorem. However, compare with {prf:ref}`Thm:Series:SummationIntegration`.
+:::
+
 :::::{prf:example}
+:label: Ex:MultivariableIntegration:FubiniExample1
+
 We evaluate $\displaystyle\iint\limits_R(x-3y^2)\,dA$, where $R=[0,2]\times[1,2]$.
 
 We have
@@ -116,9 +122,9 @@ We have
 $$
 \begin{align*}
 \iint\limits_R(x-3y^2)\,dA&=\int_0^2\int_1^2(x-3y^2)\,dy\,dx\\
-&=\int_0^2\bigg[xy-y^3\bigg]_{y=1}^2\,dx\\
+&=\int_0^2\evalLR{xy-y^3}{y=1}{2}\,dx\\
 &=\int_0^2(x-7)\,dx\\
-&=\bigg[\frac{1}{2}x^2-7x\bigg]_{x=0}^2\\
+&=\evalLR{\frac{1}{2}x^2-7x}{x=0}{2}\\
 &=-12
 \end{align*}
 $$
@@ -128,9 +134,9 @@ and
 $$
 \begin{align*}
 \iint\limits_R(x-3y^2)\,dA&=\int_1^2\int_0^2(x-3y^2)\,dx\,dy\\
-&=\int_1^2\bigg[\frac{1}{2}x^2-3xy^2\bigg]_{x=0}^2\,dy\\
+&=\int_1^2\evalLR{\frac{1}{2}x^2-3xy^2}{x=0}{2}\,dy\\
 &=\int_1^2\left(2-6y^2\right)\,dy\\
-&=\bigg[2y-2y^3\bigg]_{y=1}^2\\
+&=\evalLR{2y-2y^3}{y=1}{2}\\
 &=-12.
 \end{align*}
 $$
@@ -138,6 +144,8 @@ $$
 :::::
 
 :::::{prf:example}
+:label: Ex:MultivariableIntegration:FubiniExample2
+
 Consider $\displaystyle\iint\limits_Ry\sin(xy)\,dA$, where $R=[1,2]\times[0,\pi]$.
 
 We have
@@ -145,9 +153,9 @@ We have
 $$
 \begin{align*}
 \iint\limits_Ry\sin(xy)\,dA&=\int_0^{\pi}\int_1^2y\sin(xy)\,dx\,dy\\
-&=\int_0^{\pi}\bigg[-\cos(xy)\bigg]_{x=1}^2\,dy\\
+&=\int_0^{\pi}\evalLR{-\cos(xy)}{x=1}{2}\,dy\\
 &=\int_0^{\pi}\left(\cos(x)-\cos(2x)\right)\,dx\\
-&=\bigg[\sin(x)-\frac{1}{2}\sin(2x)\bigg]_{x=0}^{\pi}\\
+&=\evalLR{\sin(x)-\frac{1}{2}\sin(2x)}{x=0}{\pi}\\
 &=0.
 \end{align*}
 $$
@@ -166,7 +174,7 @@ Hence we have:
 $$
 \begin{align*}
 \iint\limits_Ry\sin(xy)\,dA&=\int_1^2\int_0^{\pi}y\sin(xy)\,dy\,dx\\
-&=\int_1^2\bigg[-\frac{y}{x}\cos(xy)+\frac{1}{x^2}\sin(xy)\bigg]_{y=0}^{\pi}\\
+&=\int_1^2\evalLR{-\frac{y}{x}\cos(xy)+\frac{1}{x^2}\sin(xy)}{y=0}{\pi}\\
 &=\int_1^2\left(-\frac{\pi}{x}\cos(\pi x)+\frac{1}{x^2}\sin(\pi x)\right)\,dx.
 \end{align*}
 $$
@@ -183,7 +191,7 @@ $$
 \begin{align*}
 \iint\limits_Ry\sin(xy)\,dA&=\int_1^2\int_0^{\pi}y\sin(xy)\,dy\,dx\\
 &=\int_1^2\left(-\frac{\pi}{x}\cos(\pi x)+\frac{1}{x^2}\sin(\pi x)\right)\,dx\\
-&=\bigg[-\frac{1}{x}\sin(\pi x)\bigg]_{x=1}^2\\
+&=\evalLR{-\frac{1}{x}\sin(\pi x)}{x=1}{2}\\
 &=\sin(\pi)-\frac{1}{2}\sin(2\pi)\\
 &=0.
 \end{align*}
@@ -206,16 +214,16 @@ $$
 $$
 
 :::{prf:example}
-:label: Ex:MultipleIntegration:DoubleIntegralsAverageValue
+:label: Ex:MultivariableIntegration:DoubleIntegralsAverageValue
 
 Consider a metal plate $D=[0,2]\times[0,1]$, where the temperature $T$ (in ${}^{\circ}\text{C}$) in each point $(x,y)\in D$ is given by $T(x,y)=10+3x+2y$. Then we have: $\text{area}(D)=2\cdot1=2$ and
 
 $$
 \begin{align*}
 \iint_D\left(10+3x+2y\right)\,dA&=\int_0^2\int_0^1\left(10+3x+2y\right)\,dy\,dx\\
-&=\int_0^2\bigg[10y+3xy+y^2\bigg]_{y=0}^1\\
+&=\int_0^2\evalLR{10y+3xy+y^2}{y=0}{1}\,dx\\
 &=\int_0^2\left(10+3x+1\right)\,dx\\
-&=\bigg[11x+\frac{3}{2}x^2\bigg]_{x=0}^2\\
+&=\evalLR{11x+\frac{3}{2}x^2}{x=0}{2}\\
 &=22+6\\
 &=28.
 \end{align*}
@@ -226,6 +234,7 @@ Hence, the average temperature in $D$ equals $\dfrac{28}{2}=14^{\circ}\text{C}$.
 :::
 
 (Sec:MultivariableIntegration:RiemannZetaFunction1)=
+
 ## The Riemann zeta function
 
 In {numref}`Sec:Series:RiemannZetaFunction` we studied the Riemann zeta function $\zeta(s)$ defined by $\zeta(s)=\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^s}$. We have seen that
@@ -302,23 +311,20 @@ $$
 \end{align*}
 $$
 
-Similarly, using the series representation $\displaystyle\frac{1}{1-x^2y^2}=\sum_{n=0}^{\infty}(xy)^{2n}$ for $|xy|<1$ and Equation {eq}`Eq:Series:RiemannZetaFunction1` we obtain
+Similarly, using the series representation $\displaystyle\frac{1}{1-x^2y^2}=\sum_{n=0}^{\infty}(xy)^{2n}$ for $|xy|<1$ and {prf:ref}`Ex:Series:RiemannZetaFunctionExample` we obtain
 
 $$
 \begin{align*}
 \int_0^1\int_0^1\frac{dx\,dy}{1-x^2y^2}&=\int_0^1\int_0^1\sum_{n=0}^{\infty}(xy)^{2n}\,dx\,dy\\
 &=\sum_{n=0}^{\infty}\left(\int_0^1x^{2n}\,dx\right)\left(\int_0^1y^{2n}\,dy\right)\\
 &=\sum_{n=0}^{\infty}\frac{1}{(2n+1)^2}\\
-&=\left(1-\frac{1}{4}\right)\zeta(2)\\
-&=\frac{3}{4}\zeta(2)\\
-&=\frac{3}{4}\cdot\frac{1}{6}\pi^2\\
 &=\frac{1}{8}\pi^2.
 \end{align*}
 $$
 
 ## Catalan's constant
 
-Earlier we considered Catalan's constant $G$ which is defined as the sum of the series 
+In {numref}`Sec:CatalansConstant` we considered Catalan's constant $G$ which is defined as the sum of the series 
 
 $$
 \sum_{n=0}^{\infty}\frac{(-1)^n}{(2n+1)^2}.
@@ -337,7 +343,7 @@ The proof is straightforward:
 $$
 \begin{align*}
 \int_0^1\int_0^1\frac{dx\,dy}{1+x^2y^2}&=\int_0^1\int_0^1\frac{dy\,dx}{1+x^2y^2}\\
-&=\int_0^1\bigg[\frac{\arctan(xy)}{x}\bigg]_{y=0}^1\,dx\\
+&=\int_0^1\evalLR{\frac{\arctan(xy)}{x}}{y=0}{1}\,dx\\
 &=\int_0^1\frac{\arctan(x)}{x}\,dx\\
 &=G.
 \end{align*}
@@ -370,7 +376,7 @@ A general region in $\mathbb{R}^2$.
 Now we define a new function $F$ with domain $R$ by:
 
 $$
-F(x,y)=\left\{\begin{array}{ll}f(x,y),&(x,y)\in D\\0,&(x,y)\notin D.\end{array}\right.
+F(x,y)=\begin{cases}f(x,y),&(x,y)\in D\\0,&(x,y)\notin D.\end{cases}
 $$
  
 If $f$ is integrable over $R$, then we define the integral of $f$ over $D$ by:
@@ -547,6 +553,8 @@ $D=D_1\cup D_2$, where $D_1$ is $x$-simple and $D_2$ is $y$-simple.
 ## Examples
 
 :::{prf:example}
+:label: Ex:MultivariableIntegration:Example1
+
 Let us evaluate $\displaystyle\iint_D(x+2y)\,dA$, where $D$ is the region bounded by the parabolas $y=3x^2$ and $y=1+2x^2$.
 
 ```{figure} Images/example1.png
@@ -571,11 +579,11 @@ Hence we have
 $$
 \begin{align*}
 \iint\limits_D(x+2y)\,dA&=\int_{-1}^1\int_{3x^2}^{1+2x^2}(x+2y)\,dy\,dx\\
-&=\int_{-1}^1\bigg[xy+y^2\bigg]_{y=3x^2}^{1+2x^2}\,dx\\
+&=\int_{-1}^1\evalLR{xy+y^2}{y=3x^2}{1+2x^2}\,dx\\
 &=\int_{-1}^1\left(x(1+2x^2)+(1+2x^2)^2-x\cdot3x^2-(3x^2)^2\right)\,dx\\
 &=\int_{-1}^1\left(1+x+4x^2-x^3-5x^4\right)\,dx\\
-&=\bigg[x+\frac{1}{2}x^2+\frac{4}{3}x^3-\frac{1}{4}x^4-x^5\bigg]_{-1}^1\\
-&=2\cdot\frac{4}{3}\\
+&=\evalLR{x+\frac{1}{2}x^2+\frac{4}{3}x^3-\frac{1}{4}x^4-x^5}{-1}{1}\\
+&=2\cdot\left(1+\frac{4}{3}-0\right)\\
 &=\frac{8}{3}.
 \end{align*}
 $$
@@ -583,6 +591,8 @@ $$
 :::
 
 :::{prf:example}
+:label: Ex:MultivariableIntegration:Example2
+
 Let us find the volume of the solid that lies under the paraboloid $z=x^2+y^2$ and above the region $D$ in the $xy$-plane bounded by the line $y=x$ and the parabola $y=x^2$.
 
 ```{figure} Images/example2.png
@@ -608,10 +618,10 @@ $$
 \begin{align*}
 V&=\iint\limits_D(x^2+y^2)\,dA\\
 &=\int_0^1\int_{x^2}^x(x^2+y^2)\,dy\,dx\\
-&=\int_0^1\bigg[x^2y+\frac{1}{3}y^3\bigg]_{y=x^2}^x\,dx\\
+&=\int_0^1\evalLR{x^2y+\frac{1}{3}y^3}{y=x^2}{x}\,dx\\
 &=\int_0^1\left(x^2\cdot x+\frac{1}{3}x^3-x^2\cdot x^2-\frac{1}{3}(x^2)^3\right)\,dx\\
 &=\int_0^1\left(\frac{4}{3}x^3-x^4-\frac{1}{3}x^6\right)\,dx\\
-&=\bigg[\frac{1}{3}x^4-\frac{1}{5}x^5-\frac{1}{21}x^7\bigg]_{x=0}^1\\
+&=\evalLR{\frac{1}{3}x^4-\frac{1}{5}x^5-\frac{1}{21}x^7}{x=0}{1}\\
 &=\frac{1}{3}-\frac{1}{5}-\frac{1}{21}\\
 &=\frac{35-21-5}{105}\\
 &=\frac{9}{105}\\
@@ -631,10 +641,10 @@ $$
 \begin{align*}
 V&=\iint\limits_D(x^2+y^2)\,dA\\
 &=\int_0^1\int_{y}^{\sqrt{y}}(x^2+y^2)\,dx\,dy\\
-&=\int_0^1\bigg[\frac{1}{3}x^3+xy^2\bigg]_{x=y}^{\sqrt{y}}\,dy\\
+&=\int_0^1\evalLR{\frac{1}{3}x^3+xy^2}{x=y}{\sqrt{y}}\,dy\\
 &=\int_0^1\left(\frac{1}{3}(\sqrt{y})^3+y^2\sqrt{y}-\frac{1}{3}y^3-y^3\right)\,dy\\
 &=\int_0^1\left(\frac{1}{3}y\sqrt{y}+y^2\sqrt{y}-\frac{4}{3}y^3\right)\,dy\\
-&=\bigg[\frac{2}{15}y^2\sqrt{y}+\frac{2}{7}y^3\sqrt{y}-\frac{1}{3}y^4\bigg]_{y=0}^1\\
+&=\evalLR{\frac{2}{15}y^2\sqrt{y}+\frac{2}{7}y^3\sqrt{y}-\frac{1}{3}y^4}{y=0}{1}\\
 &=\frac{2}{15}+\frac{2}{7}-\frac{1}{3}\\
 &=\frac{14+30-35}{105}\\
 &=\frac{9}{105}\\
@@ -645,6 +655,8 @@ $$
 :::
 
 :::{prf:example}
+:label: Ex:MultivariableIntegration:Example3
+
 We evaluate $\displaystyle\iint\limits_Dxy\,dA$, where $D$ is the region bounded by the line $y=x-1$ and the parabola $y^2=x+5$.
 
 ```{figure} Images/example3.png
@@ -674,10 +686,10 @@ Therefore we obtain
 $$
 \begin{align*}
 \iint\limits_Dxy\,dA&=\int_{-2}^3\int_{y^2-5}^{y+1}xy\,dx\,dy\\
-&=\int_{-2}^3\bigg[\frac{1}{2}x^2y\bigg]_{x=y^2-5}^{y+1}\,dy\\
+&=\int_{-2}^3\evalLR{\frac{1}{2}x^2y}{x=y^2-5}{y+1}\,dy\\
 &=\frac{1}{2}\int_{-2}^3y\left((y+1)^2-\left(y^2-5\right)^2\right)\,dy\\
 &=\frac{1}{2}\int_{-2}^3\left(-24y+2y^2+11y^3-y^5\right)\,dy\\
-&=\frac{1}{2}\bigg[-12y^2+\frac{2}{3}y^3+\frac{11}{4}y^4-\frac{1}{6}y^6\bigg]_{y=-2}^3\\
+&=\frac{1}{2}\evalLR{-12y^2+\frac{2}{3}y^3+\frac{11}{4}y^4-\frac{1}{6}y^6}{y=-2}{3}\\
 &=\frac{1}{2}\left(-108+18+\frac{891}{4}-\frac{243}{2}+48+\frac{16}{3}-44+\frac{32}{3}\right)\\
 &=\frac{1}{2}\left(-70+\frac{891}{4}-\frac{243}{2}\right)\\
 &=\frac{-280+891-486}{8}\\
@@ -688,6 +700,8 @@ $$
 :::
 
 :::{prf:example}
+:label: Ex:MultivariableIntegration:Example4
+
 Let us find the volume of the tetrahedron bounded by the planes $2x+y+z=2$, $y=2x$, $y=0$ and $z=0$.
 
 ```{figure} Images/example4.png
@@ -713,11 +727,11 @@ $$
 \begin{align*}
 V&=\iint\limits_D(2-2x-y)\,dA\\
 &=\int_0^{\frac{1}{2}}\int_{2x}^{2-2x}(2-2x-y)\,dy\,dx\\
-&=\int_0^{\frac{1}{2}}\bigg[2y-2xy-\frac{1}{2}y^2\bigg]_{y=2x}^{2-2x}\,dx\\
-&=\int_0^{\frac{1}{2}}\bigg[(2-2x)y-\frac{1}{2}y^2\bigg]_{y=2x}^{2-2x}\,dx\\
+&=\int_0^{\frac{1}{2}}\evalLR{2y-2xy-\frac{1}{2}y^2}{y=2x}{2-2x}\,dx\\
+&=\int_0^{\frac{1}{2}}\evalLR{(2-2x)y-\frac{1}{2}y^2}{y=2x}{2-2x}\,dx\\
 &=\int_0^{\frac{1}{2}}\left(\frac{1}{2}(2-2x)^2-(2-2x)\cdot2x+\frac{1}{2}(2x)^2\right)\,dx\\
 &=\int_0^{\frac{1}{2}}(2-8x+8x^2)\,dx\\
-&=\bigg[2x-4x^2+\frac{8}{3}x^3\bigg]_0^{\frac{1}{2}}\\
+&=\evalLR{2x-4x^2+\frac{8}{3}x^3}{0}{\frac{1}{2}}\\
 &=\frac{1}{3}.
 \end{align*}
 $$
@@ -725,6 +739,8 @@ $$
 :::
 
 :::{prf:example}
+:label: Ex:MultivariableIntegration:Example5
+
 Consider the iterated integral $\displaystyle\int_0^1\int_x^1\cos(y^2)\,dy\,dx$.
 
 ```{figure} Images/example5.png
@@ -763,7 +779,7 @@ $$
 \int_0^1\int_x^1\cos(y^2)\,dy\,dx&=\iint\limits_D\cos(y^2)\,dA\\
 &=\int_0^1\int_0^y\cos(y^2)\,dx\,dy\\
 &=\int_0^1y\cos(y^2)\,dy\\
-&=\bigg[\frac{1}{2}\sin(y^2)\bigg]_{y=0}^1\\
+&=\evalLR{\frac{1}{2}\sin(y^2)}{y=0}{1}\\
 &=\frac{1}{2}\sin(1).
 \end{align*}
 $$
@@ -782,6 +798,7 @@ If we integrate the constant function $f(x,y)=1$ over a region $D$, we get the *
 
 :::::{prf:corollary}
 :label: Cor:MultivariableIntegration:Area
+
 If $m\leq f(x,y)\leq M$ for all $(x,y)\in D$, then:
 
 $$
@@ -791,6 +808,8 @@ $$
 :::::
 
 :::{prf:example}
+:label: Ex:MultivariableIntegration:ExampleArea
+
 ```{figure} Images/area.png
 ---
 width: 50%
@@ -807,7 +826,7 @@ Consider the region $D$ in $\mathbb{R}^2$ bounded by the graphs of $y=x^2$ and $
 Then we have:
 
 $$
-\operatorname{area}(D)=\iint\limits_D1\,dA=\int_0^1\int_{x^2}^{\sqrt{x}}1\,dy\,dx=\int_0^1\left(\sqrt{x}-x^2\right)\,dx=\bigg[\frac{2}{3}x\sqrt{x}-\frac{1}{3}x^3\bigg]_{x=0}^1=\frac{1}{3}.
+\operatorname{area}(D)=\iint\limits_D1\,dA=\int_0^1\int_{x^2}^{\sqrt{x}}1\,dy\,dx=\int_0^1\left(\sqrt{x}-x^2\right)\,dx=\evalLR{\frac{2}{3}x\sqrt{x}-\frac{1}{3}x^3}{x=0}{1}=\frac{1}{3}.
 $$
 
 :::
@@ -863,7 +882,7 @@ $$
 \begin{align*}
 \int_0^{\infty}\frac{\arctan(\beta x)-\arctan(\alpha x)}{x}\,dx&=\int_0^{\infty}\int_{\alpha}^{\beta}\frac{1}{1+x^2y^2}\,dy\,dx\\
 &=\int_{\alpha}^{\beta}\int_0^{\infty}\frac{1}{1+x^2y^2}\,dx\,dy\\
-&=\int_{\alpha}^{\beta}\left[\frac{\arctan(xy)}{y}\right]_{x=0}^{\infty}\,dy\\
+&=\int_{\alpha}^{\beta}\evalLR{\frac{\arctan(xy)}{y}}{x=0}{\infty}\,dy\\
 &=\frac{1}{2}\pi\int_{\alpha}^{\beta}\frac{1}{y}\,dy\\
 &=\frac{1}{2}\pi\left(\ln(\beta)-\ln(\alpha)\right).
 \end{align*}
@@ -928,7 +947,7 @@ $$
 \begin{align*}
 &\int_0^{\infty}\frac{dt}{(1+y+t^2)(1+t^2)}\\
 &{}\quad{}=\frac{1}{y}\int_0^{\infty}\left(\frac{1}{1+t^2}-\frac{1}{1+y+t^2}\right)\,dt\\
-&{}\quad{}=\frac{1}{y}\left[\arctan(t)-\frac{1}{\sqrt{1+y}}\arctan\left(\frac{t}{\sqrt{1+y}}\right)\right]_{t=0}^{\infty}\\
+&{}\quad{}=\frac{1}{y}\evalLR{\arctan(t)-\frac{1}{\sqrt{1+y}}\arctan\left(\frac{t}{\sqrt{1+y}}\right)}{t=0}{\infty}\\
 &{}\quad{}=\frac{1}{2}\pi\cdot\frac{1}{y}\left(1-\frac{1}{\sqrt{1+y}}\right).
 \end{align*}
 $$ 
@@ -947,60 +966,40 @@ Hence: $\displaystyle\int_0^{\frac{1}{2}\pi}\ln\left(1+\alpha\cos^2(x)\right)\,d
 
 :::::
 
-## Exercises
+## Graspe exercises
 
-```{exercise} 
-:label: Exc:MultivariableIntegration:DoubleIntegralsExercise1
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/4ef6a7ba-83ba-412f-a17a-8e46a5a4cdf2?id=141830
+:label: Grasple:141830
+:dropdown:
+:description: Evaluate $\displaystyle\int_0^1\int_0^1\frac{dx\,dy}{1+xy}$.
 
-a) Use the fact that (see: {numref}`Sec:Integration:Parts`)
+::::
 
-$$
-\int_0^{\infty}e^{-\alpha x}\sin(xy)\,dx=\frac{y}{\alpha^2+y^2}
-$$
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/a26b925e-d46c-4a20-8156-ead868962165?id=141831
+:label: Grasple:141831
+:dropdown:
+:description: Evaluate $\displaystyle\int_0^1\int_0^1\frac{\ln(x)}{1+xy}\,dy\,dy$, $\displaystyle\int_0^1\int_0^1\frac{\ln(xy)}{1+xy}\,dy\,dy$ and $\displaystyle\int_0^1\int_0^1\frac{\ln(x)\ln(y)}{1+xy}\,dy\,dy$.
 
-and $\displaystyle\int_0^1\sin(xy)\,dy=\frac{1-\cos(x)}{x}$ to evaluate $\displaystyle\int_0^{\infty}e^{-\alpha x}\frac{1-\cos(x)}{x}\,dx$ for $\alpha>0$.
+::::
 
-b) Find $\displaystyle\int_0^{\infty}\frac{e^{-x}(1-\cos(x))}{x}\,dx$.
-```
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/06637912-e1fa-4acc-b491-cab1703e0e11?id=134434
+:label: Grasple:134434
+:dropdown:
+:description: Evaluate $\displaystyle\int_0^{\infty}\frac{e^{-\alpha x}(1-\cos(x))}{x}\,dx$ for $\alpha>0$.
 
-:::{admonition} Solution of {numref}`Exc:MultivariableIntegration:DoubleIntegralsExercise1`
-:class: solution, dropdown
+::::
 
-a) For $\alpha>0$ we have
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/c914ee2e-9711-45f3-90e5-71279fa8a406?id=134437
+:label: Grasple:134437
+:dropdown:
+:description: Evaluate $\displaystyle\int_0^{\infty}\frac{e^{-\alpha x}-e^{-\beta x}}{x}\,dx$ for $0<\alpha<\beta$.
 
-$$
-\begin{align*}
-\int_0^{\infty}e^{-\alpha x}\frac{1-\cos(x)}{x}\,dx&=\int_0^{\infty}e^{-\alpha x}\int_0^1\sin(xy)\,dy\,dx\\
-&=\int_0^1\int_0^{\infty}e^{-\alpha x}\sin(xy)\,dx\,dy\\
-&=\int_0^1\frac{y}{\alpha^2+y^2}\,dy\\
-&=\frac{1}{2}\ln(\alpha^2+y^2)\bigg|_0^1\\
-&=\frac{1}{2}\ln(\alpha^2+1)-\ln(\alpha).
-\end{align*}
-$$ 
- 
-b) The special case $\alpha=1$ reads $\displaystyle\int_0^{\infty}\frac{e^{-x}(1-\cos(x))}{x}\,dx=\frac{1}{2}\ln(2)$.
-
-:::
-
-```{exercise} 
-:label: Exc:MultivariableIntegration:DoubleIntegralsExercise2
-
-Use the fact that $\displaystyle\frac{\partial}{\partial y}\left(\frac{e^{-xy}}{x}\right)=-e^{-xy}$ to evaluate $\displaystyle\int_0^{\infty}\frac{e^{-\alpha x}-e^{-\beta x}}{x}\,dx$ for $0<\alpha<\beta$.
-
-```
-
-:::{admonition} Solution of {numref}`Exc:MultivariableIntegration:DoubleIntegralsExercise2`
-:class: solution, dropdown
-
-Since $\displaystyle\frac{\partial}{\partial y}\left(\frac{e^{-xy}}{x}\right)=-e^{-xy}$, we obtain for $0<\alpha<\beta$:
-
-$$
-\begin{align*}
-\int_0^{\infty}\frac{e^{-\alpha x}-e^{-\beta x}}{x}\,dx&=\int_0^{\infty}\int_{\alpha}^{\beta}e^{-xy}\,dy\,dx\\
-&=\int_{\alpha}^{\beta}\int_0^{\infty}e^{-xy}\,dx\,dy\\
-&=\int_{\alpha}^{\beta}\left[-\frac{e^{-xy}}{y}\right]_{x=0}^{\infty}\,dy\\
-&=\int_{\alpha}^{\beta}\frac{1}{y}\,dy=\ln(\beta)-\ln(\alpha).
-\end{align*}
-$$
-
-:::
+::::

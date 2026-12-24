@@ -307,9 +307,9 @@ For the definite integral we then find that
 
 $$
 \begin{align*}
-\int_a^b f(g(x))g'(x)\,dx &= \Big[F(g(x))\Big]_a^b \\
+\int_a^b f(g(x))g'(x)\,dx &= \evalLR{F(g(x))}{a}{b} \\
 &= F(g(b))-F(g(a)) \\
-&= \Big[F(u)\Big]_{u=g(a)}^{u=g(b)} \\
+&= \evalLR{F(u)}{u=g(a)}{u=g(b)} \\
 &= \int_{g(a)}^{g(b)} f(u)\,du.
 \end{align*}
 $$
@@ -368,7 +368,7 @@ Inspecting the integrand we recognise $\dfrac{1}{x}$ as the derivative of $\ln(x
 If we set $u=\ln(x)$, then we have $du=\dfrac{1}{x}\,dx$. Furthermore, we have if $x=1$ then $u=\ln(1)=0$, and if $x=e$ then $u=\ln(e)=1$. Hence, we find that
 
 $$
-\int_1^e\frac{\ln(x)}{x}\,dx=\int_0^1u\,du=\frac{1}{2}u^2\Big|_0^1=\frac{1}{2}.
+\int_1^e\frac{\ln(x)}{x}\,dx=\int_0^1u\,du=\frac{1}{2}u^2\eval{0}{1}=\frac{1}{2}.
 $$
 
 {numref}`Fig:Integration:SubstitutionDefiniteIntegralExample1` illustrates the original integral on the bottom-left and the new integral on the bottom-right. Note that the area under the curve of the original integrand is equal to the area under the curve of the new integrand, which is exactly what we have proved in {prf:ref}`Thm:Integration:SubstitutionDefiniteIntegral`. The graph in the top shows the relation between the variable $x$ and the variable $u$.
@@ -393,7 +393,7 @@ $$
 \begin{align*}
 \int_{\frac{1}{4}}^1\frac{e^{\frac{1}{\sqrt{x}}}}{x\sqrt{x}}\,dx &= \int_2^1 e^u\left(-2\right)\,du \\
 &= \int_1^2 2e^u\,du \\
-&= 2e^u\Big|_1^2 \\
+&= 2e^u\eval{1}{2} \\
 &= 2(e^2-e).
 \end{align*}
 $$
@@ -468,7 +468,7 @@ $$
 \begin{align*}
 \int_{-1}^1\sqrt{1-x^2}\,dx&=\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\cos^2(t)\,dt\\
 &=\frac{1}{2}\int_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}(1+\cos(2t))\,dt\\
-&=\left[\frac{1}{2}t+\frac{1}{4}\sin(2t)\right]_{-\frac{1}{2}\pi}^{\frac{1}{2}\pi}\\
+&=\evalLR{\frac{1}{2}t+\frac{1}{4}\sin(2t)}{-\frac{1}{2}\pi}{\frac{1}{2}\pi}\\
 &=\frac{1}{2}\pi.
 \end{align*}
 $$
@@ -545,7 +545,7 @@ $$
 &\int_0^2\sqrt{4+x^2}\,dx\\
 &=4\int_0^{\frac{1}{2}\sqrt{2}}\frac{du}{(1-u^2)^2}\\
 &=\int_0^{\frac{1}{2}\sqrt{2}}\left(\frac{1}{1-u}+\frac{1}{(1-u)^2}+\frac{1}{1+u}+\frac{1}{(1+u)^2}\right)\,du\\
-&=\left[-\ln|1-u|+\frac{1}{1-u}+\ln|1+u|-\frac{1}{1+u}\right]_0^{\frac{1}{2}\sqrt{2}}\\
+&=\evalLR{-\ln|1-u|+\frac{1}{1-u}+\ln|1+u|-\frac{1}{1+u}}{0}{\frac{1}{2}\sqrt{2}}\\
 &=-\ln(1-\tfrac{1}{2}\sqrt{2})+\frac{1}{1-\frac{1}{2}\sqrt{2}}+\ln(1+\tfrac{1}{2}\sqrt{2})-\frac{1}{1+\frac{1}{2}\sqrt{2}}\\
 &=\ln\left(\frac{2+\sqrt{2}}{2-\sqrt{2}}\right)+2\sqrt{2}.
 \end{align*}
@@ -587,7 +587,7 @@ In 1668 the Scottish mathematician [James Gregory (1638-1675)](https://en.wikipe
 We conclude that
 
 $$
-\int_0^{\frac{1}{4}\pi}\frac{1}{\cos(t)}\,dt=\left[\ln\left|\tan(t)+\frac{1}{\cos(t)}\right|\right]_0^{\frac{1}{4}\pi}=\ln(1+\sqrt{2}).
+\int_0^{\frac{1}{4}\pi}\frac{1}{\cos(t)}\,dt=\evalLR{\ln\left|\tan(t)+\frac{1}{\cos(t)}\right|}{0}{\frac{1}{4}\pi}=\ln(1+\sqrt{2}).
 $$
 
 and therefore $\displaystyle\int_0^1\frac{1}{\sqrt{1+x^2}}\,dx=\ln(1+\sqrt{2})$.
@@ -668,7 +668,7 @@ $$
 \begin{align*}
 &\int_0^{\frac{1}{2}\sqrt{2}}\frac{u^2}{(1-u^2)^2}\,du\\
 &=\frac{1}{4}\int_0^{\frac{1}{2}\sqrt{2}}\left(-\frac{1}{1-u}+\frac{1}{(1-u)^2}-\frac{1}{1+u}+\frac{1}{(1+u)^2}\right)\,du\\
-&=\frac{1}{4}\left[\ln|1-u|+\frac{1}{1-u}-\ln|1+u|-\frac{1}{1+u}\right]_0^{\frac{1}{2}\sqrt{2}}\\
+&=\frac{1}{4}\evalLR{\ln|1-u|+\frac{1}{1-u}-\ln|1+u|-\frac{1}{1+u}}{0}{\frac{1}{2}\sqrt{2}}\\
 &=\frac{1}{4}\left(\ln(1-\tfrac{1}{2}\sqrt{2})+\frac{1}{1-\frac{1}{2}\sqrt{2}}-\ln(1+\tfrac{1}{2}\sqrt{2})-\frac{1}{1+\frac{1}{2}\sqrt{2}}\right)\\
 &=\frac{1}{4}\ln\left(\frac{2-\sqrt{2}}{2+\sqrt{2}}\right)+\frac{1}{2}\sqrt{2}.
 \end{align*}
