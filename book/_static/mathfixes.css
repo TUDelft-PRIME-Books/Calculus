@@ -9,3 +9,7 @@
 .compact .mtable {
     text-align: center !important;
 }
+
+.tippy-box span.katex-tag {
+    display: none;
+}
