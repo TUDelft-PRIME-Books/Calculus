@@ -191,7 +191,7 @@ where $r=|z|$ is the modulus of $z$ and $\theta=\arg(z)$ is an argument of $z$.
 
 ::::
 
-::::{prf:example} {prf:ref}`Ex:ComplexNumbers:polarex1` continued
+::::{prf:example} ({prf:ref}`Ex:ComplexNumbers:polarex1` continued)
 :label: Ex:ComplexNumbers:polarex1cont
 
 For $z=3+3i$, we obtained that
