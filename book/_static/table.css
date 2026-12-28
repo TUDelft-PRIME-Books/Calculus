@@ -18,6 +18,7 @@ table caption {
   text-align: center;
   padding: 0.3em;
   caption-side: bottom;
+  padding-inline: 1em;
 }
 
 table caption span.caption-number::after{
