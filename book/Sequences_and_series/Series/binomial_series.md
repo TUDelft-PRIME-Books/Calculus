@@ -262,10 +262,10 @@ The Fibonacci numbers appearing in the first $N$ rows of Pascal's triangle. The 
 
 The finite summations leading to a Fibonacci number can be written as $F_n=\displaystyle\sum_{k=0}^{\lfloor\frac{n-1}{2}\rfloor}\binom{n-k-1}{k}$ for $n=1,2,3,\ldots$. Here $\lfloor{\alpha}\rfloor$ denotes the greatest integer less than or equal to $\alpha$. This is equivalent to
 
+(Eq:Series:FibonacciPascal1)=
 :::{math}
-:label: Eq:Series:FibonacciPascal1
 
-F_{2n-1}=\sum_{k=0}^{n-1}\binom{2n-k-2}{k}\quad\text{and}\quad F_{2n}=\sum_{k=0}^n\binom{2n-k-1}{k}
+F_{2n-1}=\sum_{k=0}^{n-1}\binom{2n-k-2}{k}\quad\text{and}\quad F_{2n}=\sum_{k=0}^n\binom{2n-k-1}{k}\tag{A}
 
 :::
 
@@ -275,7 +275,7 @@ $$
 F_1=\displaystyle\binom{0}{0}=1\quad\text{and}\quad F_2=\displaystyle\sum_{k=0}^1\binom{1-k}{k}=\binom{1}{0}+\binom{0}{1}=1.
 $$
 
-Now we assume that Equation {eq}`Eq:Series:FibonacciPascal1` holds for a certain value of $n$. Then we have using {prf:ref}`Thm:Series:Pascal`
+Now we assume that Equation [(A)](Eq:Series:FibonacciPascal1) holds for a certain value of $n$. Then we have using {prf:ref}`Thm:Series:Pascal`
 
 $$
 \begin{align*}
@@ -301,18 +301,18 @@ F_{2n+2}&=F_{2n+1}+F_{2n} \\
 \end{align*}
 $$
 
-Note that these formulas equal those in Equation {eq}`Eq:Series:FibonacciPascal1` with $n$ replaced by $n+1$. This proves that Equation {eq}`Eq:Series:FibonacciPascal1` holds for all $n=1,2,3,\ldots$.
+Note that these formulas equal those in Equation [(A)](Eq:Series:FibonacciPascal1) with $n$ replaced by $n+1$. This proves that Equation [(A)](Eq:Series:FibonacciPascal1) holds for all $n=1,2,3,\ldots$.
 
 Using these results, we can also prove that for each $m\in\mathbb{N}$ we have
 
+(Eq:Series:FibonacciPascal2)=
 :::{math}
-:label: Eq:Series:FibonacciPascal2
 
-F_{m+2n}=\sum_{k=0}^n\binom{n}{k}F_{m+k},\quad n=1,2,3,\ldots.
+F_{m+2n}=\sum_{k=0}^n\binom{n}{k}F_{m+k},\quad n=1,2,3,\ldots.\tag{B}
 
 :::
 
-Again we use {prf:ref}`induction <Thm:Algebra:Induction>`. For $n=1$ we have: $F_{m+2}=\displaystyle\sum_{k=0}^1\binom{1}{k}F_{m+k}=F_m+F_{m+1}$ which is true. Now we assume that Equation {eq}`Eq:Series:FibonacciPascal2` holds for a certain value of $n$ and each $m\in\mathbb{N}$. Then we have
+Again we use {prf:ref}`induction <Thm:Algebra:Induction>`. For $n=1$ we have: $F_{m+2}=\displaystyle\sum_{k=0}^1\binom{1}{k}F_{m+k}=F_m+F_{m+1}$ which is true. Now we assume that Equation [(B)](Eq:Series:FibonacciPascal2) holds for a certain value of $n$ and each $m\in\mathbb{N}$. Then we have
 
 $$
 \begin{align*}
@@ -326,10 +326,10 @@ F_{m+2n+2}&=F_{m+2n}+F_{m+2n+1}\\
 \end{align*}
 $$
 
-This is the original formula with $n$ replaced by $n+1$, which proves that Equation {eq}`Eq:Series:FibonacciPascal2` holds for all $n=1,2,3,\ldots$.
+This is the original formula with $n$ replaced by $n+1$, which proves that Equation [(B)](Eq:Series:FibonacciPascal2) holds for all $n=1,2,3,\ldots$.
 :::
 
-The special case $m=0$ of Equation {eq}`Eq:Series:FibonacciPascal2` reads
+The special case $m=0$ of Equation [(B)](Eq:Series:FibonacciPascal2) reads
 
 $$
 F_{2n}=\displaystyle\sum_{k=0}^n\binom{n}{k}F_k,\quad n=1,2,3,\ldots.

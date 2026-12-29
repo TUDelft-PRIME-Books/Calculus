@@ -683,9 +683,11 @@ $$
 
 is the general solution of the second-order difference equation, with $c_1$ and $c_2$ yet to find constants.
 
-[^oeps]: Note that we use the _alternative_ initial terms here. This simplifies the calculations considerably.
+:::{local-fn-def} oeps
+Note that we use the _alternative_ initial terms here. This simplifies the calculations considerably.
+:::
 
-Now we use the initial conditions $F_0=0$ and $F_1=1$ to find that[^oeps]
+Now we use the initial conditions $F_0=0$ and $F_1=1$ to find that{local-fn}`oeps`
 
 $$
 c_1+c_2=0\quad\text{and}\quad c_1\left(\frac{1+\sqrt{5}}{2}\right)+c_2\left(\frac{1-\sqrt{5}}{2}\right)=1.

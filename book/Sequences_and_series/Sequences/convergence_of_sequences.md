@@ -248,6 +248,7 @@ Every *non-decreasing* sequence that is *bounded above* is convergent and every 
 :url: calculus/convergence_of_sequences/non-decreasing-bounded-above
 :name: Fig:Sequences:MonotonicBounded
 :class: dark-light
+:nonumber:
 
 A non-decreasing sequence that is bounded above. You can select a value of $L-\epsilon$ by dragging the point on the $y$-axis. You can check the allowed values for $N$ by dragging the point on the $n$-axis.
 :::
