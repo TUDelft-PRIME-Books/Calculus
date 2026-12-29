@@ -77,12 +77,14 @@ $$
 
 As such, we obtain
 
+:::{div} full-width
 $$
 \begin{align*}
  \sum_{n=1}^N\left\|\dfrac{\mathbf{r}(t_{n})-\mathbf{r}(t_{n-1})}{\Delta t}\right\|\Delta t&=\sum_{n=1}^N\sqrt{\left(\dfrac{r_1(t_{n})-r_1(t_{n-1})}{\Delta t}\right)^2+\left(\dfrac{r_2(t_{n})-r_2(t_{n-1})}{\Delta t}\right)^2+\left(\dfrac{r_3(t_{n})-r_3(t_{n-1})}{\Delta t}\right)^2}\Delta t\\
  &=\sum_{n=1}^N\sqrt{\left(r_1'(p_n)\right)^2+\left(r_2'(q_n)\right)^2+\left(r_3'(s_n)\right)^2}\Delta t.
 \end{align*}
 $$
+:::
 
 This expression very much resembles a Riemann sum for the function
 

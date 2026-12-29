@@ -145,10 +145,10 @@ Sometimes it is even impossible to find power series solutions. As an example we
 
 The Bessel differential equation of order $\pm\frac{1}{2}$ reads
 
+(Eq:ODE2:BesselOrderHalf)=
 :::{math}
-:label: Eq:ODE2:BesselOrderHalf
 
-x^2y''+xy'+\left(x^2-\frac{1}{4}\right)y=0,\quad x>0.
+x^2y''+xy'+\left(x^2-\frac{1}{4}\right)y=0,\quad x>0.\tag{A}
 :::
 
 There exist no solutions in the form of a power series. However, the substitution $y(x)=\dfrac{u(x)}{\sqrt{x}}$ leads to the general solution. Note that
@@ -166,7 +166,7 @@ y''(x)&=\frac{u''(x)\sqrt{x}-\dfrac{u'(x)}{2\sqrt{x}}}{x}-\frac{u'(x)2x\sqrt{x}-
 \end{align*}
 $$
 
-Substitution into Equation {eq}`Eq:ODE2:BesselOrderHalf` leads to
+Substitution into Equation [(A)](Eq:ODE2:BesselOrderHalf) leads to
 
 $$u''(x)x\sqrt{x}-u'(x)\sqrt{x}+\frac{3u(x)}{4\sqrt{x}}+u'(x)\sqrt{x}-\frac{u(x)}{2\sqrt{x}}+u(x)x\sqrt{x}-\frac{u(x)}{4\sqrt{x}}=0.
 $$
@@ -183,7 +183,7 @@ $$
 y(x)=c_1\frac{\cos(x)}{\sqrt{x}}+c_2\frac{\sin(x)}{\sqrt{x}},\quad c_1,c_2\in\mathbb{R}
 $$
 
-of the Bessel differential equation {eq}`Eq:ODE2:BesselOrderHalf`.
+of the Bessel differential equation [(A)](Eq:ODE2:BesselOrderHalf).
 
 The function $J_{1/2}(x)=\displaystyle\sqrt{\frac{2}{\pi\,x}}\sin(x)$ for $x>0$ is called the Bessel function of the first kind of order $\frac{1}{2}$ and the function $J_{-1/2}(x)=\displaystyle\sqrt{\frac{2}{\pi\,x}}\cos(x)$ for $x>0$ is called the Bessel function of the first kind of order $-\frac{1}{2}$.
 
