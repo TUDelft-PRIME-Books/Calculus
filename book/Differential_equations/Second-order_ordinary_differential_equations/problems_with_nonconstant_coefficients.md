@@ -135,10 +135,10 @@ $$
 
 Eliminating the constant terms (multiply the second equation by $y_1$ and the first one by $y_2$ and subtract), we obtain
 
+(Eq:ODE2:Abel)=
 :::{math}
-:label: Eq:ODE2:Abel
 
-y_1y_2''-y_1''y_2+p(t)(y_1y_2'-y_1y_2')=0.
+y_1y_2''-y_1''y_2+p(t)(y_1y_2'-y_1y_2')=0.\tag{A}
 :::
 
 Note that the quantity between brackets equals $W(y_1,y_2)$. Now let $W(t)=W(y_1,y_2)(t)$, then we have
@@ -156,7 +156,7 @@ W'(t)&=y_1'(t)y_2(t)+y_1(t)y_2''(t)-y_1''(t)y_2(t)-y_1'(t)y_2'(t)\\
 \end{align*}
 $$
 
-Now Equation {eq}`Eq:ODE2:Abel` implies that
+Now Equation [(A)](Eq:ODE2:Abel) implies that
 
 $$
 W'(t)+p(t)W(t)=0.

@@ -79,7 +79,7 @@ However, for $\mathbb{R}^2$-valued vector functions it is possible to plot the g
 
 ::::::{prf:example} 
 :label: Ex:Vectorfunctions:BasicCircle
-We consider the vector function $\mathbf{r}:[0,2\pi)\rightarrow\mathbf{R}^2$ given by $\mathbf{r}(t)=\begin{pmatrix} \cos(t)\\ \sin(t)\end{pmatrix}$. The component functions $r_1$ and $r_2$ of this vector function are given by
+We consider the vector function $\mathbf{r}:[0,2\pi)\rightarrow\mathbb{R}^2$ given by $\mathbf{r}(t)=\begin{pmatrix} \cos(t)\\ \sin(t)\end{pmatrix}$. The component functions $r_1$ and $r_2$ of this vector function are given by
 
 $$
  r_1(t)=\cos(t),\qquad r_2(t)=\sin(t).

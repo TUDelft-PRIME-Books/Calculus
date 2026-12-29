@@ -439,12 +439,14 @@ One of the most important results about absolute convergence is that if a series
 If a series $\displaystyle\sum a_n$ is absolutely convergent, then it is convergent.
 ::::::
 
-:::{admonition} Proof of {prf:ref}`Thm:Series:AbsoluteConvergence`
+::::{admonition} Proof of {prf:ref}`Thm:Series:AbsoluteConvergence`
 :class: tudproof, dropdown
 
-Without loss of generality, we assume that the series $\displaystyle\sum a_n$ starts at $n=1$.[^changeIndex]
+Without loss of generality, we assume that the series $\displaystyle\sum a_n$ starts at $n=1$.{local-fn}`changeIndex`
 
-[^changeIndex]: If the series $\displaystyle\sum a_n$ starts at $n=p$ with $p\ne1$, then we can change the index of summation to make the series start at $n=1$.
+:::{local-fn-def} changeIndex
+If the series $\displaystyle\sum a_n$ starts at $n=p$ with $p\ne1$, then we can change the index of summation to make the series start at $n=1$.
+:::
 
 First we define two new series $\displaystyle\sum a_n^+$ with $a_n^+=\max\{a_n,0\}$ for all $n$ and $\displaystyle\sum a_n^-$ with $a_n^-=\max\{-a_n,0\}$ for all $n$. Note that $a_n=a_n^+-a_n^-$ for all $n$ and $|a_n|=a_n^++a_n^-$ for all $n$.
 
@@ -512,7 +514,7 @@ $$
 
 This shows that $\displaystyle\sum_{n=1}^{\infty}a_n$ is convergent, which proves the theorem.
 
-:::
+::::
 
 ::::::{prf:example}
 :label: Ex:Series:AbsoluteConvergence1
