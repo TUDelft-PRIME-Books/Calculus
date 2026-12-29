@@ -11,6 +11,6 @@ sphinx-apa-references == 1.0.1
 # Our favourite Sphinx extensions in one line, replace with individual extensions if you prefer some extensions not to be included (https://github.com/TeachBooks/TeachBooks-Favourites)
 git+https://github.com/TeachBooks/TeachBooks-Favourites@v1.15.15
 
-git+https://github.com/TeachBooks/TeachBooks-KaTeX@1a6504a
+git+https://github.com/TeachBooks/TeachBooks-KaTeX@332c289
 
 git+https://github.com/TeachBooks/sphinx-persistence@f02f0dd

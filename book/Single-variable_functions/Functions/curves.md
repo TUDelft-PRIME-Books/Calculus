@@ -282,9 +282,14 @@ $$
  \frac{\left(x+1\right)^2}{4}+\frac{\left(y-5\right)^2}{9}=1.
 $$
 
-:::{todo}
+{numref}`Fig:Curves:EllipseVertices` shows this ellipse.
 
-Make a version of {numref}`Fig:CurvesR2:Ellipse3` that only shows the ellipse, and not the paramterisation (so only 1 figure).
+:::{applet}
+:url: calculus/curves_in_R%5E2/one_ellipse
+:name: Fig:Curves:EllipseVertices
+:class: dark-light
+
+The ellipse with vertices $V_1(-1,2)$ and $V_2(-1,8)$ and co-vertices $W_1(-3,5)$ and $W_2(1,5)$.
 :::
 
 ::::::
@@ -476,8 +481,14 @@ $$
  \frac{(x-2)^2}{4}-\frac{y^2}{5}=1.
 $$
 
-:::{todo} 
-Include a version of {numref}`Fig:CurvesR2:Hyperbola1` that does not show the parametrisation.
+{numref}`Fig:Curves:Hyperbola1` shows this hyperbola. 
+
+:::{applet}
+:url: calculus/curves_in_R%5E2/one_hyperbola
+:name: Fig:Curves:Hyperbola1
+:class: dark-light
+
+The hyperbola with vertices $V_1(0,0)$ and $V_2(4,0)$ and focal points $F_1(-1,0)$ and $F_2(5,0)$.
 :::
 
 ::::::
@@ -577,10 +588,6 @@ We conclude that the graph of the function $f(x)=\frac{1}{x}$ is, indeed, a hype
 :class: dark-light
 
 The graph of the function $f(x)=\frac{1}{x}$ is a hyperbola with vertices $V_1(-1,-1)$ and $V_2(1,1)$ and focal points $F_1(-\sqrt{2},-\sqrt{2})$ and $F_2(\sqrt{2},\sqrt{2})$.
-:::
-
-:::{todo}
-Remove the animation for the parametrisation from {numref}`Fig:Curves:Hyperbola1OverX`.
 :::
 
 ::::::
