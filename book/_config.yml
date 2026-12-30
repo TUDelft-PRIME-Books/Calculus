@@ -66,7 +66,7 @@ sphinx:
         "\\sRight": "]"
         "\\ssRight": "]"
         "\\rightB": "\\mathchoice{\\dRight}{\\iRight}{\\sRight}{\\ssRight}"
-        "\\evalR": "\\rightB\\,{\\vphantom{\\int}}_{#1}^{#2}"
+        "\\evalR": "\\rightB{\\vphantom{\\int}}_{#1}^{#2}"
         "\\evalLR": "\\leftB #1 \\evalR{#2}{#3}"
     teachbooks_questions:
       feedbacks:
