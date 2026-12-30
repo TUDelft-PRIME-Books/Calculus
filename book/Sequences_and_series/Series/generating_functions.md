@@ -210,7 +210,7 @@ $$
 
 For instance, this implies that $\displaystyle\sum_{n=2}^{\infty}\frac{n(n-1)H_n}{2^n}=\frac{1}{4}\cdot\frac{3-2\ln(\frac{1}{2})}{(\frac{1}{2})^3}=6+4\ln(2)$.
 
-## A generating function for the Fibonacci numbers
+## The Fibonacci numbers
 
 Earlier we have seen that the sequence of {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>` 
 
@@ -292,7 +292,7 @@ Since $\sqrt{2}-1\approx0.414$ this leads to the remarkable result that $\displa
 
 ---
 M[-\frac{1}{3}] What is the value of $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n$?
-= Note that $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$. Substitution of $1-\sqrt{2}\approx-0.414$ we obtain that $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n=\frac{1-\sqrt{2}}{1-(1-\sqrt{2})-(1-\sqrt{2})^2}=-\frac{1}{3}$.
+= Note that $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$. Substitution of $1-\sqrt{2}\approx-0.414$ leads to $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n=\frac{1-\sqrt{2}}{1-(1-\sqrt{2})-(1-\sqrt{2})^2}=-\frac{1}{3}$.
 > Use the generating function $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$.
 ---
 :::

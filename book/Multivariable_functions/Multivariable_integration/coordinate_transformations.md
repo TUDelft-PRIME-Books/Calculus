@@ -929,10 +929,118 @@ $$
 
 ::::{grasple}
 :iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/1dd62390-6f63-4dcc-a48f-7daf3447c423?id=60206
+:label: Grasple:60206
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/2bd3499c-9779-4f83-bf35-a012bc28dd73?id=60209
+:label: Grasple:60209
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8a86f9cb-5df4-443f-8bc5-1a0342acd9be?id=60239
+:label: Grasple:60239
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/645ebff1-cf7e-4d4d-bfe2-b10902d1fb08?id=103806
+:label: Grasple:103806
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/318f5217-4844-4d8b-8785-b94be2a85d8a?id=103807
+:label: Grasple:103807
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/ddce908c-9b8a-412f-aaea-70c9c325b83a?id=60207
+:label: Grasple:60207
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7a922c1f-6b9f-484a-b893-07dd8ecc9a24?id=103811
+:label: Grasple:103811
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/0a329192-74f6-48f8-844b-a6007cf993c3?id=60211
+:label: Grasple:60211
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/be052670-800c-43b8-915d-3f0da019ba60?id=60210
+:label: Grasple:60210
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/adccd825-8f51-44f0-8e9d-c071e37799b4?id=60195
+:label: Grasple:60195
+:dropdown:
+:description: Find the area of the region enclosed by the curve.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/f70df00f-5663-44f6-8de7-e448c7f7829c?id=60212
+:label: Grasple:60212
+:dropdown:
+:description: Find the area of the region enclosed by the curve.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/985d4f5d-c622-4a19-8952-9b5e9c8fc823?id=109619
+:label: Grasple:109619
+:dropdown:
+:description: Find the centroid of the region.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/63ee56c2-688f-4ad6-a939-e0391911e402?id=132858
 :label: Grasple:132858
 :dropdown:
-:description: Find the area.
+:description: Find the area of the region $D$.
 
 ::::
 
@@ -941,6 +1049,6 @@ $$
 :url: https://embed.grasple.com/exercises/0e534a23-18d1-40df-a727-2f91bc4dde5c?id=132861
 :label: Grasple:132861
 :dropdown:
-:description: Find the area.
+:description: Find the area of the region $D$.
 
 ::::

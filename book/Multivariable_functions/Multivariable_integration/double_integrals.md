@@ -16,7 +16,7 @@ In this section we cover:
 
 In {numref}`Chapter:Integration` we introduced single integrals by considering the *area* between the $x$-axis and the graph of a positive function. See {prf:ref}`Def:Integration:DefiniteIntegral`.
 
-In this chapter we start by considering the *volume* between a rectangular domain in the $xy$-plane and the graph of a positive function.
+In this chapter we start by considering the *volume* between a rectangular domain in the $xy$-plane and the graph of a positive function of the two variables $x$ and $y$.
 
 ## Volumes
 
@@ -89,10 +89,13 @@ align: center
 The limit of a double Riemann sum.
 ```
 
+In order to be able to evaluate double integrals, we consider *Fubini's theorem*, which interprets a double integrals in terms of two *iterated integrals*.
+
 ## Fubini's theorem
 
 :::::{prf:theorem}
 :label: Thm:MultivariableIntegration:Fubini
+
 If $f$ is continuous on the rectangle
 
 $$
@@ -110,7 +113,11 @@ More generally, this is true if we assume that $f$ is bounded on $R$, $f$ is dis
 
 :::{note}
 We will not prove this theorem. However, compare with {prf:ref}`Thm:Series:SummationIntegration`.
+
+The integrals $\displaystyle\int_a^b\int_c^df(x,y)\,dy\,dx$ and $\displaystyle\int_c^d\int_a^bf(x,y)\,dx\,dy$ are called **iterated integrals**.
 :::
+
+Let us consider an example.
 
 :::::{prf:example}
 :label: Ex:MultivariableIntegration:FubiniExample1
@@ -143,6 +150,8 @@ $$
 
 :::::
 
+In the above example the order of integration is quite similar. This is not always true. Sometimes one order is much easier to apply than the other as we will see in the following example.
+
 :::::{prf:example}
 :label: Ex:MultivariableIntegration:FubiniExample2
 
@@ -169,7 +178,7 @@ $$
 \end{align*}
 $$
  
-Hence we have:
+Hence, we have:
 
 $$
 \begin{align*}
@@ -360,7 +369,7 @@ $$
 \end{align*}
 $$
 
-## Double integrals over general regions
+## General regions
 
 Suppose that $D$ is a bounded region, which can be enclosed in a rectangular region $R$:
 
@@ -826,7 +835,13 @@ Consider the region $D$ in $\mathbb{R}^2$ bounded by the graphs of $y=x^2$ and $
 Then we have:
 
 $$
-\operatorname{area}(D)=\iint\limits_D1\,dA=\int_0^1\int_{x^2}^{\sqrt{x}}1\,dy\,dx=\int_0^1\left(\sqrt{x}-x^2\right)\,dx=\evalLR{\frac{2}{3}x\sqrt{x}-\frac{1}{3}x^3}{x=0}{1}=\frac{1}{3}.
+\begin{align*}
+\operatorname{area}(D)&=\iint\limits_D1\,dA\\
+&=\int_0^1\int_{x^2}^{\sqrt{x}}1\,dy\,dx\\
+&=\int_0^1\left(\sqrt{x}-x^2\right)\,dx\\
+&=\evalLR{\frac{2}{3}x\sqrt{x}-\frac{1}{3}x^3}{x=0}{1}\\
+&=\frac{1}{3}.
+\end{align*}
 $$
 
 :::
@@ -968,6 +983,113 @@ Hence: $\displaystyle\int_0^{\frac{1}{2}\pi}\ln\left(1+\alpha\cos^2(x)\right)\,d
 
 ## Graspe exercises
 
+### Iterated integrals
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/9dc993c7-c225-4855-a833-677cb64c07a0?id=58401
+:label: Grasple:58401
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/14c2e067-2c80-4483-9d23-c129bd8a7c1f?id=58400
+:label: Grasple:58400
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/1eea5174-0380-4824-a7aa-d79a91c087b1?id=58399
+:label: Grasple:58399
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/2b4f09de-d54b-4dc9-86d5-c8e59cdbdf00?id=58389
+:label: Grasple:58389
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+### Fubini's theorem
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/62a6c353-37d1-4275-9f9c-0fcc18025aae?id=78056
+:label: Grasple:78056
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/62a6c353-37d1-4275-9f9c-0fcc18025aae?id=78056
+:label: Grasple:78056
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/bcb6f9f9-3c7b-4b0e-9907-0aad76cefae4?id=78050
+:label: Grasple:78050
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/302aea4d-de1b-44d8-8967-b2ccb3aaa5b5?id=78051
+:label: Grasple:78051
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/18fd8d4d-6cc3-4a56-ab38-3741cd125799?id=78053
+:label: Grasple:78053
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7c39e964-afb4-46f2-80b2-8b54d13e364e?id=58382
+:label: Grasple:58382
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+### Average value
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8c7dd3c9-a02c-4522-8390-78ed0240deae?id=66821
+:label: Grasple:66821
+:dropdown:
+:description: Find the average of $f$ over the region $D$.
+
+::::
+
+### The Riemann zeta function
+
 ::::{grasple}
 :iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/4ef6a7ba-83ba-412f-a17a-8e46a5a4cdf2?id=141830
@@ -983,6 +1105,145 @@ Hence: $\displaystyle\int_0^{\frac{1}{2}\pi}\ln\left(1+\alpha\cos^2(x)\right)\,d
 :label: Grasple:141831
 :dropdown:
 :description: Evaluate $\displaystyle\int_0^1\int_0^1\frac{\ln(x)}{1+xy}\,dy\,dy$, $\displaystyle\int_0^1\int_0^1\frac{\ln(xy)}{1+xy}\,dy\,dy$ and $\displaystyle\int_0^1\int_0^1\frac{\ln(x)\ln(y)}{1+xy}\,dy\,dy$.
+
+::::
+
+### General regions
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/25c1de3a-1956-4d49-8997-2239aa4513f2?id=78054
+:label: Grasple:78054
+:dropdown:
+:description: Determine whether the region is $x$-simple, $y$-simple, both or neither.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/e5925f18-d8b6-404b-a3ff-6fcd9e7be880?id=116633
+:label: Grasple:116633
+:dropdown:
+:description: Describe the region as an $x$-simple region.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/bfd913a3-0e3d-44e4-acd5-213089d42867?id=60072
+:label: Grasple:60072
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/109c5b7b-2f27-4935-8b64-1a8991ee8125?id=60073
+:label: Grasple:60073
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/3841de0c-8310-42b2-9781-897b6fce7e9f?id=60117
+:label: Grasple:60117
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/14e208a9-d1a1-43a9-969a-33afcfbb8748?id=108995
+:label: Grasple:108995
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/7dc0ccd5-6658-4a2a-894f-204cf9e89ba5?id=108998
+:label: Grasple:108998
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/d8ea86b2-4fea-41f1-9b63-1db1e33fffc2?id=103802
+:label: Grasple:103802
+:dropdown:
+:description: Evaluate the double integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/cb5c8660-910a-4c38-8b5d-3ddc2ce87d69?id=58614
+:label: Grasple:58614
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/e88a6d61-ae18-4488-8096-93b92fa28960?id=60071
+:label: Grasple:60071
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/bdf6cf95-987e-49b8-b1fc-5d97866d5ae4?id=60074
+:label: Grasple:60074
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/f46ab300-a919-4224-bc85-f23d277992d3?id=60114
+:label: Grasple:60114
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/dbcb2334-b54b-4022-9d2d-7f839396921c?id=103804
+:label: Grasple:103804
+:dropdown:
+:description: Change the order of integration.
+
+::::
+
+### Applications
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/3bd499db-3354-48d5-a13c-2222e3fb0ca9?id=66835
+:label: Grasple:66835
+:dropdown:
+:description: Find the area of the region $D$.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/98e7283a-b4cb-43d2-a7dd-4e5327666633?id=66836
+:label: Grasple:66836
+:dropdown:
+:description: Find the area of the region $D$.
 
 ::::
 
