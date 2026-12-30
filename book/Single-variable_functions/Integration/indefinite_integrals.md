@@ -6,7 +6,7 @@
 
 In {numref}`Chapter:Differentiation` we saw the concept of the derivative of a function. It turns out that there is a reverse operation, called *integration*, which allows us to find a function if we know its derivative. In this section we introduce the concepts of *antiderivatives* and *indefinite integrals* as the inverse operation of differentiation.
 
-Although the definition of an *indefinite integral* turns out to be very different from the definition of a *definite integral* (see: {numref}`Sec:Integration:DefiniteIntegrals`), the two concepts are closely related as we will see in {numref}`Sec:Integration:FundamentalTheorem`.
+Although the definition of an *indefinite integral* turns out to be very different from the definition of a *definite integral* (see {numref}`Sec:Integration:DefiniteIntegrals`), the two concepts are closely related as we will see in {numref}`Sec:Integration:FundamentalTheorem`.
 
 ## Antiderivatives
 
