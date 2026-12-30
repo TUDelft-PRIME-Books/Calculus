@@ -443,7 +443,7 @@ $$
 \end{align*}
 $$
 
-where $m=\displaystyle\iiint\limits_E\rho(x,y,z)\,dV$ denotes the (total) mass of  $E$.
+where $m=\displaystyle\iiint\limits_E\rho(x,y,z)\,dV$ denotes the (total) mass of $E$.
 
 If the mass density function $\rho(x,y,z)$ is constant, then the centre of mass is called the **centroid** of the solid $E$.
 
@@ -477,3 +477,122 @@ $$
 $$
 
 :::::
+
+## Grasple exercises
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/221c9d4d-7d38-4ab8-acf2-314c5b49739e?id=125512
+:label: Grasple:125512
+:dropdown:
+:description: What is the geometric shape of the region?
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/72373ec8-87d3-43d1-9550-41caa3147258?id=125513
+:label: Grasple:125513
+:dropdown:
+:description: What is the geometric shape of the region?
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/04a04bae-68b7-4f64-a700-fa2aff66203b?id=103847
+:label: Grasple:103847
+:dropdown:
+:description: Which orders of integration are possible?
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/003d0b30-8a35-4e1a-bc13-4cd2eedeac71?id=103853
+:label: Grasple:103853
+:dropdown:
+:description: Which order of integration do you choose?
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/88604a02-fa0f-481c-930b-8995802c776f?id=60311
+:label: Grasple:60311
+:dropdown:
+:description: Find the volume of the solid.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/95bb90e1-678f-489b-9700-69c5cf8183da?id=60487
+:label: Grasple:60487
+:dropdown:
+:description: Evaluate the triple integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/dfefa5e9-a4b3-4b98-88dd-6a82fecd4afb?id=60256
+:label: Grasple:60256
+:dropdown:
+:description: Evaluate the triple integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/16920579-5dfa-419e-b755-cc4fb424f53c?id=60254
+:label: Grasple:60254
+:dropdown:
+:description: Evaluate the triple integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/258cf2d3-9e35-4864-b13f-1bf30ca30d24?id=66798
+:label: Grasple:66798
+:dropdown:
+:description: Evaluate the triple integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/414984f2-71b4-4a0d-b8c9-4ae8f3ae4e31?id=103845
+:label: Grasple:103845
+:dropdown:
+:description: Evaluate the iterated integral.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/8121ed45-a58a-4419-b04e-e779e45499c0?id=78060
+:label: Grasple:78060
+:dropdown:
+:description: Find the total mass and the $x$-coordinate of the centre of mass.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/cb95d2e3-5581-4c8f-bf66-6d7d75f90aef?id=121901
+:label: Grasple:121901
+:dropdown:
+:description: Find the total mass and the $x$-coordinate of the centre of mass.
+
+::::
+
+::::{grasple}
+:iframeclass: dark-light
+:url: https://embed.grasple.com/exercises/cca5dd1f-b169-4280-946b-2b8622782ad9?id=78059
+:label: Grasple:78059
+:dropdown:
+:description: Find the total charge within the solid.
+
+::::
