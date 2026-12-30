@@ -13,3 +13,8 @@
 .tippy-box span.katex-tag {
     display: none;
 }
+
+.evalbr {
+  display: inline-block;
+  transform: scaleY(0.92);
+}
