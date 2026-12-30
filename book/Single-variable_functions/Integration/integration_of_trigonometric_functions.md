@@ -120,10 +120,10 @@ $$
 \int\frac{dx}{\sin(x)}=-\ln\left|\frac{1+\cos(x)}{\sin(x)}\right|+C=\ln\left|\frac{1-\cos(x)}{\sin(x)}\right|+C.
 $$
 
-The final equality is left as an exercise (see: {numref}`Grasple:134477`).
+The final equality is left as an exercise (see {numref}`Grasple:134477`).
 :::
 
-As you may notice, the definite integral of a reciprocal of the (co)sine has several different forms. We want to stress that each of these forms are mathematically correct and that they are all equivalent. See also {numref}`Grasple:134471`. Using the tangent half-angle substitution in {numref}`sec:Integration:HalfAngle` we will derive yet other forms for these integrals.
+As you may notice, the indefinite integral of a reciprocal of the (co)sine has several different forms. We want to stress that each of these forms are mathematically correct and that they are all equivalent. See also {numref}`Grasple:134471`. Using the tangent half-angle substitution in {numref}`sec:Integration:HalfAngle` we will derive yet other forms for these integrals.
 
 ## Products of trigonometric functions
 
@@ -188,7 +188,36 @@ $$
 
 ::::::
 
-If both powers are even, it is more difficult. We may use the half-angle formulas (see: {prf:ref}`Thm:Trigonometry:HalfAngleFormulas`) and sometimes $\sin(x)\cos(x)=\frac{1}{2}\sin(2x)$ might help.
+::::{question}
+:type: multiple-choice
+:variant: single-select
+:admonition:
+:class: question
+:showanswer:
+:columns: 1 1 1 1
+
+Consider $\displaystyle\int\sin^2(x)\cos^3(x)\,dx$.
+
+Which of the following is a correct rewriting of this integral?
+---
+[ ] $\displaystyle-\int u^3\left(1-u^2\right)\,du$ with $u=\cos(x)$
+
+> For $u=\cos(x)$ you need a factor $\sin(x)$ for $du=-\sin(x)\,dx$. After using $\sin^2(x)=1-u^2$, there is none left.
+
+[x] $\displaystyle\int u^2\left(1-u^2\right)\,du$ with $u=\sin(x)$
+
+> Correct. One factor $\cos(x)$ goes into $du=\cos(x)\,dx$, and the remaining $\cos^2(x)$ equals $1-u^2$.
+[ ] $\displaystyle\int u^2\left(1-u^2\right)^{3/2}\,du$ with $u=\sin(x)$
+
+> Not all of $\cos^3(x)$ should be rewritten in terms of $u$: one factor $\cos(x)$ is part of $du$.
+
+[ ] $\displaystyle\int u^2\left(1+u^2\right)\,du$ with $u=\sin(x)$
+
+> Check the Pythagorean identity: $\cos^2(x)=1-\sin^2(x)$.
+---
+::::
+
+If both powers are even, it is more difficult. We may use the half-angle formulas (see {prf:ref}`Thm:Trigonometry:HalfAngleFormulas`) and sometimes $\sin(x)\cos(x)=\frac{1}{2}\sin(2x)$ might help.
 
 ::::::{prf:Example}
 :label: Ex:Integration:TrigFunctionsPowerEvenSinOddCos2
@@ -207,7 +236,7 @@ $$
 Now we might use $\sin^2(2x)=\frac{1}{2}(1-\cos(4x))$ to obtain
 
 $$
-\int\sin^2(2x)\,dx=\frac{1}{2}\int(1-\cos(4x))\,dx=\frac{1}{2}x-\frac{1}{8}\sin(2x)+C_1.
+\int\sin^2(2x)\,dx=\frac{1}{2}\int(1-\cos(4x))\,dx=\frac{1}{2}x-\frac{1}{8}\sin(4x)+C_1.
 $$
 
 Using the substitution $u=\sin(2x)$ we find that
@@ -223,7 +252,7 @@ $$
 Finally, we conclude that
 
 $$
-\int\sin^2(x)\cos^4(x)\,dx=\frac{1}{16}x-\frac{1}{64}\sin(2x)+\frac{1}{48}\sin^3(2x)+C.
+\int\sin^2(x)\cos^4(x)\,dx=\frac{1}{16}x-\frac{1}{64}\sin(4x)+\frac{1}{48}\sin^3(2x)+C.
 $$
 
 ::::::
@@ -329,7 +358,7 @@ $$
 $$
 ::::::
 
-For integrals of the form $\displaystyle\int\sin(ax)\cos(bx)\,dx$, $\displaystyle\int\cos(ax)\cos(bx)\,dx$ and $\displaystyle\int\sin(ax)\sin(bx)\,dx$ we use the product formulas (see: {prf:ref}`Thm:Trigonometry:ProductFormulas`) to find
+For integrals of the form $\displaystyle\int\sin(ax)\cos(bx)\,dx$, $\displaystyle\int\cos(ax)\cos(bx)\,dx$ and $\displaystyle\int\sin(ax)\sin(bx)\,dx$ we use the product formulas (see {prf:ref}`Thm:Trigonometry:ProductFormulas`) to find
 
 $$
 \int\sin(ax)\cos(bx)\,dx=\frac{1}{2}\int(\sin((a-b)x)+\sin(a+b)x)\,dx,
@@ -342,7 +371,7 @@ $$
 and
 
 $$
-\int\sin(ax)\sin(bx)=\frac{1}{2}\int(\cos((a-b)x)-\cos((a+b)x))\,dx.
+\int\sin(ax)\sin(bx)\,dx=\frac{1}{2}\int(\cos((a-b)x)-\cos((a+b)x))\,dx.
 $$
 
 ::::::{prf:Example}
@@ -386,7 +415,7 @@ $$
 
 ## Powers of sine and cosine
 
-For the square of the sine or the cosine we can use the half-angle formulas (see: {prf:ref}`Thm:Trigonometry:HalfAngleFormulas`):
+For the square of the sine or the cosine we can use the half-angle formulas (see {prf:ref}`Thm:Trigonometry:HalfAngleFormulas`):
 
 $$
 \int\sin^2(x)\,dx=\frac{1}{2}\int(1-\cos(2x))\,dx=\frac{1}{2}x-\frac{1}{4}\sin(2x)+C
@@ -400,7 +429,7 @@ $$
 
 Now we consider higher powers of the sine and the cosine.
 
-For odd powers we use the same method as in the previous subsection. In fact, we deal with special cases of $\displaystyle\sin^m(x)\cos^n(x)\,dx$ with either $m=0$ or $n=0$. For $k\in\{1,2,3,\ldots\}$ we obtain
+For odd powers we use the same method as in the previous subsection. In fact, we deal with special cases of $\displaystyle\int\sin^m(x)\cos^n(x)\,dx$ with either $m=0$ or $n=0$. For $k\in\{1,2,3,\ldots\}$ we obtain
 
 $$
 \begin{align*}
@@ -447,7 +476,7 @@ $$
 $$
 ::::::
 
-For even powers we use the half-angle formulas (see: {prf:ref}`Thm:Trigonometry:HalfAngleFormulas`), similar as for the square of the sine and the cosine:
+For even powers we use the half-angle formulas (see {prf:ref}`Thm:Trigonometry:HalfAngleFormulas`), similar as for the square of the sine and the cosine:
 
 ::::::{prf:Example}
 :label: Ex:Integration:TrigFunctionsPowerEvenSin
@@ -545,7 +574,7 @@ $$
 
 with $C=\dfrac{4}{5}C_3$. Compare with the result of {prf:ref}`Ex:Integration:TrigFunctionsPowerOddSin`. Using $\sin^2(x)=1-\cos^2(x)$ one can show that both forms are identical.
 
-In {numref}`Grasple:134604` we will deduce a similar reduction formula for $\displaystyle\int\cos^n(x)\,dx$.
+In {numref}`Grasple:133604` we will deduce a similar reduction formula for $\displaystyle\int\cos^n(x)\,dx$.
 
 ## Powers of tangent
 
@@ -793,7 +822,7 @@ $$
 $$
 ::::::
 
-In {prf:ref}`Ex:Integration:SubstitutionDefiniteIntegralTrigSubstitutionExample2` we obtained that
+In {prf:ref}`Ex:Integration:SubstitutionDefiniteIntegralTrigSubstitutionExample3` we obtained that
 
 $$
 \int_0^{\frac{1}{4}\pi}\frac{1}{\cos(t)}\,dt=\ln(1+\sqrt{2}).
@@ -832,7 +861,7 @@ I&=\int_0^{\frac{1}{2}\pi}\frac{\sin(x)}{\sin(x)+\cos(x)}\,dx\\
 \end{align*}
 $$
 
-Now we use (see: {prf:ref}`Thm:Trigonometry:ComplementaryAngles`)
+Now we use (see {prf:ref}`Thm:Trigonometry:ComplementaryAngles`)
 
 $$
 \sin(\tfrac{1}{2}\pi-x)=\cos(x)\quad\text{and}\quad\cos(\tfrac{1}{2}\pi-x)=\sin(x)
@@ -852,15 +881,41 @@ $$
 
 which leads to
 
-$$
+:::{math}
+:label: Eq:Integration:Symmetry
 2I=\int_0^{\frac{1}{2}\pi}\frac{\sin(x)+\cos(x)}{\sin(x)+\cos(x)}\,dx=\int_0^{\frac{1}{2}\pi}1\,dx=\frac{1}{2}\pi.
-$$
+:::
 
 We conclude that 
 
 $$
 I=\displaystyle\int_0^{\frac{1}{2}\pi}\frac{\sin(x)}{\sin(x)+\cos(x)}\,dx=\frac{1}{4}\pi=\int_0^{\frac{1}{2}\pi}\frac{\cos(x)}{\sin(x)+\cos(x)}\,dx.
 $$
+
+Note that Equation {eq}`Eq:Integration:Symmetry` gives that the integral given by $I$ is half of the area of the rectangle $[0,\frac12]\times[0,1]$. {numref}`Fig:Integration:Symmetry` visualises this.
+
+:::{applet}
+:url: calculus/integration_of_trigonometric_functions/using_symmetry
+:name: Fig:Integration:Symmetry
+:class: dark-light
+
+The graph of the function $\dfrac{\sin^a(x)}{\sin^a(x)+\cos^a(x)}$, with initially $a=1$, shown inside the rectangle $[0,\frac12]\times[0,1]$. Use the slider to change the value of $a$. Use the switch to change to the function $\dfrac{\cos^a(x)}{\sin^a(x)+\cos^a(x)}$.
+:::
+
+In fact, any integral of the form
+
+$$
+\int_0^{\frac{1}{2}\pi}\frac{\sin^a(x)}{\sin^a(x)+\cos^a(x)}\,dx
+$$
+
+or of the form
+
+$$
+\int_0^{\frac{1}{2}\pi}\frac{\cos^a(x)}{\sin^a(x)+\cos^a(x)}\,dx
+$$
+
+
+with $a\geq0$ is equal to half of the area of the rectangle $[0,\frac12]\times[0,1]$. You can investigate this yourself in {numref}`Fig:Integration:Symmetry` and {numref}`Grasple:132747`.
 
 ::::::
 
@@ -1022,7 +1077,7 @@ $$
 ::::{grasple}
 :iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/e032d14c-df4c-4572-a8ae-d909827a0e71?id=133604
-:label: Grasple:134604
+:label: Grasple:133604
 :dropdown:
 :description: Find a reduction formula for $\displaystyle\int\cos^n(x)\,dx$.
 
