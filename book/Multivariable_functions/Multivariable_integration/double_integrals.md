@@ -859,7 +859,7 @@ Sometimes single integrals are easier to evaluate by first converting them into 
 :::::{prf:example} The Dirichlet integral
 :label: Ex:MultivariableIntegration:DirichletIntegral
 
-Using the Feynman technique (see: {numref}`Sec:Integration:Feynman`) we have already shown that $\displaystyle\int_0^{\infty}\frac{\sin(x)}{x}\,dx=\frac{1}{2}\pi$. This can also be done through double integrals as follows: note that $\displaystyle\frac{\sin(x)}{x}=\int_0^1\cos(xy)\,dy$ for $x>0$. Then we have using (see: {numref}`Sec:Integration:Parts`)
+Using the Feynman technique (see {numref}`Sec:Integration:Feynman`) we have already shown that $\displaystyle\int_0^{\infty}\frac{\sin(x)}{x}\,dx=\frac{1}{2}\pi$. This can also be done through double integrals as follows: note that $\displaystyle\frac{\sin(x)}{x}=\int_0^1\cos(xy)\,dy$ for $x>0$. Then we have using (see {numref}`Sec:Integration:Parts`)
 
 $$
 \int_0^{\infty}e^{-\alpha x}\cos(xy)\,dx=\frac{\alpha}{\alpha^2+y^2}

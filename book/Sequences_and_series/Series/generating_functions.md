@@ -136,7 +136,7 @@ $$
 \displaystyle\sum_{n=1}^{\infty}\frac{H_n}{n^2}=2\sum_{k=1}^{\infty}\frac{1}{k^3}=2\zeta(3).
 $$
 
-Here $\zeta(s)$ denotes the *Riemann zeta function* (see: {numref}`Sec:Series:RiemannZetaFunction`), named after the German mathematician [Georg Friedrich Bernhard Riemann (1826-1866)](https://en.wikipedia.org/wiki/Bernhard_Riemann). The value of $\zeta(3)\approx1.20206$ is also known as *Apéry's constant*, named after the Greek-French mathematician [Roger Apéry (1916-1994)](https://en.wikipedia.org/wiki/Roger_Ap%C3%A9ry), who proved its irrationality.
+Here $\zeta(s)$ denotes the *Riemann zeta function* (see {numref}`Sec:Series:RiemannZetaFunction`), named after the German mathematician [Georg Friedrich Bernhard Riemann (1826-1866)](https://en.wikipedia.org/wiki/Bernhard_Riemann). The value of $\zeta(3)\approx1.20206$ is also known as *Apéry's constant*, named after the Greek-French mathematician [Roger Apéry (1916-1994)](https://en.wikipedia.org/wiki/Roger_Ap%C3%A9ry), who proved its irrationality.
 
 The harmonic numbers satisfy the recurrence relation $H_1=1$ and 
 
