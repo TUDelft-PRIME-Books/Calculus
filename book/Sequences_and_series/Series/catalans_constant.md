@@ -253,7 +253,7 @@ $$
 
 Furthermore, the definition of Catalan's constant implies that $\beta(2)=G$.
 
-Finally, the value of $\beta(3)$ can be obtained from the Fourier sine series of the function $x(\pi-x)$ for $0\leq x\leq\pi$ (see: {numref}`Grasple:133624`):
+Finally, the value of $\beta(3)$ can be obtained from the Fourier sine series of the function $x(\pi-x)$ for $0\leq x\leq\pi$ (see {numref}`Grasple:133624`):
 
 $$
 x(\pi-x)=\frac{4}{\pi}\sum_{n=1}^{\infty}\frac{1-(-1)^n}{n^3}\sin(nx)=\frac{8}{\pi}\sum_{k=0}^{\infty}\frac{\sin(2k+1)x}{(2k+1)^3}.
