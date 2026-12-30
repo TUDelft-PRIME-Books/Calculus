@@ -72,20 +72,25 @@ $$
 
 Note that
 
-$$
+:::{math}
+:label: Eq:GeneratingFunctions:BeforeChange
+
 \sum_{n=1}^{\infty}\frac{H_n}{n^2}=\sum_{n=1}^{\infty}\frac{1}{n^2}\sum_{k=1}^n\frac{1}{k}=\sum_{n=1}^{\infty}\sum_{k=1}^n\frac{1}{kn^2}.
-$$
-
-:::{figure} Images/change_of_order.png
-:width: 50%
-:name: Fig:Series:ChangeOfOrder
-:align: center
-
-$\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n=\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$.
-
 :::
 
-Now we change the order of summation to obtain, using the shift $n\to n+k$,
+Before we continue, we visualised which pairs $(n,k)$ are used in Equation {eq}`Eq:GeneratingFunctions:BeforeChange` in {numref}`Fig:GeneratingFunctions:ChangeOrderOfSummation`. For every integer $n\in[1,\infty)$ we must take all pairs $(n,k)$ with integer $k\in[1,n]$, which is represented by the vertical lines.
+
+Changing the order of summation here means that we want an inner sum that runs over all allowed integer values of $n$ for a given integer $k$ and an outer sum that runs over all allowed integer values for $k$ _without_ changing the indicated pairs in {numref}`Fig:GeneratingFunctions:ChangeOrderOfSummation`. From the figure we see that the allowed values for $k$ are all integers in $[1,\infty)$ and for a given $k$ the summation over $n$ runs over integers in $[k,\infty)$. Use the switch in the image to see this order visualised by horizontal lines.
+
+:::{applet}
+:url: calculus/generating_functions/change_order_of_summation
+:name: Fig:GeneratingFunctions:ChangeOrderOfSummation
+:class: dark-light
+
+The pairs $(n,k)$ that are used in Equation {eq}`Eq:GeneratingFunctions:BeforeChange`. The vertical lines represent the order of summation $\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n$. Use the switch to change the order of summation to $\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$ and to change the vertical lines to the corresponding horizontal lines.
+:::
+
+Now we change the order of summation to obtain in Equation {eq}`Eq:GeneratingFunctions:BeforeChange`, in combination with using the shift $n\to n+k$,
 
 $$
 \begin{align*}
@@ -210,7 +215,7 @@ $$
 
 For instance, this implies that $\displaystyle\sum_{n=2}^{\infty}\frac{n(n-1)H_n}{2^n}=\frac{1}{4}\cdot\frac{3-2\ln(\frac{1}{2})}{(\frac{1}{2})^3}=6+4\ln(2)$.
 
-## A generating function for the Fibonacci numbers
+## The Fibonacci numbers
 
 Earlier we have seen that the sequence of {prf:ref}`Fibonacci numbers <Def:Sequences:FibonacciSequence>` 
 
@@ -292,7 +297,7 @@ Since $\sqrt{2}-1\approx0.414$ this leads to the remarkable result that $\displa
 
 ---
 M[-\frac{1}{3}] What is the value of $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n$?
-= Note that $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$. Substitution of $1-\sqrt{2}\approx-0.414$ we obtain that $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n=\frac{1-\sqrt{2}}{1-(1-\sqrt{2})-(1-\sqrt{2})^2}=-\frac{1}{3}$.
+= Note that $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$. Substitution of $1-\sqrt{2}\approx-0.414$ leads to $\displaystyle\sum_{n=1}^{\infty}(1-\sqrt{2})^nF_n=\frac{1-\sqrt{2}}{1-(1-\sqrt{2})-(1-\sqrt{2})^2}=-\frac{1}{3}$.
 > Use the generating function $\displaystyle\sum_{n=1}^{\infty}F_nx^n=f(x)=\frac{x}{1-x-x^2}$ for $|x|<\varphi$.
 ---
 :::

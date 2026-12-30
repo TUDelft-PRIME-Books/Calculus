@@ -9,6 +9,14 @@ In this section we cover:
 - Coordinate transformations in $\mathbb{R}^n$
   - Link with substitution rule for single variable integrals
 
+## Introduction
+
+In {numref}`Sec:MultivariableIntegration:DoubleIntegrals` we introduced double integrals and in {numref}`Sec:MultivariableIntegration:TripeIntegrals` we generalised these to triple integrals. We can generalise these to multivariable integrals with more than three variables. 
+
+We have seen that even for triple integrals a geometric interpretation is no longer possible. However, if the function is positive, this could be seen as a mass density function. Then the triple integral of that function denotes the total mass of the solid.
+
+When even more variables are involved, this interpretation even makes no sense. However, theoretically we may consider multivariable integrals of this kind. For instance, we have some representations for the *Riemann zeta function* in terms of these multivariable integrals.
+
 (Sec:MultivariableIntegration:RiemannZetaFunction3)=
 
 ## The Riemann zeta function
@@ -53,3 +61,5 @@ $$
 &=\frac{1}{96}\pi^4.
 \end{align*}
 $$
+
+## Grasple exercises

@@ -7,7 +7,13 @@
   - Triple integral in spherical coordinates as an example.
   - Add theorem on Jacobian for cylindrical and spherical coordinates.
 
-In {numref}`Sec:MultivariableIntegration:TransformationsR2` we have seen the polar coordinates, which are helpful in evaluating double integrals over (parts of ) circular regions. In triple integrals these are usual called _cylindrical coordinates_.
+## Introduction
+
+In {numref}`Sec:MultivariableIntegration:TransformationsR2` we have seen the polar coordinates, which are helpful in evaluating double integrals over (parts of) circular regions. In triple integrals these are usually called _cylindrical coordinates_. See {numref}`Sec:CoordinateSystems:CylindricalCoordinates`.
+
+In {numref}`Sec:CoordinateSystems:SphericalCoordinates` we also considered *spherical coordinates*, which can used to describe (parts of) spherical regions in $\mathbb{R}^3$.
+
+In this section we will apply both the cylindrical coordinates and the spherical coordinates to certain triple integrals. Moreover, we will consider more general coordinate transformations.
 
 ## Cylindrical coordinates
 
@@ -169,3 +175,5 @@ $$
 &=\rho^2\sin(\phi)>0.
 \end{align*}
 $$
+
+## Grasple exercises
