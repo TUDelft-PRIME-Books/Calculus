@@ -294,7 +294,7 @@ $$
 :::::{prf:example}
 :label: Ex:MultivariableIntegration:PolarApplicationsExample2
 
-Earlier (see: {prf:ref}`Note:Integration:ImproperIntegralsGaussianIntegral`) we have seen that the *Gaussian integral* is: $\displaystyle\int_{-\infty}^{\infty}e^{-x^2}\,dx=\sqrt{\pi}$. 
+Earlier (see {prf:ref}`Note:Integration:ImproperIntegralsGaussianIntegral`) we have seen that the *Gaussian integral* is: $\displaystyle\int_{-\infty}^{\infty}e^{-x^2}\,dx=\sqrt{\pi}$. 
 
 Now we are able to prove this result.
 

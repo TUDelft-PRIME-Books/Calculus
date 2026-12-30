@@ -846,7 +846,7 @@ The functions $e^{-x^2}$ and $e^{-bx+\frac14b^2}$, with the value of $b$ changea
 ::::::{prf:remark}
 :label: Note:Integration:ImproperIntegralsGaussianIntegral
 
-Later (see: {prf:ref}`Ex:MultivariableIntegration:PolarApplicationsExample2`) we will see that $\displaystyle\int_0^{\infty}e^{-x^2}\,dx=\frac{1}{2}\sqrt{\pi}\approx0.88623$.
+Later (see {prf:ref}`Ex:MultivariableIntegration:PolarApplicationsExample2`) we will see that $\displaystyle\int_0^{\infty}e^{-x^2}\,dx=\frac{1}{2}\sqrt{\pi}\approx0.88623$.
 
 By symmetry, we also have: $\displaystyle\int_{-\infty}^{\infty}e^{-x^2}\,dx=\sqrt{\pi}$, which is called the **Gaussian integral**, named after the German mathematician [Johann Carl Friedrich Gauss (1777-1855)](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss).
 

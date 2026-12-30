@@ -1356,7 +1356,7 @@ $$
 \sin(\alpha+\beta)=\sin(\pi-\gamma)=\sin(\gamma)\quad\text{and}\quad\cos(\alpha+\beta)=\cos(\pi-\gamma)=-\cos(\gamma).
 $$
 
-Furthermore, it might come in handy to use (see: {numref}`Grasple:134129`, {numref}`Grasple:134131` and {numref}`Grasple:133112`)
+Furthermore, it might come in handy to use (see {numref}`Grasple:134129`, {numref}`Grasple:134131` and {numref}`Grasple:133112`)
 
 ::::{math}
 :label: Eq:Trigonometry:Exercise1

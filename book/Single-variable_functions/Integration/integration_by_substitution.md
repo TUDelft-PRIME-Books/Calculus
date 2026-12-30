@@ -241,7 +241,7 @@ Although we have not made it explicit in the examples so far, in many cases we u
 
 The function $g$ does not have to be invertible, but if you want to replace an $x$ in the integrand with an expression involving $u$, then $g$ must be invertible.
 
-It is not always necessary to have that $g$ is invertible, as can be seen in {prf:ref}`Ex:Integration:SubstitutionIndefiniteIntegralExample1`, but it can be useful in some cases. If $g$ is invertible, we have the relation $u=g^{-1}(x)$, which implies $dx=(g^{-1})'(u)\,du$. In that case we can use the inverse function $g^{-1}$ to replace $dx$ in the integrand with $(g^{-1})'(u)\,du$.
+It is not always necessary to have that $g$ is invertible, as can be seen in {prf:ref}`Ex:Integration:SubstitutionIndefiniteIntegralExample1`, but it can be useful in some cases. If $g$ is invertible, we have the relation $x=g^{-1}(u)$, which implies $dx=(g^{-1})'(u)\,du$. In that case we can use the inverse function $g^{-1}$ to replace $dx$ in the integrand with $(g^{-1})'(u)\,du$.
 
 We summarise the entire process in the next algorithm:
 
@@ -437,6 +437,40 @@ $$
 
 ::::::
 
+::::{question}
+:type: multiple-choice
+:variant: multiple-select
+:admonition:
+:class: question
+:showanswer:
+:columns: 1 1 1 1
+
+Consider $\displaystyle\int_0^2 x\,e^{4-x^2}\,dx$ and the substitution $u=4-x^2$.
+
+Which of the following is equal to this integral?
+---
+[x] $\displaystyle\frac{1}{2}\int_0^4 e^u\,du$
+
+> Correct. Here $x\,dx=-\frac{1}{2}\,du$ and the limits become $4$ and $0$. Swapping the limits removes the minus sign.
+
+[ ] $\displaystyle-\frac{1}{2}\int_0^4 e^u\,du$
+
+> Check the order of the limits: $x=0$ gives $u=4$ and $x=2$ gives $u=0$. Also, the original integrand is non-negative, so the result cannot be negative.
+
+[ ] $\displaystyle\frac{1}{2}\int_0^2 e^u\,du$
+
+> These are still the limits for $x$. In a definite integral, the limits must be changed to $g(a)$ and $g(b)$.
+
+[ ] $\displaystyle 2\int_0^4 e^u\,du$
+
+> Check the constant factor: $du=-2x\,dx$, so $x\,dx=-\frac{1}{2}\,du$.
+
+[x] $\displaystyle-\frac{1}{2}\int_4^0 e^u\,du$
+
+> Correct. Here $x\,dx=-\frac{1}{2}\,du$ and the limits become $4$ and $0$.
+---
+::::
+
 (Subsec:TrigSub)=
 
 ## Trigonometric substitutions
@@ -500,7 +534,7 @@ $$
 For $\sqrt{a^2+x^2}$ we use the fact that for $x=a\tan(t)$ we have
 
 $$
-\sqrt{a^2+x^2}=\sqrt{a^2(1+\tan^2(x))}=\sqrt{\frac{a^2}{\cos^2(t)}}=\left|\frac{a}{\cos(t)}\right|.
+\sqrt{a^2+x^2}=\sqrt{a^2(1+\tan^2(t))}=\sqrt{\frac{a^2}{\cos^2(t)}}=\left|\frac{a}{\cos(t)}\right|.
 $$
 
 Combined with $dx=\dfrac{a}{\cos^2(t)}\,dt$ this will also give rise to an integral involving trigonometric functions.
@@ -510,7 +544,7 @@ Combined with $dx=\dfrac{a}{\cos^2(t)}\,dt$ this will also give rise to an integ
 
 Consider $\displaystyle\int_0^2\sqrt{4+x^2}\,dx$.
 
-Let $x=2\tan(t)$, then we have $dx=\dfrac{2}{\cos^2(t)}\,dt$. Furthermore, if $x=0$ then $t=0$ and if $x=1$ then $t=\frac{1}{4}\pi$. Hence we find that
+Let $x=2\tan(t)$, then we have $dx=\dfrac{2}{\cos^2(t)}\,dt$. Furthermore, if $x=0$ then $t=0$ and if $x=2$ then $t=\frac{1}{4}\pi$. Hence we find that
 
 $$
 \int_0^2\sqrt{4+x^2}\,dx=\int_0^{\frac{1}{4}\pi}\left|\frac{2}{\cos(t)}\right|\frac{2}{\cos^2(t)}\,dt.
@@ -689,7 +723,7 @@ In {numref}`Tab:Integration:TrigonometricSubstitutions` we summarise the treated
 |---|---|---|
 | $\sqrt{a^2-x^2}=\lvert a\cos(t)\rvert$| $x=a\sin(t)$ | $dx=a\cos(t)\,dt$ |
 | $\sqrt{a^2-x^2}=\lvert a\sin(t)\rvert$| $x=a\cos(t)$ | $dx=-a\sin(t)\,dt$ |
-| $\displaystyle \sqrt{a^2+x^2}=\left\lvert \frac{a}{\cos(t)}\right\rvert$| $x=a\tan(t)$ | $\displaystyle dx=\frac{a}{\cos(t)}\,dt$ |
+| $\displaystyle \sqrt{a^2+x^2}=\left\lvert \frac{a}{\cos(t)}\right\rvert$| $x=a\tan(t)$ | $\displaystyle dx=\frac{a}{\cos^2(t)}\,dt$ |
 | $\sqrt{x^2-a^2}=\lvert a\tan(t)\rvert$| $\displaystyle x=\frac{a}{\cos(t)}$ | $\displaystyle dx=\frac{a\sin(t)}{\cos^2(t)}\,dt$ |
 
 ```
@@ -717,7 +751,7 @@ $$
 \begin{align*}
 &\int_0^1\frac{\ln(1+x)}{1+x^2}\,dx\\
 &=\int_0^{\frac{1}{4}\pi}\left(\ln\left(\sqrt{2}\cos(\theta-\tfrac{1}{4}\pi)\right)-\ln\left(\cos(\theta)\right)\right)\,d\theta\\
-&=\int_0^{\frac{1}{4}\pi}\left(\ln\left(\sqrt{2}\right)+\ln\left(\cos\left(\theta-\tfrac{1}{4}\pi\right)-\ln\left(\cos(\theta)\right)\right)\right)\,d\theta.
+&=\int_0^{\frac{1}{4}\pi}\left(\ln\left(\sqrt{2}\right)+\ln\left(\cos\left(\theta-\tfrac{1}{4}\pi\right)\right)-\ln\left(\cos(\theta)\right)\right)\,d\theta.
 \end{align*}
 $$
 
@@ -741,7 +775,7 @@ In this evaluation we obtained that
 $$
 \begin{align*}
 &\int_0^{\frac{1}{4}\pi}\ln\left(\cos\left(\theta-\tfrac{1}{4}\pi\right)\right)\,d\theta=\int_0^{\frac{1}{4}\pi}\ln\left(\cos(t)\right)\,dt\\
-&{}\quad\Longrightarrow\quad\int_0^{\frac{1}{4}\pi}\left(\ln\left(\cos\left(\theta-\tfrac{1}{4}\pi\right)-\ln\left(\cos(\theta)\right)\right)\right)\,d\theta=0.
+&{}\quad\Longrightarrow\quad\int_0^{\frac{1}{4}\pi}\left(\ln\left(\cos\left(\theta-\tfrac{1}{4}\pi\right)\right)-\ln\left(\cos(\theta)\right)\right)\,d\theta=0.
 \end{align*}
 $$
 
