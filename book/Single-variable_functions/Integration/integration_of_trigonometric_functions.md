@@ -631,7 +631,7 @@ $$
 (Sec:Integration:HalfAngle)=
 ## The tangent half-angle substitution
 
-The **tangent half-angle substitution** or **universal trigonometric substitution** converts an integral of a rational function of trigonometric functions into an integral of an ordinary rational function. Although integrals of rational functions will be covered in {numref}`Sec:Integration:RationalFunctions`, we will show how the substitution works.
+The **tangent half-angle substitution** or **universal trigonometric substitution** converts an integral of a rational function of trigonometric functions into an integral of an ordinary rational function. Although integrals of rational functions are covered in {numref}`Sec:Integration:RationalFunctions`, we will show how the substitution works.
 
 We start with the definition of the tangent half-angle substitution:
 
