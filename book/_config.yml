@@ -33,11 +33,17 @@ sphinx:
     unnumbered_sections: _ext/
     local_footnotes: _ext/
   config:
+    suppress_warnings:
+      - myst-nb.lexer
+      - mystnb.glue
+      - toc.not_included
+      - myst.xref_missing
     teachbooks_katex:
-      show_warnings: false
+      show_warnings: true
     katex_prerender: false
     katex_options:
       macros:
+        "\\ce": "\\mathrm{#1}"
         "\\Re": "\\operatorname{Re}\\left(#1\\right)"
         "\\Im": "\\operatorname{Im}\\left(#1\\right)"
         "\\vect": "\\mathbf{#1}"
