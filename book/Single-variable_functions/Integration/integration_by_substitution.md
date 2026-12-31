@@ -404,6 +404,40 @@ $$
 We remark that a sign mistake is easily made in this example. Note that the integrand is positive on $[\frac{1}{4},1]$ and $\frac{1}{4}<1$, so the result should be positive.
 :::
 
+::::{question}
+:type: multiple-choice
+:variant: multiple-select
+:admonition:
+:class: question
+:showanswer:
+:columns: 1 1 1 1
+
+Consider $\displaystyle\int_0^2 x\,e^{4-x^2}\,dx$ and the substitution $u=4-x^2$.
+
+Which of the following is equal to this integral?
+---
+[x] $\displaystyle\frac{1}{2}\int_0^4 e^u\,du$
+
+> Correct. Here $x\,dx=-\frac{1}{2}\,du$ and the limits $x=0$ and $x=2$ become $u=4$ and $u=0$, respectively. Swapping the latter limits removes the minus sign.
+
+[ ] $\displaystyle-\frac{1}{2}\int_0^4 e^u\,du$
+
+> Check the order of the limits: $x=0$ gives $u=4$ and $x=2$ gives $u=0$. Also, the original integrand is non-negative, so the result cannot be negative.
+
+[ ] $\displaystyle\frac{1}{2}\int_0^2 e^u\,du$
+
+> These are still the limits for $x$. In a definite integral, the limits $x=a$ and $x=b$ must be changed to $u=g(a)$ and $u=g(b)$, respectively. See {prf:ref}`Thm:Integration:SubstitutionDefiniteIntegral`.
+
+[ ] $\displaystyle 2\int_0^4 e^u\,du$
+
+> Check the constant factor: $du=-2x\,dx$, so $x\,dx=-\frac{1}{2}\,du$.
+
+[x] $\displaystyle-\frac{1}{2}\int_4^0 e^u\,du$
+
+> Correct. Here $x\,dx=-\frac{1}{2}\,du$ and the limits $x=0$ and $x=2$ become $u=4$ and $u=0$, respectively.
+---
+::::
+
 In {prf:ref}`Thm:Integration:DefinitePropertiesArea` we have already seen the following intuitive result, which can now be proved using a substitution:
 
 ::::::{prf:Theorem}
@@ -436,40 +470,6 @@ $$
 $$
 
 ::::::
-
-::::{question}
-:type: multiple-choice
-:variant: multiple-select
-:admonition:
-:class: question
-:showanswer:
-:columns: 1 1 1 1
-
-Consider $\displaystyle\int_0^2 x\,e^{4-x^2}\,dx$ and the substitution $u=4-x^2$.
-
-Which of the following is equal to this integral?
----
-[x] $\displaystyle\frac{1}{2}\int_0^4 e^u\,du$
-
-> Correct. Here $x\,dx=-\frac{1}{2}\,du$ and the limits become $4$ and $0$. Swapping the limits removes the minus sign.
-
-[ ] $\displaystyle-\frac{1}{2}\int_0^4 e^u\,du$
-
-> Check the order of the limits: $x=0$ gives $u=4$ and $x=2$ gives $u=0$. Also, the original integrand is non-negative, so the result cannot be negative.
-
-[ ] $\displaystyle\frac{1}{2}\int_0^2 e^u\,du$
-
-> These are still the limits for $x$. In a definite integral, the limits must be changed to $g(a)$ and $g(b)$.
-
-[ ] $\displaystyle 2\int_0^4 e^u\,du$
-
-> Check the constant factor: $du=-2x\,dx$, so $x\,dx=-\frac{1}{2}\,du$.
-
-[x] $\displaystyle-\frac{1}{2}\int_4^0 e^u\,du$
-
-> Correct. Here $x\,dx=-\frac{1}{2}\,du$ and the limits become $4$ and $0$.
----
-::::
 
 (Subsec:TrigSub)=
 
