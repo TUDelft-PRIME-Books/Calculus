@@ -1034,15 +1034,6 @@ Hence: $\displaystyle\int_0^{\frac{1}{2}\pi}\ln\left(1+\alpha\cos^2(x)\right)\,d
 
 ::::{grasple}
 :iframeclass: dark-light
-:url: https://embed.grasple.com/exercises/62a6c353-37d1-4275-9f9c-0fcc18025aae?id=78056
-:label: Grasple:78056
-:dropdown:
-:description: Evaluate the double integral.
-
-::::
-
-::::{grasple}
-:iframeclass: dark-light
 :url: https://embed.grasple.com/exercises/bcb6f9f9-3c7b-4b0e-9907-0aad76cefae4?id=78050
 :label: Grasple:78050
 :dropdown:
