@@ -87,7 +87,7 @@ Changing the order of summation here means that we want an inner sum that runs o
 :name: Fig:GeneratingFunctions:ChangeOrderOfSummation
 :class: dark-light
 
-The pairs $(n,k)$ that are used in Equation {eq}`Eq:GeneratingFunctions:BeforeChange`. The vertical lines represent the order of summation $\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n$. Use the switch to change the order of summation to $\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$ and to change the vertical lines to the corresponding horizontal lines.
+The pairs $(n,k)$ that are used in Equation {eq}`Eq:GeneratingFunctions:BeforeChange`. The vertical lines represent the order of summation $\displaystyle\sum_{n=1}^{\infty}\sum_{k=1}^n$. Use the switch to change the order of summation to $\displaystyle\sum_{k=1}^{\infty}\sum_{n=k}^{\infty}$ and to change the vertical lines to the corresponding horizontal lines.
 :::
 
 Now we change the order of summation to obtain in Equation {eq}`Eq:GeneratingFunctions:BeforeChange`, in combination with using the shift $n\to n+k$,
